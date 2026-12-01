@@ -1,18 +1,24 @@
 {
-  "generated": "2026-11-30T17:31:34.068Z",
+  "generated": "2026-12-01T07:57:58.369Z",
   "source": "Google News RSS — Minnesota Legislature queries (trusted MN sources only)",
   "note": "A legislative news bulletin, limited to Minnesota government/official sources and established Minnesota news organizations. Every item links to the original publisher; the app aggregates headlines, it does not author or fabricate bill content. For authoritative bill status and upcoming votes, use the official trackers linked in the app.",
   "items": [
     {
-      "title": "House committee, division chairs named for 2027-28 biennium",
+      "title": "U.S. Senate passes controversial permitting bill that could impact Boundary Waters",
+      "source": "Sahan Journal",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUjAwWEQ2cGNPakNmaXN3Y1Q4RXpYSktRQlhyVnpORVp5QnU2M0h6azhXNk5UMFJCa0hza09xTndxdDdWNmtaT3VkNVcycjJoVng5djQwUWtGRjdIV2pDUU5yd0Z2TGpkY1lGNVg1YV9qQ2RaVnIxdmVlSy1nZjhMODA3YXQyZE1oV3lHdG1EWWxRR1p3ZzF1aW1wLTZYN1JBQXZ6Ulk4YVp6WWlWeHZXRVd3?oc=5",
+      "date": "2026-11-20"
+    },
+    {
+      "title": "Session Daily Home",
       "source": "Minnesota House of Representatives (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rLVViOHc5OW5DZkIxWm9PRzEwQnpFemlOcVo1R0RXazBIMFJmSGUyT2dEQThicnJtck5udUUzdHBKYVFNemdMdGRiV1VjTHdkcG85TmFRb3ZpdlpIZkE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5EeE1FQlRTSWUyaWdaWU5YbDBiblBVTHNpcVEzMzMybUVOazNIN08yYkNhSTl0dHFwY1Nmdm96aVFZcDRfZ0xRMnVEV3c0ZWM?oc=5",
       "date": "2026-11-19"
     },
     {
-      "title": "State Canvassing Board certifies election results; one House recount coming",
+      "title": "House committee, division chairs named for 2027-28 biennium",
       "source": "Minnesota House of Representatives (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxQWM2N0JHRTYtWEQ3amRyVGFVSC03a0lOclBwbFNQUjlQZHh5Y0l6VHBuYXRWWTBfV2lWSHdpbng4Yk1WS0V3NGVnVUNrVGxaQVd4T2lKYmMydXBlYkE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rLVViOHc5OW5DZkIxWm9PRzEwQnpFemlOcVo1R0RXazBIMFJmSGUyT2dEQThicnJtck5udUUzdHBKYVFNemdMdGRiV1VjTHdkcG85TmFRb3ZpdlpIZkE?oc=5",
       "date": "2026-11-19"
     },
     {
@@ -76,6 +82,24 @@
       "date": "2026-11-05"
     },
     {
+      "title": "Party like it’s 2023: Just a few years after the ‘trifecta,’ the DFL retakes the Legislature",
+      "source": "MinnPost",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUzh5aTBYZ3pMY054aXdrV1BqSExEcmc4dC1XOFl6VWI2MzVUTXhoanRxcUJZdzVMc203UjduakZmd0tJN3NoTHkwcFNWRmRQQXd2NUlqZFlGR0t3czNxNG92dllNSWc0aS1BTHJXSTdqakw3cGZNRHA3bkhjV2lUQ05xYjg4SDFXSEllMExlSVZ1NmJpZTZmUVU1cG1BX2pkVGRKdmIyQWwzLTduU09Ialk3enBnVVhXdmFvRno3UWtVS0NDWldGbTEwc3Z1Qk5yNXNaemF3Q3Y?oc=5",
+      "date": "2026-11-04"
+    },
+    {
+      "title": "Democrats take control of both chambers of the Minnesota Legislature",
+      "source": "CBS News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTHhWVENUc3ZCNEdnalR3VEF4NkhBaE1fdVhndlFnYWwtZ3ZUVW92d09LdW5kVy04RjRlZTk3aU9jTm5LWmtJRG5hLWFsLVRsRWpOVW1FUG5ULVhKTXNxY3dpeDdONzg0ZWRrUTI3cXVIVEU5ejI1SFBlczVTMjdlNU5GaE0ya3NDbW9YT1JLU05DZ3ZTWFFNVDdfN3drZzlMOUVFNUY4WQ?oc=5",
+      "date": "2026-11-04"
+    },
+    {
+      "title": "Minnesota voters overwhelmingly approve more school funding without raising taxes",
+      "source": "CBS News",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbkF2clFTSmpqU1AycG0wX0dQR1VFOURWM01vYklhOTQtSzVKSFhXcFZ1aG1DRUNRbVE0WVpsQkVxVXhuN3pIeFhpQkJMS0prdWRGYTBCZE91TDlMMVptdUNRWm1yb2owQ2ZMNzhtQzh4bXhJNWswXzY0bFlMdWp6cUxnVjUzWE1lSks0a09lOEdNdFYwNFl5Yg?oc=5",
+      "date": "2026-11-04"
+    },
+    {
       "title": "DFL regains control of Minnesota House - Session Daily",
       "source": "Minnesota House of Representatives (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9GbXBJYUlIdHgyQjNjMlJaRnBGLXd2a1BqRnNfcUdXcmNaUFR5ajN1N2xxWi13cmVodjNsOWUzOXdvLTJvZEdaVG9jNF9LeDNPU1AxbHNZeXRQa2JZQ0E?oc=5",
@@ -88,15 +112,15 @@
       "date": "2026-11-04"
     },
     {
-      "title": "Minnesota DFL House leader says affordability will be top priority as party takes control",
-      "source": "MPR News",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQS2gxYmdlcndDckF3NERueFJUTmZqU0J3bmFKWGFSZnJPRUQ2Q2NtSzV5dk1Ld1RsY2ZFcWlqNE0tS1JwSzRIQ0szUGlBMXY0M3N2REswX1R2eGFIdTRXbVhsOFA5d1NEdXFHMDVUSkc0a0JQNVBfMXZBcUR4RTZSbHdvUHhmbDh3dnBHbnZUX1pnUEdkOFJaM01fZWZ1UG1mTlpvMzNDTlM2MmxzZ0R2eFlJb1BOWldiN0pjeW8zU3hObWNjcFNVaFU0WjM?oc=5",
+      "title": "Minnesota Democrats secure majorities in state House and Senate",
+      "source": "Minnesota Reformer",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOE9yNmR5b1ZZRUdpOVpGc21zVXE3YzVkVnFBYU1wLUpjZEZHbE9WSXVOR1ptRjU2N1RPZjkwOC1yQ3RIMEpIN2R4NjdkMzJSemxEWjdIc3VOX19mN000VUhtWGd3TTlLajVwYjljWUFDVXlVVlZRaEI2OWVBUUVWSURIVDJsTVN6MENTQV9TUFJsUjVxNjlEZFphMlJmN2ZIWjFvSWNIMVg?oc=5",
       "date": "2026-11-04"
     },
     {
-      "title": "Party like it’s 2023: Just a few years after the ‘trifecta,’ the DFL retakes the Legislature",
-      "source": "MinnPost",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUzh5aTBYZ3pMY054aXdrV1BqSExEcmc4dC1XOFl6VWI2MzVUTXhoanRxcUJZdzVMc203UjduakZmd0tJN3NoTHkwcFNWRmRQQXd2NUlqZFlGR0t3czNxNG92dllNSWc0aS1BTHJXSTdqakw3cGZNRHA3bkhjV2lUQ05xYjg4SDFXSEllMExlSVZ1NmJpZTZmUVU1cG1BX2pkVGRKdmIyQWwzLTduU09Ialk3enBnVVhXdmFvRno3UWtVS0NDWldGbTEwc3Z1Qk5yNXNaemF3Q3Y?oc=5",
+      "title": "Minnesota DFL House leader says affordability will be top priority as party takes control",
+      "source": "MPR News",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQS2gxYmdlcndDckF3NERueFJUTmZqU0J3bmFKWGFSZnJPRUQ2Q2NtSzV5dk1Ld1RsY2ZFcWlqNE0tS1JwSzRIQ0szUGlBMXY0M3N2REswX1R2eGFIdTRXbVhsOFA5d1NEdXFHMDVUSkc0a0JQNVBfMXZBcUR4RTZSbHdvUHhmbDh3dnBHbnZUX1pnUEdkOFJaM01fZWZ1UG1mTlpvMzNDTlM2MmxzZ0R2eFlJb1BOWldiN0pjeW8zU3hObWNjcFNVaFU0WjM?oc=5",
       "date": "2026-11-04"
     },
     {
@@ -104,12 +128,6 @@
       "source": "KTTC",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSTk0aEpKOU81UElGNXlhV2tjMWFSNmg2YVhLZXMwUGEycHAwcEhSdW42eGdUNTB6U3JKV3hyZzloVmFFdWdYd215cUhMcWpvTEZNM3djOE12d2o2S0lEOG9ja0JHWngxRFA2czFMQ2x2bGdma3g0NmEyZHd1bVBLSnRlQlBnNzgtaTlIQUNzOHhwbkIwS25IVHVSRk5IVkUyT0JyZXhTakdCcFVG0gHAAUFVX3lxTE9IRDVESTJ4eE5iUXhBcmc1N210anFTc1Via1I5cGh1Ml9PVEF0dktiVko1YVY5cW5CUlZKel9yMVVEdnMzTW5Da3E0eHpFRW9aNGp6U2RVNHg2Z1VTLUlsbDVybmRiUDgzXzlQTmxFR3UtOXdkemtkMWxsWGN3RW5MVV84Q1k0T1FDcUFlZlZLWjcyOUxUWWdWX2M0NFhRUzZhclV4Tm1neDgxeVNCRGl5OHBRUkt4aENoSU85UHhRUw?oc=5",
       "date": "2026-10-19"
-    },
-    {
-      "title": "Minnesota House sits at 67-66 as both parties fight for Capitol control",
-      "source": "CBS News",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ2xhZG5BZ1ZydGJkcmttUEtta2l1TU55UjJXTllfMUhzT1Z6OEdOM0p5aXEtUWZQWFJFejZ4dW83a2RtXzVGVjl5UFFTSjYxZVV6QjVUQ2RCRy10bWRIblI4c0hCS29KUHE2aWZ1Ym50d3d2SHJaYXFFRV8tS0JmTHgyVHJxNFNBdXFHaE92bnVhc2ZoR3lXcjRyWnhkX2dFLW0wNkpzMXNQa3Y1SEJrdg?oc=5",
-      "date": "2026-10-09"
     },
     {
       "title": "All 201 Minnesota legislative seats are on November’s ballot. These are the most competitive",
@@ -142,12 +160,6 @@
       "date": "2026-09-08"
     },
     {
-      "title": "1 year later, Annunciation families still waiting for gun reform in Minnesota",
-      "source": "CBS News",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZFcwUTVJWi1ERHhVR3FkdkxvSTUzV3dIa2RhamhDZVpGSjl1dUk3Zm1BSmx3cDlfMm1NaVZ0MW5mMTlDaW9GeWRMeHlPa2hhS1RXOE9ZRExYWTZ5elNZOFRva3EzYzF3cHNLS2lJNHhtbGRSS2d6VmxHbGVlNDhUNlR1ZkczZjByLWVJZ2l0alJ2aVpObEdxZGdnSC1Xb05UZUJBQUlYSVZpeUQzdWJuT2xyek1Tb1k?oc=5",
-      "date": "2026-08-27"
-    },
-    {
       "title": "New Minnesota laws tackle domestic violence response and prevention",
       "source": "MPR News",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOXlqUDA5MXFSbGFVd3pCWlIyNnFBbHBBbndfMGN3M3l1dC1LeU03eFZ4bUtKYUlwandXb2JNLU5GQlNzMTI5N1JFelZlenJsS2t3R05PSTR3b0dDVHZtbVdnZ1lxOUhsdXRWNnF4dGgwUWpMV191UGxZTlo5Y05TSm9sUUNGV3VROWhGZ1VteFpNNUdCajh2ZVRXaVM1bXplaVJMMnl1RnFHaWVs?oc=5",
@@ -160,28 +172,16 @@
       "date": "2026-07-30"
     },
     {
-      "title": "Walz says lawmakers should pursue economic relief for Boundary Waters communities",
-      "source": "MPR News",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdVZTbG05cGNTT092Z0Fjd3lOa0FkXzRGbmF4dTFuODd2a3pRdjQ5LVgzazRjZXJQdkx4RFc4N0FUOE5Za1pnTWVyclFFUHRSenF4ZTFpemRDakNRV1NJdXlCREl5QmJlVEVxRFRYc1dkT0VUWXd0S0hLOGthOTJWdWpIQnJuSnl6UzRjeDBvWUpBenQ5UjlIR1B1RXV3aHVLNUloNV8xNA?oc=5",
-      "date": "2026-07-24"
+      "title": "Angie Craig says she regrets her immigration vote. Will Democrats believe her?",
+      "source": "Minnesota Reformer",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNS25lelphTFdhVTc3cGxPbEVZSTZjN3ZHOU1fRTNOM0RmTlF2WUpFeVNXWnVsbVpiWW1mSC1JWWYwa1U3WDVxeUduY29jcXpmMWpfd1UxUjR3cU4xcmZFelAtdExBUjdJbmxpNXYwdG9pNUQ3ZFFiUzNRVl9MT2VCZmJxUWVkbUtIZDBWb3pWT0toM3pGVENPLVUxcTNVYlk?oc=5",
+      "date": "2026-07-27"
     },
     {
-      "title": "New Minnesota laws begin on July 1. Here’s what you need to know.",
-      "source": "Star Tribune",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0bFE4Rk85V29YLTJCNnNoV05TWUVKRURMYVpubEVZcDNWZWVqemQ3eUlydTRyNi1UVEdZZzZHbFNFRUxpTTlHVEpNQ0VLYlpWdE9zZVpZODg0YmMzemZDN1ZCY1hzUU0?oc=5",
-      "date": "2026-07-01"
-    },
-    {
-      "title": "Rasmusson advances anti-fraud reforms in the 2026 session",
-      "source": "Minnesota Senate Republicans",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNHMycGNSUGVCcWl1SU5HcnowY0JRWjN6M0xzRVlydDRmUkZORGtzeGlSdlJzRGhrVmM2QV9hY2lxeXRHNG5pN0VQUnJsdjJhTXgtd3N1dk1VaTdCd29hMklMX0Y3V2ZKSW41aEtlNXNUMHZRMlBrSmpCMnJnZDcyQXNWSk5mcVZrSW8tZ0JjenVWWjdaRWtnZ3V3?oc=5",
-      "date": "2026-06-25"
-    },
-    {
-      "title": "Here’s a list of east metro bonding projects funded by the 2026 Legislature",
-      "source": "Pioneer Press",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdmxLS2o4Nkdiamp3UGdmRE1lTXpjTktRcHd6VUpkWThWSEdlTkQ1TFZCVTRlSmdOOUUxbDBFbGZFNmc5dnBzTjJVd2NvaXltYXV6UVI3WWV4SFF3TXl5TFM3YjFieGdsZkVYOWJVNktEM0h1VjU1bGlYUVJBcllCMW1yX29zZ0lvNkZWaDVwYUlHVW04NGdrekY0dm04ckRYRzYzU1NYRTRmM3l0SkItTEI5UQ?oc=5",
-      "date": "2026-06-21"
+      "title": "Legislature missed a chance to regulate toxic phthalates",
+      "source": "MinnPost",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ0VHOWh4anA0QmtJNHd4V0UyQW9XSE8ySWI5RTBfT1BWYW55c00zakp2Z1VzT1RGemlaeHVfYVpoZTJ1eTlENUNIb1ZkVGlkWUd4TGxXZXRpNEIzeG1qYURyb19ZS09iMGY5UEc3R3BtbWppaERHcVdDOHpWSXBqZkRYMUhJX1VsQXZtVFRRcVFHejJhR1F1QXJEWWFIZ0syeENLRkFaZlMyQ3c?oc=5",
+      "date": "2026-07-27"
     }
   ]
 }
