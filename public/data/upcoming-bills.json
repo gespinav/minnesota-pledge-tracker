@@ -1,8 +1,20 @@
 {
-  "generated": "2026-12-03T13:56:34.024Z",
+  "generated": "2026-12-04T09:19:28.914Z",
   "source": "Google News RSS — Minnesota Legislature queries (trusted MN sources only)",
   "note": "A legislative news bulletin, limited to Minnesota government/official sources and established Minnesota news organizations. Every item links to the original publisher; the app aggregates headlines, it does not author or fabricate bill content. For authoritative bill status and upcoming votes, use the official trackers linked in the app.",
   "items": [
+    {
+      "title": "State budget forecast projects $5.7 billion surplus, warns of future shortfall",
+      "source": "Minnesota House of Representatives (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE56NGp0MGthTlZEaFJZa0xjWWFNQ1I4YVMyVGo1MWItSi1IMTdqT0dIbDRxNE9wWmItVGh5WUxDMUxhSHNocTRIbWtpQzByRk1IdnZNMjN6Q0lLVnoydEE?oc=5",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Brighter Minnesota budget forecast projects $5.7B surplus for DFL-controlled government",
+      "source": "MPR News",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOODREVjlBbmthSEJIZXcycmhQYkhLZGNDdjJacGRRZU81ZmFjdHJFU1JBN1ZkNlhTZk5mWGhzcFdXX3NERkVoSGVhSXJoMElmeVRjR0xSQTdTTVVWY241S3U1TFFfVGxub1RVRkVhVlo1VkJSb2I4bXZQZ2NwVnl0OWFLbk5yNUJQd29NcWRPcW1tMDRWZTM2RWtPMFpkcGVxUFNnVmZWTVNuRjFYclFXbGt0UmdmUGhhQlRjSmFVaThKNDh6RGhNS21zWkg?oc=5",
+      "date": "2026-12-03"
+    },
     {
       "title": "Tribal nations in Minnesota object to permitting reform bill headed to Trump’s desk",
       "source": "MPR News",
@@ -10,16 +22,10 @@
       "date": "2026-12-02"
     },
     {
-      "title": "Minnesota House DFL sets 8 new committees and divisions in preparation for new legislative session",
-      "source": "KTTC | Rochester, MN",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSmt3LWM2bGtKdGxSSndEVHFMRFhrczBCckNDOU12VHBLd0ItYjNFYzVkTnpUX1R3b0p6WGMyWW5IWWlEWkZBb2xzU1hUREgydkpxcGk5YVlpeEx2T1h6QVdEZ21sTGJLWHY4QzJiOThNSmM0TVFkWG5BTTcwWkV5eXFrS1pFSnphOEVzeExlcHhLUkpuTlJ3dE94SnpGUjdfS0tNaEhwYVR3dkZ3ZkMySWhrZVZVMDR0ZGwwNldIQU51ODBw?oc=5",
+      "title": "U.S. Senate passes controversial permitting bill that could impact Boundary Waters",
+      "source": "Sahan Journal",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUjAwWEQ2cGNPakNmaXN3Y1Q4RXpYSktRQlhyVnpORVp5QnU2M0h6azhXNk5UMFJCa0hza09xTndxdDdWNmtaT3VkNVcycjJoVng5djQwUWtGRjdIV2pDUU5yd0Z2TGpkY1lGNVg1YV9qQ2RaVnIxdmVlSy1nZjhMODA3YXQyZE1oV3lHdG1EWWxRR1p3ZzF1aW1wLTZYN1JBQXZ6Ulk4YVp6WWlWeHZXRVd3?oc=5",
       "date": "2026-11-20"
-    },
-    {
-      "title": "Session Daily Home",
-      "source": "Minnesota House of Representatives (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5EeE1FQlRTSWUyaWdaWU5YbDBiblBVTHNpcVEzMzMybUVOazNIN08yYkNhSTl0dHFwY1Nmdm96aVFZcDRfZ0xRMnVEV3c0ZWM?oc=5",
-      "date": "2026-11-19"
     },
     {
       "title": "House committee, division chairs named for 2027-28 biennium",
@@ -59,13 +65,13 @@
     },
     {
       "title": "Upcoming budget forecast will dictate direction of 2027 legislative session",
-      "source": "KTTC | Rochester, MN",
+      "source": "KTTC",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORFVFMmhKWkNpVlhuem9aUzhvUGY3OFJEWUI0bm5WY3pxSGM2ZENRYXBySlljWjFJVnBwTzhVMENiMlRTdmFuem93b1FnX3duZkFILVYzdG53UVA0cEN6QUhKc0VIX1VXUTJYZVpyOUs4LW5tX3RjVFVkUjhLWkF0amxNVmJaYTdoYlFJcjdLZ0MtNlM5eExMNFQ2eWpCR3J6WU82YXpDMFbSAbwBQVVfeXFMUHBEUTdTUHEybmdUNlVRaThPSkJveFo1MjNrXzAyNmotaFEzV21VRHBqVkhuUENZSVkwbEREY3p1Wi0ybUhGRjFzLVhncWp1c3ljREdYbnFvNm9NVVhCVjBtOTE5YzJ4NGxSNFBzeUlMWng3VFdTTHZMYlNuN0JkdEl5NVFZcUFKcldXNXotM3loMW5KVHQ4T1lzYlNpclBEVzAwUGQwbDZJU1o1UHU2MnU3SFlQb2dtYmxRbjA?oc=5",
       "date": "2026-11-11"
     },
     {
       "title": "DFL trifecta returns to Minnesota Capitol for 94th Legislature",
-      "source": "KTTC | Rochester, MN",
+      "source": "KTTC",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYnpCWTFTRTFfczgyX000cndsSXFnenV4dzhnczNpc0d6NEI4aGpHSlotTjdRNXE2d2tLbVhMSmJ4SWJTREFYYjlJR0xkZzloVXdrUVZ6VFdWSUxqSkl5MXFoWTl4bVJOTk95Tm4zYmFPLVlPOXRscm9kT3pYbW94SWQwc3FRWDZmMXNzaWZMUC1wd9IBpgFBVV95cUxQb0NycHo2SGRxUEdGX2pLcmFFS0R4LTRPT1ZCbkQxTjBxWHNBTzBPMUt2WmxBdGdaUlF2TC1yNWQyTWoyTGNmeUI4YWNvX3J6TTNsdURpaTN1dDFCYnVhcExuNUhPa05Yd0o2VHlTaDdTRFltZF9JS01ZSEJjUThaa0NmTThXN2dxRlNaemRub2RJNl84dVczSmM2dnFWSUlKOVFlOGVn?oc=5",
       "date": "2026-11-09"
     },
@@ -83,7 +89,7 @@
     },
     {
       "title": "Legislative caucuses elect new leaders, discuss election results ahead of new legislative session",
-      "source": "KTTC | Rochester, MN",
+      "source": "KTTC",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQS21kQ0ltT1dSVmRtbXpnb2YxNTN0bW9fYmZGbzRib185SFpxN0dqQU1rNE1HWkZETjZmOTN1eW1YTXp0T3NKNlRpZWcyNHRUSHFlUzBWMVVSTlFHVVJySjRFdXMyQWpOcG9PTThHc2JDaURxQW9nZzl1VWo3Ti1Lb3lOVEUxZ1dZTVo0cW5TVDcwQ2FHdWVKWHB3WVJYWFdvV21MbXdickY4ZGhpYXpROUxxNEFHaC1BU3A4aFhPOURUMVJD0gHYAUFVX3lxTE5oZ0Nqcy01NlJmT21pT3FzVlZ2MVNpTzBFamJtV3REejc5aHFDRFhwdVdGeHl0cWhBdGdKeTlSTy1zSTRNV05TeGNoZl9Fc2Via25ZVnhqallVZC1ySHVzeDZyLUk4dzlWUDdnSEtrQ3VYLUxhRjZhVks5ZW11Vlo3MTN6MUhSS0hDRmJOU0FTS2tPb2FsdDFuLVFpd2lmNmYxQmZOMENlUldzZ2pzZERVNHJfM1ZWZUhUUmcycVJCNG9QRkhLbkVIS0hJQzYwOEE1OGlVTFY4UA?oc=5",
       "date": "2026-11-06"
     },
@@ -103,12 +109,6 @@
       "title": "Democrats flip at least 8 seats in MN House, gain control of state legislature",
       "source": "kare11.com",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMDFhUkRvUHFXMWRmZF9XQ0RHYlBnYW5HbGJsVzR2MGc0S3RtQW1MTkx1b2IyWHhuc2dVZkhRLWpFRDR2WXI3UTdJbGxhNXNKUU51N0RzaXRrNWdjQVowS1hTQk5ad2ZwT1g2MHdOcGx6NXFGWHhfdVUyWXV3eUxxNVI1a000Tzd4dE00bTVsTWd4YnA0bi1rNlZVaUk2OUZpazZXYi1lVWZIY050ZFd0eGJMR1pfenkxcVItQ0VBeHBGanNOb0RhbmhvbFA?oc=5",
-      "date": "2026-11-04"
-    },
-    {
-      "title": "Minnesota Democrats secure majorities in state House and Senate",
-      "source": "Minnesota Reformer",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOE9yNmR5b1ZZRUdpOVpGc21zVXE3YzVkVnFBYU1wLUpjZEZHbE9WSXVOR1ptRjU2N1RPZjkwOC1yQ3RIMEpIN2R4NjdkMzJSemxEWjdIc3VOX19mN000VUhtWGd3TTlLajVwYjljWUFDVXlVVlZRaEI2OWVBUUVWSURIVDJsTVN6MENTQV9TUFJsUjVxNjlEZFphMlJmN2ZIWjFvSWNIMVg?oc=5",
       "date": "2026-11-04"
     },
     {
@@ -178,10 +178,10 @@
       "date": "2026-08-25"
     },
     {
-      "title": "New Minnesota laws tackle domestic violence response and prevention",
-      "source": "MPR News",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOXlqUDA5MXFSbGFVd3pCWlIyNnFBbHBBbndfMGN3M3l1dC1LeU03eFZ4bUtKYUlwandXb2JNLU5GQlNzMTI5N1JFelZlenJsS2t3R05PSTR3b0dDVHZtbVdnZ1lxOUhsdXRWNnF4dGgwUWpMV191UGxZTlo5Y05TSm9sUUNGV3VROWhGZ1VteFpNNUdCajh2ZVRXaVM1bXplaVJMMnl1RnFHaWVs?oc=5",
-      "date": "2026-07-31"
+      "title": "DFL-Authored Flock Camera Legislation to Return in 2027",
+      "source": "Minnesota Senate DFL",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVE40LTdyWnlzT2JQanlqb3B5YmdrSFFYSV9zdVpiTFNoSFpkOFQzRTRxNmlsM1IxQ0ZRRWxNeUoyeUdWQmRSOGlGbUZOa09LNUVLU2VaYmY1M0FWVjBpWXZJUHp3aWZqdWxLVC1NVXJvUGRiMUNCTzl1OU1GMWxjd0k3TQ?oc=5",
+      "date": "2026-08-21"
     }
   ]
 }
