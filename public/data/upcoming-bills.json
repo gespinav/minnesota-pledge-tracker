@@ -1,8 +1,14 @@
 {
-  "generated": "2026-12-04T09:19:28.914Z",
+  "generated": "2026-12-04T19:57:12.441Z",
   "source": "Google News RSS — Minnesota Legislature queries (trusted MN sources only)",
   "note": "A legislative news bulletin, limited to Minnesota government/official sources and established Minnesota news organizations. Every item links to the original publisher; the app aggregates headlines, it does not author or fabricate bill content. For authoritative bill status and upcoming votes, use the official trackers linked in the app.",
   "items": [
+    {
+      "title": "Senator Hauschild Responds to State Budget Forecast, Emphasizes Property Tax Relief and Economic Competitiveness",
+      "source": "Minnesota Senate DFL",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQakNfblU4ZURRbHJwcGhPN1ZvN2k1QlFUa1REdGt3dVBCM1RVMXJxQ3pzbW54U0xPaWtpTXY5OGJaN0otSmJZbUg1LWxwX3pOUzN1UHVRX2FFSXBKbi1SZVp3RmJ5OTVTYXJOZkNmdUZnLVBiS1JiNDRnMnJWcVdBeU5SSjRSdjJOOEdGdExuc1UwbnZ0MmlSbDllYzhDUlRTaF9zbWZWekg2TDh1d0lxRktHS0Y0T0MwYmo3eDExbmc0US1VNnhRQk1FMW8zQQ?oc=5",
+      "date": "2026-12-03"
+    },
     {
       "title": "State budget forecast projects $5.7 billion surplus, warns of future shortfall",
       "source": "Minnesota House of Representatives (.gov)",
@@ -20,12 +26,6 @@
       "source": "MPR News",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYTRMU0lZblB1ZHhXYzU2c3ZUdEZjQ203OC1VWjdhUThkRG5iM3haTUV4ZTFNYWdGdWctQ29OVTRpbDNEZXlWWVc5YVMxVEhfQ2VUckFYbnlPRXIzYzRVdmdSemJZM1JJSmZZRUJJTGt3OVdsQzRPa3NndmRWZ28wcGtCeDhsblVDd2xfanBqTjRRUno1TDhIeE4za2RBY0hET2U5VmVqRHFZdUtFZ3c0?oc=5",
       "date": "2026-12-02"
-    },
-    {
-      "title": "U.S. Senate passes controversial permitting bill that could impact Boundary Waters",
-      "source": "Sahan Journal",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUjAwWEQ2cGNPakNmaXN3Y1Q4RXpYSktRQlhyVnpORVp5QnU2M0h6azhXNk5UMFJCa0hza09xTndxdDdWNmtaT3VkNVcycjJoVng5djQwUWtGRjdIV2pDUU5yd0Z2TGpkY1lGNVg1YV9qQ2RaVnIxdmVlSy1nZjhMODA3YXQyZE1oV3lHdG1EWWxRR1p3ZzF1aW1wLTZYN1JBQXZ6Ulk4YVp6WWlWeHZXRVd3?oc=5",
-      "date": "2026-11-20"
     },
     {
       "title": "House committee, division chairs named for 2027-28 biennium",
@@ -80,12 +80,6 @@
       "source": "Mankato Free Press",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTWJEWFNMTWJCeC1MTEw1bnJvR3l1T19EZzVrM0V6ZlJRS2tJcGN0em91X1QxMDFfQjNYZVp3YUNLZ01ZVzVmUERnVGU2cmppbW9xWnk3V1NFVmIzbGZPY0ZLNmVlNjJVNXNzZWpfUDh3N05DdlBLSkpCTGdSMlFfZTZmaWczdmN1NlloakpCS1Z2aTR4WjBZNzZhbThWUzhwSlo0OTZWa2w0emF6dWFOWWM4enhNMVJqOTZRT1lpUlJNUGdualVkMmFaRE82bTZrckY4end3WDM1aGUtWng0bm53cw?oc=5",
       "date": "2026-11-09"
-    },
-    {
-      "title": "Petition seeks to start design contest for Minnesota’s ‘I voted’ stickers",
-      "source": "MPR News",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMGZtQVZKV1Y5d0tSWXB2UVp1c0JOZ1VuNklhV0tIZlJCaEdLOXJwMzdjdHdCeERheDBwWHM1WWROOENPaldhZ3F5ZTc1YW9jRU5ScXFzZHhXa3R5T21xTEQxbTJjZnI2NFRsaTBWVGtzZjhNdHlPSVgxaWp1WUZPV3M2ekZLX0JxOWFQNlBzUHlWalhGOTF6TnlwVmlpdw?oc=5",
-      "date": "2026-11-06"
     },
     {
       "title": "Legislative caucuses elect new leaders, discuss election results ahead of new legislative session",
@@ -178,10 +172,16 @@
       "date": "2026-08-25"
     },
     {
-      "title": "DFL-Authored Flock Camera Legislation to Return in 2027",
-      "source": "Minnesota Senate DFL",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVE40LTdyWnlzT2JQanlqb3B5YmdrSFFYSV9zdVpiTFNoSFpkOFQzRTRxNmlsM1IxQ0ZRRWxNeUoyeUdWQmRSOGlGbUZOa09LNUVLU2VaYmY1M0FWVjBpWXZJUHp3aWZqdWxLVC1NVXJvUGRiMUNCTzl1OU1GMWxjd0k3TQ?oc=5",
-      "date": "2026-08-21"
+      "title": "Boundary Waters fires ease, but officials warn risk remains",
+      "source": "Axios",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQR3dyYmlMSFR2TW5VTzBWeElOY0xoR0hSYUMzZGhnbGM1OTgzNVlWbmlrRXpVQ05JZlpnVU8ybk1oRG9vNWF3czU5Tzhka1RWZnFGeWtwODBtS1ZxMFJYbUVwWklNRzZtRFJQLXlsZ2NuY3VVVEgxUmhhYlRVckctNFpzUDYxS2Vzb1JqaEdpejhaWFl4SGF3bW1fcVBfWHNlQTI0ajhzWHJETEp2RUJtWjdkazVCajBvZFVZckZTcS14UGNHRnhV?oc=5",
+      "date": "2026-08-06"
+    },
+    {
+      "title": "New Minnesota laws tackle domestic violence response and prevention",
+      "source": "MPR News",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOXlqUDA5MXFSbGFVd3pCWlIyNnFBbHBBbndfMGN3M3l1dC1LeU03eFZ4bUtKYUlwandXb2JNLU5GQlNzMTI5N1JFelZlenJsS2t3R05PSTR3b0dDVHZtbVdnZ1lxOUhsdXRWNnF4dGgwUWpMV191UGxZTlo5Y05TSm9sUUNGV3VROWhGZ1VteFpNNUdCajh2ZVRXaVM1bXplaVJMMnl1RnFHaWVs?oc=5",
+      "date": "2026-07-31"
     }
   ]
 }
