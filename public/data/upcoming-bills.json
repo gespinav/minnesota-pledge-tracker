@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T23:30:59.096Z",
+  "generated": "2026-12-06T04:26:44.310Z",
   "source": "Google News RSS — Minnesota Legislature queries (trusted MN sources only)",
   "note": "A legislative news bulletin, limited to Minnesota government/official sources and established Minnesota news organizations. Every item links to the original publisher; the app aggregates headlines, it does not author or fabricate bill content. For authoritative bill status and upcoming votes, use the official trackers linked in the app.",
   "items": [
@@ -19,6 +19,12 @@
       "title": "Brighter Minnesota budget forecast projects $5.7B surplus for DFL-controlled government",
       "source": "MPR News",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOODREVjlBbmthSEJIZXcycmhQYkhLZGNDdjJacGRRZU81ZmFjdHJFU1JBN1ZkNlhTZk5mWGhzcFdXX3NERkVoSGVhSXJoMElmeVRjR0xSQTdTTVVWY241S3U1TFFfVGxub1RVRkVhVlo1VkJSb2I4bXZQZ2NwVnl0OWFLbk5yNUJQd29NcWRPcW1tMDRWZTM2RWtPMFpkcGVxUFNnVmZWTVNuRjFYclFXbGt0UmdmUGhhQlRjSmFVaThKNDh6RGhNS21zWkg?oc=5",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Session Daily Home",
+      "source": "Minnesota House of Representatives (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5EeE1FQlRTSWUyaWdaWU5YbDBiblBVTHNpcVEzMzMybUVOazNIN08yYkNhSTl0dHFwY1Nmdm96aVFZcDRfZ0xRMnVEV3c0ZWM?oc=5",
       "date": "2026-12-03"
     },
     {
@@ -118,6 +124,12 @@
       "date": "2026-11-04"
     },
     {
+      "title": "Minnesota DFL House leader says affordability will be top priority as party takes control",
+      "source": "MPR News",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQS2gxYmdlcndDckF3NERueFJUTmZqU0J3bmFKWGFSZnJPRUQ2Q2NtSzV5dk1Ld1RsY2ZFcWlqNE0tS1JwSzRIQ0szUGlBMXY0M3N2REswX1R2eGFIdTRXbVhsOFA5d1NEdXFHMDVUSkc0a0JQNVBfMXZBcUR4RTZSbHdvUHhmbDh3dnBHbnZUX1pnUEdkOFJaM01fZWZ1UG1mTlpvMzNDTlM2MmxzZ0R2eFlJb1BOWldiN0pjeW8zU3hObWNjcFNVaFU0WjM?oc=5",
+      "date": "2026-11-04"
+    },
+    {
       "title": "Party like it’s 2023: Just a few years after the ‘trifecta,’ the DFL retakes the Legislature",
       "source": "MinnPost",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUzh5aTBYZ3pMY054aXdrV1BqSExEcmc4dC1XOFl6VWI2MzVUTXhoanRxcUJZdzVMc203UjduakZmd0tJN3NoTHkwcFNWRmRQQXd2NUlqZFlGR0t3czNxNG92dllNSWc0aS1BTHJXSTdqakw3cGZNRHA3bkhjV2lUQ05xYjg4SDFXSEllMExlSVZ1NmJpZTZmUVU1cG1BX2pkVGRKdmIyQWwzLTduU09Ialk3enBnVVhXdmFvRno3UWtVS0NDWldGbTEwc3Z1Qk5yNXNaemF3Q3Y?oc=5",
@@ -170,18 +182,6 @@
       "source": "Minnesota House of Representatives (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUMWtLVjQwb1MxTjdKZjhMRXdvSG9jLVB3bTJOaEdfM1NXVlYxV2pnUkxVc1ItWGpxZFU1cTRNOXBZM2pMVGF1N3RwVWpzM1RYeVBTWVNtYkF1QVNsWEE?oc=5",
       "date": "2026-08-26"
-    },
-    {
-      "title": "Engage with your House at the Great Minnesota Get-Together",
-      "source": "Minnesota House of Representatives (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGeGlmU1FWbHMwNk0xSUphUlV0OWxpQWFTODJ0VEtmdHF0amhnb0EtVkw0V3k4NFJUTHhLb2ZDTGZUTWZKNzFILS00MEhadE1kbVVVdEdmazJaN3FlSUE?oc=5",
-      "date": "2026-08-25"
-    },
-    {
-      "title": "Boundary Waters fires ease, but officials warn risk remains",
-      "source": "Axios",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQR3dyYmlMSFR2TW5VTzBWeElOY0xoR0hSYUMzZGhnbGM1OTgzNVlWbmlrRXpVQ05JZlpnVU8ybk1oRG9vNWF3czU5Tzhka1RWZnFGeWtwODBtS1ZxMFJYbUVwWklNRzZtRFJQLXlsZ2NuY3VVVEgxUmhhYlRVckctNFpzUDYxS2Vzb1JqaEdpejhaWFl4SGF3bW1fcVBfWHNlQTI0ajhzWHJETEp2RUJtWjdkazVCajBvZFVZckZTcS14UGNHRnhV?oc=5",
-      "date": "2026-08-06"
     }
   ]
 }
