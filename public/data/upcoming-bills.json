@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T05:49:39.042Z",
+  "generated": "2026-12-08T17:16:38.414Z",
   "source": "Google News RSS — Minnesota Legislature queries (trusted MN sources only)",
   "note": "A legislative news bulletin, limited to Minnesota government/official sources and established Minnesota news organizations. Every item links to the original publisher; the app aggregates headlines, it does not author or fabricate bill content. For authoritative bill status and upcoming votes, use the official trackers linked in the app.",
   "items": [
@@ -95,7 +95,7 @@
     },
     {
       "title": "Legislative caucuses elect new leaders, discuss election results ahead of new legislative session",
-      "source": "KTTC",
+      "source": "KTTC | Rochester, MN",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQS21kQ0ltT1dSVmRtbXpnb2YxNTN0bW9fYmZGbzRib185SFpxN0dqQU1rNE1HWkZETjZmOTN1eW1YTXp0T3NKNlRpZWcyNHRUSHFlUzBWMVVSTlFHVVJySjRFdXMyQWpOcG9PTThHc2JDaURxQW9nZzl1VWo3Ti1Lb3lOVEUxZ1dZTVo0cW5TVDcwQ2FHdWVKWHB3WVJYWFdvV21MbXdickY4ZGhpYXpROUxxNEFHaC1BU3A4aFhPOURUMVJD0gHYAUFVX3lxTE5oZ0Nqcy01NlJmT21pT3FzVlZ2MVNpTzBFamJtV3REejc5aHFDRFhwdVdGeHl0cWhBdGdKeTlSTy1zSTRNV05TeGNoZl9Fc2Via25ZVnhqallVZC1ySHVzeDZyLUk4dzlWUDdnSEtrQ3VYLUxhRjZhVks5ZW11Vlo3MTN6MUhSS0hDRmJOU0FTS2tPb2FsdDFuLVFpd2lmNmYxQmZOMENlUldzZ2pzZERVNHJfM1ZWZUhUUmcycVJCNG9QRkhLbkVIS0hJQzYwOEE1OGlVTFY4UA?oc=5",
       "date": "2026-11-06"
     },
@@ -124,10 +124,22 @@
       "date": "2026-11-04"
     },
     {
+      "title": "Minnesota Democrats secure majorities in state House and Senate",
+      "source": "Minnesota Reformer",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOE9yNmR5b1ZZRUdpOVpGc21zVXE3YzVkVnFBYU1wLUpjZEZHbE9WSXVOR1ptRjU2N1RPZjkwOC1yQ3RIMEpIN2R4NjdkMzJSemxEWjdIc3VOX19mN000VUhtWGd3TTlLajVwYjljWUFDVXlVVlZRaEI2OWVBUUVWSURIVDJsTVN6MENTQV9TUFJsUjVxNjlEZFphMlJmN2ZIWjFvSWNIMVg?oc=5",
+      "date": "2026-11-04"
+    },
+    {
       "title": "Party like it’s 2023: Just a few years after the ‘trifecta,’ the DFL retakes the Legislature",
       "source": "MinnPost",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUzh5aTBYZ3pMY054aXdrV1BqSExEcmc4dC1XOFl6VWI2MzVUTXhoanRxcUJZdzVMc203UjduakZmd0tJN3NoTHkwcFNWRmRQQXd2NUlqZFlGR0t3czNxNG92dllNSWc0aS1BTHJXSTdqakw3cGZNRHA3bkhjV2lUQ05xYjg4SDFXSEllMExlSVZ1NmJpZTZmUVU1cG1BX2pkVGRKdmIyQWwzLTduU09Ialk3enBnVVhXdmFvRno3UWtVS0NDWldGbTEwc3Z1Qk5yNXNaemF3Q3Y?oc=5",
       "date": "2026-11-04"
+    },
+    {
+      "title": "Interactive: Predict which party will control Minnesota's Legislature",
+      "source": "Star Tribune",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQS0VmblpUVFJ2clV2OWxrVVRaYUJlZXlsSVJqTmdTSHdfN2QxNGhWa1lVZmNnTHBBTm5nbG5WOXRObXBfeGpHeW9XSjhuVHpFOEZ1TmhSb3lwNUU5NkwxRmpTZ1duVEdURVphUmNMOTVQWmtlTUhtSF9WNVFKd2lxa2J6SzdWcUR6OEdESmp4Q2xKRWRLU1dQQ1E1c0Jtd0RrcnA3VzllaEZOZEZaU21RaEhJVjMxdGZ1clQydURZZ0xfMnJYMWc?oc=5",
+      "date": "2026-10-20"
     },
     {
       "title": "Group challenges 1,400-page Minnesota law passed in 2024 over constitutionality",
@@ -170,18 +182,6 @@
       "source": "Star Tribune",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSXZFNWZtVGo2YXNQWFh5QVBUWjkwdkhYLVpIdEJJNWlxNldzLUpaNVZhWkJzeElRYUdkRmtVcDRsTFBfeVdWTkNvelk0amxMWUt6NDJ3MUFZR1dqbDJrc3IwRWhMaGpWSWRNby04QzVfN29PTE9rS0JIR2RVamZaV29IQW1pcDEzMEw4Z1o0VktBYmpHQ2E2WFA1VmZFUGVmeUJmMEVGN1c?oc=5",
       "date": "2026-09-09"
-    },
-    {
-      "title": "Statewide fire service assessment",
-      "source": "Minnesota Department of Public Safety (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVHQ0VFFzcHZyZExSMl90WGRIQ2VINC1mbngwY2I5c1RKYXQwRE5IN003Nm9HQzNSYndBX0JPX2ltVUtnRFV0MVFfTzNwanpWM250Y0NYVnMwejJxcWpRb2xWdGw3eVQ4UG9UTEpCYVJuandBNjRkVHFhRkh6NXplQUFrcw?oc=5",
-      "date": "2026-09-08"
-    },
-    {
-      "title": "Bipartisan commission sets timeline for hiring state inspector general",
-      "source": "Minnesota House of Representatives (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUMWtLVjQwb1MxTjdKZjhMRXdvSG9jLVB3bTJOaEdfM1NXVlYxV2pnUkxVc1ItWGpxZFU1cTRNOXBZM2pMVGF1N3RwVWpzM1RYeVBTWVNtYkF1QVNsWEE?oc=5",
-      "date": "2026-08-26"
     }
   ]
 }
