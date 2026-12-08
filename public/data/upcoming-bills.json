@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T17:39:45.402Z",
+  "generated": "2026-12-08T05:49:39.042Z",
   "source": "Google News RSS — Minnesota Legislature queries (trusted MN sources only)",
   "note": "A legislative news bulletin, limited to Minnesota government/official sources and established Minnesota news organizations. Every item links to the original publisher; the app aggregates headlines, it does not author or fabricate bill content. For authoritative bill status and upcoming votes, use the official trackers linked in the app.",
   "items": [
@@ -7,6 +7,12 @@
       "title": "New federal law overhauls project permitting: What does it mean for the region and Minnesota?",
       "source": "MPR News",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQjQ2cklidWNmMk1taEg1V3ltSy0xbGN1TS1DMkxsZjRsM3dkVkQxeWZIeFNvOG5kY3I4Y1VTZVNIYVZPZU90NThqek1DUWQ5QVB4Ynp6dTZydWpXd2JZOHFFYTFKS05oblNkV29pNkdVTWJlMmFFNzRuTUlqcWkwWUdYWTNtdVpCamRvbk95bGV0VWl3aWRoYlV0c3dTNy1DMU9VREdRVUVuMDE0RDRJRFA5ZndfZFJEQTF5NEY2cnBub0Zsdjh5cVEwMUY?oc=5",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Senate and House Ag Committee Leaders Release Negotiated Farm Bill, Call on Congress to Act",
+      "source": "Senate Committee On Agriculture, Nutrition & Forestry (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNcFpUY0xFOUUxNExkRXZMeW54S2NnaVZGaElxZ0pzZFJYSEs0ZVo0ZndVSmVIM010aUpVN2dwMnpvRzFKUlk3LXVPa3BpSkl4anlibGlBb1VGZHAyTGl2NXhVM2hWbzJFS29iSUVCWW5CeDdZNEFnUHNLSnUxRFBVWFBUNHBxaVpJRUlzOUtDSU9xMERGMjlOLVdYenctb3drcXVGQWpiRUUtQVllWEp0cHBkQnp5OXlRaWloQVlSU2ZHeWtfdmNMQ0x1NWQ4cllWX1BGWkZVZW5PdnBEOHllUnFQNTJtaVU?oc=5",
       "date": "2026-12-07"
     },
     {
@@ -25,12 +31,6 @@
       "title": "Brighter Minnesota budget forecast projects $5.7B surplus for DFL-controlled government",
       "source": "MPR News",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOODREVjlBbmthSEJIZXcycmhQYkhLZGNDdjJacGRRZU81ZmFjdHJFU1JBN1ZkNlhTZk5mWGhzcFdXX3NERkVoSGVhSXJoMElmeVRjR0xSQTdTTVVWY241S3U1TFFfVGxub1RVRkVhVlo1VkJSb2I4bXZQZ2NwVnl0OWFLbk5yNUJQd29NcWRPcW1tMDRWZTM2RWtPMFpkcGVxUFNnVmZWTVNuRjFYclFXbGt0UmdmUGhhQlRjSmFVaThKNDh6RGhNS21zWkg?oc=5",
-      "date": "2026-12-03"
-    },
-    {
-      "title": "Session Daily Home",
-      "source": "Minnesota House of Representatives (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5EeE1FQlRTSWUyaWdaWU5YbDBiblBVTHNpcVEzMzMybUVOazNIN08yYkNhSTl0dHFwY1Nmdm96aVFZcDRfZ0xRMnVEV3c0ZWM?oc=5",
       "date": "2026-12-03"
     },
     {
@@ -83,7 +83,7 @@
     },
     {
       "title": "DFL trifecta returns to Minnesota Capitol for 94th Legislature",
-      "source": "KTTC",
+      "source": "KTTC | Rochester, MN",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYnpCWTFTRTFfczgyX000cndsSXFnenV4dzhnczNpc0d6NEI4aGpHSlotTjdRNXE2d2tLbVhMSmJ4SWJTREFYYjlJR0xkZzloVXdrUVZ6VFdWSUxqSkl5MXFoWTl4bVJOTk95Tm4zYmFPLVlPOXRscm9kT3pYbW94SWQwc3FRWDZmMXNzaWZMUC1wd9IBpgFBVV95cUxQb0NycHo2SGRxUEdGX2pLcmFFS0R4LTRPT1ZCbkQxTjBxWHNBTzBPMUt2WmxBdGdaUlF2TC1yNWQyTWoyTGNmeUI4YWNvX3J6TTNsdURpaTN1dDFCYnVhcExuNUhPa05Yd0o2VHlTaDdTRFltZF9JS01ZSEJjUThaa0NmTThXN2dxRlNaemRub2RJNl84dVczSmM2dnFWSUlKOVFlOGVn?oc=5",
       "date": "2026-11-09"
     },
@@ -148,6 +148,12 @@
       "date": "2026-10-10"
     },
     {
+      "title": "How Lisa Demuth ‘floated to the top’ to lead Minnesota Republicans",
+      "source": "MinnPost",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaFZSM0RCcktJRGo5YjFSMEFKaGlRdFNudGdKNTRZMDdQc3hVVi1IOG8tMDNMNnZqYnpsN0Zyd0l0SXBMZTJOMFlTWWk0Tk5hR1FKckd4REpPbm9HWTZNWFZWeWE0SmJsUl9qRzJvTzJ1V0N5RFpiNEhoNTA4UDgwQjlTTWIyLV9TUmRvQU9ybXk2YTZteUFtWndWdml3dTE3M3lsb3pRRHdJUmVf?oc=5",
+      "date": "2026-10-02"
+    },
+    {
       "title": "All 201 Minnesota legislative seats are on November’s ballot. These are the most competitive",
       "source": "MPR News",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRkVGa3JrYUJkRmEwVTNQbENLQ1cwcG1aVktOOWUtWVItdnUyX2c2bDYxQnY4NkRrS3ZLNlFheHl4YjZZY09ra0VKa3pkeXNBSk5GV3RWUGJEV2F6bjJSb0JDaE90MVhxYUR2RlI2MWplb29aOXNWT2swQXUzSEl0b1N3Y2FLb1Qyaks1UDBQYnd2LWJoV1hjczVVNjByaVlnTGRoeXpB?oc=5",
@@ -176,12 +182,6 @@
       "source": "Minnesota House of Representatives (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUMWtLVjQwb1MxTjdKZjhMRXdvSG9jLVB3bTJOaEdfM1NXVlYxV2pnUkxVc1ItWGpxZFU1cTRNOXBZM2pMVGF1N3RwVWpzM1RYeVBTWVNtYkF1QVNsWEE?oc=5",
       "date": "2026-08-26"
-    },
-    {
-      "title": "Boundary Waters fires ease, but officials warn risk remains",
-      "source": "Axios",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQR3dyYmlMSFR2TW5VTzBWeElOY0xoR0hSYUMzZGhnbGM1OTgzNVlWbmlrRXpVQ05JZlpnVU8ybk1oRG9vNWF3czU5Tzhka1RWZnFGeWtwODBtS1ZxMFJYbUVwWklNRzZtRFJQLXlsZ2NuY3VVVEgxUmhhYlRVckctNFpzUDYxS2Vzb1JqaEdpejhaWFl4SGF3bW1fcVBfWHNlQTI0ajhzWHJETEp2RUJtWjdkazVCajBvZFVZckZTcS14UGNHRnhV?oc=5",
-      "date": "2026-08-06"
     }
   ]
 }
