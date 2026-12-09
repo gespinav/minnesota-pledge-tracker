@@ -1,8 +1,20 @@
 {
-  "generated": "2026-12-09T02:56:35.363Z",
+  "generated": "2026-12-09T19:30:15.232Z",
   "source": "Google News RSS — Minnesota Legislature queries (trusted MN sources only)",
   "note": "A legislative news bulletin, limited to Minnesota government/official sources and established Minnesota news organizations. Every item links to the original publisher; the app aggregates headlines, it does not author or fabricate bill content. For authoritative bill status and upcoming votes, use the official trackers linked in the app.",
   "items": [
+    {
+      "title": "Minnesota counties rejoice at possible delay to SNAP cuts",
+      "source": "MPR News",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbzBxSWU1bnIzX0RIQWlMaXRfZHNia2JxWmxnX3pEQlV4SlFJWkVQUVl1WXQzc2xpaEVmZzBGN2dYUDIzaFFLaF9SMXotRVZ5VkdMak5MVXU3aHprUkNybVhob3Z2LWJpNGt2bW9TTmR0R3pPbEpsRjNYU21SLTh6SXRnUmp2ZWNFZGRjdlVVMHJYNXYxYUJmbE9sR2VXRGFJalE?oc=5",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Minnesota rideshare drivers advocate for law change to form union",
+      "source": "MPR News",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdG9JX3dPSjM3MmxzbUJGVTYzV0p1MXNyLWR6NlppOFB5U3hJNDhqQlZuLVZLRWJ6eFZHdWhfOVMzVGNwWUdSNEE2QTBINmwzXzBBWE9xX3A3MTltTWs3MGxnQ3J0cE5VZXQ0cmZMYTI2Z2NiZWszRjBvY0FyM3hrQTAwUTlXUVB5N3hNWE4xZGl4QmVLQTFLOWRlQVJ5QV9V?oc=5",
+      "date": "2026-12-07"
+    },
     {
       "title": "New federal law overhauls project permitting: What does it mean for the region and Minnesota?",
       "source": "MPR News",
@@ -77,7 +89,7 @@
     },
     {
       "title": "Upcoming budget forecast will dictate direction of 2027 legislative session",
-      "source": "KTTC",
+      "source": "KTTC | Rochester, MN",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORFVFMmhKWkNpVlhuem9aUzhvUGY3OFJEWUI0bm5WY3pxSGM2ZENRYXBySlljWjFJVnBwTzhVMENiMlRTdmFuem93b1FnX3duZkFILVYzdG53UVA0cEN6QUhKc0VIX1VXUTJYZVpyOUs4LW5tX3RjVFVkUjhLWkF0amxNVmJaYTdoYlFJcjdLZ0MtNlM5eExMNFQ2eWpCR3J6WU82YXpDMFbSAbwBQVVfeXFMUHBEUTdTUHEybmdUNlVRaThPSkJveFo1MjNrXzAyNmotaFEzV21VRHBqVkhuUENZSVkwbEREY3p1Wi0ybUhGRjFzLVhncWp1c3ljREdYbnFvNm9NVVhCVjBtOTE5YzJ4NGxSNFBzeUlMWng3VFdTTHZMYlNuN0JkdEl5NVFZcUFKcldXNXotM3loMW5KVHQ4T1lzYlNpclBEVzAwUGQwbDZJU1o1UHU2MnU3SFlQb2dtYmxRbjA?oc=5",
       "date": "2026-11-11"
     },
@@ -137,7 +149,7 @@
     },
     {
       "title": "Group challenges 1,400-page Minnesota law passed in 2024 over constitutionality",
-      "source": "KTTC",
+      "source": "KTTC | Rochester, MN",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSTk0aEpKOU81UElGNXlhV2tjMWFSNmg2YVhLZXMwUGEycHAwcEhSdW42eGdUNTB6U3JKV3hyZzloVmFFdWdYd215cUhMcWpvTEZNM3djOE12d2o2S0lEOG9ja0JHWngxRFA2czFMQ2x2bGdma3g0NmEyZHd1bVBLSnRlQlBnNzgtaTlIQUNzOHhwbkIwS25IVHVSRk5IVkUyT0JyZXhTakdCcFVG0gHAAUFVX3lxTE9IRDVESTJ4eE5iUXhBcmc1N210anFTc1Via1I5cGh1Ml9PVEF0dktiVko1YVY5cW5CUlZKel9yMVVEdnMzTW5Da3E0eHpFRW9aNGp6U2RVNHg2Z1VTLUlsbDVybmRiUDgzXzlQTmxFR3UtOXdkemtkMWxsWGN3RW5MVV84Q1k0T1FDcUFlZlZLWjcyOUxUWWdWX2M0NFhRUzZhclV4Tm1neDgxeVNCRGl5OHBRUkt4aENoSU85UHhRUw?oc=5",
       "date": "2026-10-19"
     },
@@ -170,18 +182,6 @@
       "source": "Minnesota Senate DFL",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZ0Q1ZXFFeEMzMnJMMFhNMldmT2tpQXIyaEFfeTc4eVJnNzVnaG9Nb2lPZEJTXzJFa1o4azB5czhCT1V6eElYc3lIaW01cG90SFQxWC1NY1hKY2V0aFFvc1M2bDhBY0hGdlBnQlpGb0UzYTdVRG4ySmYwMGVYc3J3eHhTblZqSS03aGlxeDc4Nk1QeER1YUR5cHBBajJVc1VoRTh5WFZFNjB5UVhISy1fcVB6TkNkYzlrd3hWWEpZMWkwcEJOaWRXM1dhWmphOWs?oc=5",
       "date": "2026-09-14"
-    },
-    {
-      "title": "Statewide fire service assessment",
-      "source": "Minnesota Department of Public Safety (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVHQ0VFFzcHZyZExSMl90WGRIQ2VINC1mbngwY2I5c1RKYXQwRE5IN003Nm9HQzNSYndBX0JPX2ltVUtnRFV0MVFfTzNwanpWM250Y0NYVnMwejJxcWpRb2xWdGw3eVQ4UG9UTEpCYVJuandBNjRkVHFhRkh6NXplQUFrcw?oc=5",
-      "date": "2026-09-08"
-    },
-    {
-      "title": "Bipartisan commission sets timeline for hiring state inspector general",
-      "source": "Minnesota House of Representatives (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUMWtLVjQwb1MxTjdKZjhMRXdvSG9jLVB3bTJOaEdfM1NXVlYxV2pnUkxVc1ItWGpxZFU1cTRNOXBZM2pMVGF1N3RwVWpzM1RYeVBTWVNtYkF1QVNsWEE?oc=5",
-      "date": "2026-08-26"
     }
   ]
 }
