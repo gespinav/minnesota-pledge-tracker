@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T17:16:38.414Z",
+  "generated": "2026-12-09T02:56:35.363Z",
   "source": "Google News RSS — Minnesota Legislature queries (trusted MN sources only)",
   "note": "A legislative news bulletin, limited to Minnesota government/official sources and established Minnesota news organizations. Every item links to the original publisher; the app aggregates headlines, it does not author or fabricate bill content. For authoritative bill status and upcoming votes, use the official trackers linked in the app.",
   "items": [
@@ -94,12 +94,6 @@
       "date": "2026-11-09"
     },
     {
-      "title": "Legislative caucuses elect new leaders, discuss election results ahead of new legislative session",
-      "source": "KTTC | Rochester, MN",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQS21kQ0ltT1dSVmRtbXpnb2YxNTN0bW9fYmZGbzRib185SFpxN0dqQU1rNE1HWkZETjZmOTN1eW1YTXp0T3NKNlRpZWcyNHRUSHFlUzBWMVVSTlFHVVJySjRFdXMyQWpOcG9PTThHc2JDaURxQW9nZzl1VWo3Ti1Lb3lOVEUxZ1dZTVo0cW5TVDcwQ2FHdWVKWHB3WVJYWFdvV21MbXdickY4ZGhpYXpROUxxNEFHaC1BU3A4aFhPOURUMVJD0gHYAUFVX3lxTE5oZ0Nqcy01NlJmT21pT3FzVlZ2MVNpTzBFamJtV3REejc5aHFDRFhwdVdGeHl0cWhBdGdKeTlSTy1zSTRNV05TeGNoZl9Fc2Via25ZVnhqallVZC1ySHVzeDZyLUk4dzlWUDdnSEtrQ3VYLUxhRjZhVks5ZW11Vlo3MTN6MUhSS0hDRmJOU0FTS2tPb2FsdDFuLVFpd2lmNmYxQmZOMENlUldzZ2pzZERVNHJfM1ZWZUhUUmcycVJCNG9QRkhLbkVIS0hJQzYwOEE1OGlVTFY4UA?oc=5",
-      "date": "2026-11-06"
-    },
-    {
       "title": "Minnesota Democrats pledge to work on lowering healthcare costs next session",
       "source": "CBS News",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSC0xVHdXZ2tadUdybTVBemQzMERQUEFZcVNRX0d0ak5pZUl3LVBybWVCYU5YaGZLLUZYdW40MVpZUGhMc3BuWWdDN1ViY0wyaVJvcjdQa01HUVdzMFMtRkdwc2ZQTE5GUVZkckFPdjRlVkl1NS1IVzhWeU1DVXl4OWFzdkpOeGtaWTIzeW9NODBZQjB2Tlkw?oc=5",
@@ -160,12 +154,6 @@
       "date": "2026-10-10"
     },
     {
-      "title": "How Lisa Demuth ‘floated to the top’ to lead Minnesota Republicans",
-      "source": "MinnPost",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaFZSM0RCcktJRGo5YjFSMEFKaGlRdFNudGdKNTRZMDdQc3hVVi1IOG8tMDNMNnZqYnpsN0Zyd0l0SXBMZTJOMFlTWWk0Tk5hR1FKckd4REpPbm9HWTZNWFZWeWE0SmJsUl9qRzJvTzJ1V0N5RFpiNEhoNTA4UDgwQjlTTWIyLV9TUmRvQU9ybXk2YTZteUFtWndWdml3dTE3M3lsb3pRRHdJUmVf?oc=5",
-      "date": "2026-10-02"
-    },
-    {
       "title": "All 201 Minnesota legislative seats are on November’s ballot. These are the most competitive",
       "source": "MPR News",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRkVGa3JrYUJkRmEwVTNQbENLQ1cwcG1aVktOOWUtWVItdnUyX2c2bDYxQnY4NkRrS3ZLNlFheHl4YjZZY09ra0VKa3pkeXNBSk5GV3RWUGJEV2F6bjJSb0JDaE90MVhxYUR2RlI2MWplb29aOXNWT2swQXUzSEl0b1N3Y2FLb1Qyaks1UDBQYnd2LWJoV1hjczVVNjByaVlnTGRoeXpB?oc=5",
@@ -178,10 +166,22 @@
       "date": "2026-09-28"
     },
     {
-      "title": "Opinion | What Minnesota Democrats will fight for in 2027",
-      "source": "Star Tribune",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSXZFNWZtVGo2YXNQWFh5QVBUWjkwdkhYLVpIdEJJNWlxNldzLUpaNVZhWkJzeElRYUdkRmtVcDRsTFBfeVdWTkNvelk0amxMWUt6NDJ3MUFZR1dqbDJrc3IwRWhMaGpWSWRNby04QzVfN29PTE9rS0JIR2RVamZaV29IQW1pcDEzMEw4Z1o0VktBYmpHQ2E2WFA1VmZFUGVmeUJmMEVGN1c?oc=5",
-      "date": "2026-09-09"
+      "title": "Senator Liz Boldon, Minnesota Families Call for Enforcement of State Laws Regarding Coverage of Home Care Nursing",
+      "source": "Minnesota Senate DFL",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZ0Q1ZXFFeEMzMnJMMFhNMldmT2tpQXIyaEFfeTc4eVJnNzVnaG9Nb2lPZEJTXzJFa1o4azB5czhCT1V6eElYc3lIaW01cG90SFQxWC1NY1hKY2V0aFFvc1M2bDhBY0hGdlBnQlpGb0UzYTdVRG4ySmYwMGVYc3J3eHhTblZqSS03aGlxeDc4Nk1QeER1YUR5cHBBajJVc1VoRTh5WFZFNjB5UVhISy1fcVB6TkNkYzlrd3hWWEpZMWkwcEJOaWRXM1dhWmphOWs?oc=5",
+      "date": "2026-09-14"
+    },
+    {
+      "title": "Statewide fire service assessment",
+      "source": "Minnesota Department of Public Safety (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVHQ0VFFzcHZyZExSMl90WGRIQ2VINC1mbngwY2I5c1RKYXQwRE5IN003Nm9HQzNSYndBX0JPX2ltVUtnRFV0MVFfTzNwanpWM250Y0NYVnMwejJxcWpRb2xWdGw3eVQ4UG9UTEpCYVJuandBNjRkVHFhRkh6NXplQUFrcw?oc=5",
+      "date": "2026-09-08"
+    },
+    {
+      "title": "Bipartisan commission sets timeline for hiring state inspector general",
+      "source": "Minnesota House of Representatives (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUMWtLVjQwb1MxTjdKZjhMRXdvSG9jLVB3bTJOaEdfM1NXVlYxV2pnUkxVc1ItWGpxZFU1cTRNOXBZM2pMVGF1N3RwVWpzM1RYeVBTWVNtYkF1QVNsWEE?oc=5",
+      "date": "2026-08-26"
     }
   ]
 }
