@@ -1,19 +1,19 @@
 {
-  "generated": "2026-12-11T04:51:20.025Z",
+  "generated": "2026-12-11T22:30:45.636Z",
   "source": "Google News RSS — Minnesota Legislature queries (trusted MN sources only)",
   "note": "A legislative news bulletin, limited to Minnesota government/official sources and established Minnesota news organizations. Every item links to the original publisher; the app aggregates headlines, it does not author or fabricate bill content. For authoritative bill status and upcoming votes, use the official trackers linked in the app.",
   "items": [
+    {
+      "title": "DFL Sen.-elect Kristy Janigo says the Legislature’s failure to pass one bill pushed her to run",
+      "source": "Minnesota Reformer",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeUpLSXFlYjV4aTF6MjBWWXRKRDFQeWtGX2tBdjFjTXNYcEhvVDBwWjhiOWdzdG1hdExEUjg0NkVTNjhLLTlyY0Joa1VMTmVUd2xMNW85X3g0VDg1UTNDUVFicTY3X2syQzF1N2Q4UTRIYVNZeFhSTnBNX1NYbzZfNXJsMHNzV3VNcmszaDJvMDRnSzJTeG9GWWFUYnBsN0RYbjlTTjB2YXRVdG5NYlBMYW9XLTNRakRtUUhsRXVESncxRWJHeG43Z2NLNTB1Ym8?oc=5",
+      "date": "2026-12-11"
+    },
     {
       "title": "Minnesota counties rejoice at possible delay to SNAP cuts",
       "source": "MPR News",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbzBxSWU1bnIzX0RIQWlMaXRfZHNia2JxWmxnX3pEQlV4SlFJWkVQUVl1WXQzc2xpaEVmZzBGN2dYUDIzaFFLaF9SMXotRVZ5VkdMak5MVXU3aHprUkNybVhob3Z2LWJpNGt2bW9TTmR0R3pPbEpsRjNYU21SLTh6SXRnUmp2ZWNFZGRjdlVVMHJYNXYxYUJmbE9sR2VXRGFJalE?oc=5",
       "date": "2026-12-09"
-    },
-    {
-      "title": "Minnesota rideshare drivers advocate for law change to form union",
-      "source": "MPR News",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdG9JX3dPSjM3MmxzbUJGVTYzV0p1MXNyLWR6NlppOFB5U3hJNDhqQlZuLVZLRWJ6eFZHdWhfOVMzVGNwWUdSNEE2QTBINmwzXzBBWE9xX3A3MTltTWs3MGxnQ3J0cE5VZXQ0cmZMYTI2Z2NiZWszRjBvY0FyM3hrQTAwUTlXUVB5N3hNWE4xZGl4QmVLQTFLOWRlQVJ5QV9V?oc=5",
-      "date": "2026-12-07"
     },
     {
       "title": "New federal law overhauls project permitting: What does it mean for the region and Minnesota?",
@@ -28,21 +28,15 @@
       "date": "2026-12-07"
     },
     {
-      "title": "State budget forecast projects $5.7 billion surplus, warns of future shortfall",
-      "source": "MN House of Representatives (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE56NGp0MGthTlZEaFJZa0xjWWFNQ1I4YVMyVGo1MWItSi1IMTdqT0dIbDRxNE9wWmItVGh5WUxDMUxhSHNocTRIbWtpQzByRk1IdnZNMjN6Q0lLVnoydEE?oc=5",
-      "date": "2026-12-03"
-    },
-    {
-      "title": "Brighter Minnesota budget forecast projects $5.7B surplus for DFL-controlled government",
-      "source": "MPR News",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOODREVjlBbmthSEJIZXcycmhQYkhLZGNDdjJacGRRZU81ZmFjdHJFU1JBN1ZkNlhTZk5mWGhzcFdXX3NERkVoSGVhSXJoMElmeVRjR0xSQTdTTVVWY241S3U1TFFfVGxub1RVRkVhVlo1VkJSb2I4bXZQZ2NwVnl0OWFLbk5yNUJQd29NcWRPcW1tMDRWZTM2RWtPMFpkcGVxUFNnVmZWTVNuRjFYclFXbGt0UmdmUGhhQlRjSmFVaThKNDh6RGhNS21zWkg?oc=5",
-      "date": "2026-12-03"
-    },
-    {
       "title": "Session Daily Home",
       "source": "MN House of Representatives (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5EeE1FQlRTSWUyaWdaWU5YbDBiblBVTHNpcVEzMzMybUVOazNIN08yYkNhSTl0dHFwY1Nmdm96aVFZcDRfZ0xRMnVEV3c0ZWM?oc=5",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "State budget forecast projects $5.7 billion surplus, warns of future shortfall",
+      "source": "MN House of Representatives (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE56NGp0MGthTlZEaFJZa0xjWWFNQ1I4YVMyVGo1MWItSi1IMTdqT0dIbDRxNE9wWmItVGh5WUxDMUxhSHNocTRIbWtpQzByRk1IdnZNMjN6Q0lLVnoydEE?oc=5",
       "date": "2026-12-03"
     },
     {
@@ -131,8 +125,20 @@
     },
     {
       "title": "DFL regains control of Minnesota House - Session Daily",
-      "source": "Minnesota House of Representatives (.gov)",
+      "source": "MN House of Representatives (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9GbXBJYUlIdHgyQjNjMlJaRnBGLXd2a1BqRnNfcUdXcmNaUFR5ajN1N2xxWi13cmVodjNsOWUzOXdvLTJvZEdaVG9jNF9LeDNPU1AxbHNZeXRQa2JZQ0E?oc=5",
+      "date": "2026-11-04"
+    },
+    {
+      "title": "Minnesota Democrats secure majorities in state House and Senate",
+      "source": "Minnesota Reformer",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOE9yNmR5b1ZZRUdpOVpGc21zVXE3YzVkVnFBYU1wLUpjZEZHbE9WSXVOR1ptRjU2N1RPZjkwOC1yQ3RIMEpIN2R4NjdkMzJSemxEWjdIc3VOX19mN000VUhtWGd3TTlLajVwYjljWUFDVXlVVlZRaEI2OWVBUUVWSURIVDJsTVN6MENTQV9TUFJsUjVxNjlEZFphMlJmN2ZIWjFvSWNIMVg?oc=5",
+      "date": "2026-11-04"
+    },
+    {
+      "title": "Minnesota DFL House leader says affordability will be top priority as party takes control",
+      "source": "MPR News",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQS2gxYmdlcndDckF3NERueFJUTmZqU0J3bmFKWGFSZnJPRUQ2Q2NtSzV5dk1Ld1RsY2ZFcWlqNE0tS1JwSzRIQ0szUGlBMXY0M3N2REswX1R2eGFIdTRXbVhsOFA5d1NEdXFHMDVUSkc0a0JQNVBfMXZBcUR4RTZSbHdvUHhmbDh3dnBHbnZUX1pnUEdkOFJaM01fZWZ1UG1mTlpvMzNDTlM2MmxzZ0R2eFlJb1BOWldiN0pjeW8zU3hObWNjcFNVaFU0WjM?oc=5",
       "date": "2026-11-04"
     },
     {
@@ -160,28 +166,22 @@
       "date": "2026-10-19"
     },
     {
+      "title": "Opinion | We’re pediatricians, and we hope you’ll vote for a safer Minnesota for children",
+      "source": "Star Tribune",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQnFJSWxneU1tc0VpeXBGTW41LWJkcTIxWUtfX3lPWWdKM3NRVkQ3OGpMVDJRREhsem1LU2N2bmdYLWZOU05nQk9SYjIzaW9ia2hKYVJKMEdudTFxcXk4T18tYUF6UkZCaVgya2ppYW1RZVhLeloxUmg5emtUT2pIQW9GYXdqLXluM3N1LXphRjMtQUFPQzVOVS1pbmJVR3BuOVNaS3Y5OVZ2el9uMXBfQmhZNmEtb282ZWZIMXB5SQ?oc=5",
+      "date": "2026-10-10"
+    },
+    {
+      "title": "All 201 Minnesota legislative seats are on November’s ballot. These are the most competitive",
+      "source": "MPR News",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRkVGa3JrYUJkRmEwVTNQbENLQ1cwcG1aVktOOWUtWVItdnUyX2c2bDYxQnY4NkRrS3ZLNlFheHl4YjZZY09ra0VKa3pkeXNBSk5GV3RWUGJEV2F6bjJSb0JDaE90MVhxYUR2RlI2MWplb29aOXNWT2swQXUzSEl0b1N3Y2FLb1Qyaks1UDBQYnd2LWJoV1hjczVVNjByaVlnTGRoeXpB?oc=5",
+      "date": "2026-09-29"
+    },
+    {
       "title": "Legislators Reflect on Data Center Listening Session with Rochester Residents",
       "source": "Minnesota Senate DFL",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeDVkdXY3RkFhYU9FVDBSOWMyUjd0OUx6WmxpbUtkMEM0S3hTb05tdGNEbkY5X19JV2JFZFhiSDhqZEI4WkxKY0M2ak9QbDAxT3RPUlB3SVB6T0ttX3N4QkpyLVNqZU82YWZoZUxMY0FEMHgwZnpGazk4dlNWb3NpMV81QUtYNDY4b3ZNa2FVV19Ea2V6Y25Dbm1acUtZYVhP?oc=5",
       "date": "2026-09-28"
-    },
-    {
-      "title": "Will Minnesota farmers get a farm bill this year?",
-      "source": "St. Cloud Times",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTUdFZ0NrX2dlQTR1ZFVXbHpGNHhRR1ZZWk1EMnVzX00tYVZTakFWZm1kU2xqSU43Um9MR0hPZVVWVW1uOTBaZjgyLVE5cW5tRGRxUGNVRVRuRDNNWFhKbzFIbmRhS2ZreXdQMmp0Z3F5SklNV1FzcjFfVGF2UW83cXA2Rm5naGFfeDU0Q3BZdVRkWkhHV0lVNjdGUWJKTUVFWHhuRlBCZEpGWU9nWXdsUXNSZE1FcDZ0SEVNZEtIZ1pNSWZIc0JJdjNKTnk2TmxzU1V2Uw?oc=5",
-      "date": "2026-09-18"
-    },
-    {
-      "title": "Senator Liz Boldon, Minnesota Families Call for Enforcement of State Laws Regarding Coverage of Home Care Nursing",
-      "source": "Minnesota Senate DFL",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZ0Q1ZXFFeEMzMnJMMFhNMldmT2tpQXIyaEFfeTc4eVJnNzVnaG9Nb2lPZEJTXzJFa1o4azB5czhCT1V6eElYc3lIaW01cG90SFQxWC1NY1hKY2V0aFFvc1M2bDhBY0hGdlBnQlpGb0UzYTdVRG4ySmYwMGVYc3J3eHhTblZqSS03aGlxeDc4Nk1QeER1YUR5cHBBajJVc1VoRTh5WFZFNjB5UVhISy1fcVB6TkNkYzlrd3hWWEpZMWkwcEJOaWRXM1dhWmphOWs?oc=5",
-      "date": "2026-09-14"
-    },
-    {
-      "title": "Statewide fire service assessment",
-      "source": "Minnesota Department of Public Safety (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVHQ0VFFzcHZyZExSMl90WGRIQ2VINC1mbngwY2I5c1RKYXQwRE5IN003Nm9HQzNSYndBX0JPX2ltVUtnRFV0MVFfTzNwanpWM250Y0NYVnMwejJxcWpRb2xWdGw3eVQ4UG9UTEpCYVJuandBNjRkVHFhRkh6NXplQUFrcw?oc=5",
-      "date": "2026-09-08"
     }
   ]
 }
