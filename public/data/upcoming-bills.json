@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T22:30:45.636Z",
+  "generated": "2026-12-12T12:36:16.500Z",
   "source": "Google News RSS — Minnesota Legislature queries (trusted MN sources only)",
   "note": "A legislative news bulletin, limited to Minnesota government/official sources and established Minnesota news organizations. Every item links to the original publisher; the app aggregates headlines, it does not author or fabricate bill content. For authoritative bill status and upcoming votes, use the official trackers linked in the app.",
   "items": [
@@ -16,6 +16,12 @@
       "date": "2026-12-09"
     },
     {
+      "title": "Klobuchar says goodbye to the U.S. Senate as she prepares for governor’s office",
+      "source": "Minnesota Reformer",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOX2hSbjhhVTFuMEhrZFhYMGtSclZNS2tqbUhndmI4ZEF2NWNGQzdoV2RFY194bDBnZXZ0VXZoRW0taG5ROWphWEkzeWNkY3pHalpmMFZicWQ5MXNiS2FTNEIzSlJBQTF2QWZmY2tLQU94VURndl9VcElOQjdUVnBFVERPYzZiUXh4NVNDR0NvTXRWWUVUUEVYOXVFWFpQVHBnSHg2Z3hOck9uN3d1ZmVfWnJkOTlkamxxdmlB?oc=5",
+      "date": "2026-12-08"
+    },
+    {
       "title": "New federal law overhauls project permitting: What does it mean for the region and Minnesota?",
       "source": "MPR News",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQjQ2cklidWNmMk1taEg1V3ltSy0xbGN1TS1DMkxsZjRsM3dkVkQxeWZIeFNvOG5kY3I4Y1VTZVNIYVZPZU90NThqek1DUWQ5QVB4Ynp6dTZydWpXd2JZOHFFYTFKS05oblNkV29pNkdVTWJlMmFFNzRuTUlqcWkwWUdYWTNtdVpCamRvbk95bGV0VWl3aWRoYlV0c3dTNy1DMU9VREdRVUVuMDE0RDRJRFA5ZndfZFJEQTF5NEY2cnBub0Zsdjh5cVEwMUY?oc=5",
@@ -28,15 +34,9 @@
       "date": "2026-12-07"
     },
     {
-      "title": "Session Daily Home",
-      "source": "MN House of Representatives (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5EeE1FQlRTSWUyaWdaWU5YbDBiblBVTHNpcVEzMzMybUVOazNIN08yYkNhSTl0dHFwY1Nmdm96aVFZcDRfZ0xRMnVEV3c0ZWM?oc=5",
-      "date": "2026-12-03"
-    },
-    {
-      "title": "State budget forecast projects $5.7 billion surplus, warns of future shortfall",
-      "source": "MN House of Representatives (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE56NGp0MGthTlZEaFJZa0xjWWFNQ1I4YVMyVGo1MWItSi1IMTdqT0dIbDRxNE9wWmItVGh5WUxDMUxhSHNocTRIbWtpQzByRk1IdnZNMjN6Q0lLVnoydEE?oc=5",
+      "title": "Brighter Minnesota budget forecast projects $5.7B surplus for DFL-controlled government",
+      "source": "MPR News",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOODREVjlBbmthSEJIZXcycmhQYkhLZGNDdjJacGRRZU81ZmFjdHJFU1JBN1ZkNlhTZk5mWGhzcFdXX3NERkVoSGVhSXJoMElmeVRjR0xSQTdTTVVWY241S3U1TFFfVGxub1RVRkVhVlo1VkJSb2I4bXZQZ2NwVnl0OWFLbk5yNUJQd29NcWRPcW1tMDRWZTM2RWtPMFpkcGVxUFNnVmZWTVNuRjFYclFXbGt0UmdmUGhhQlRjSmFVaThKNDh6RGhNS21zWkg?oc=5",
       "date": "2026-12-03"
     },
     {
@@ -70,12 +70,6 @@
       "date": "2026-11-16"
     },
     {
-      "title": "Zack Stephenson shares goals heading into next legislative session with DFL trifecta",
-      "source": "CBS News",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZmNFUlZSU0xaeFB6dGlfcVRDX2xQYkJZTEVvSnR4QU1fdi1wN1BVdndIbTZFMThOa3VXY21ROU5zSFhLSndoSkx2WVdwZElCcGNYQnZEMHpJdjZ2a0l5VE84RlFPMjRUcDFBQXhnZ1FfV24xc3M2YjFPQzNLTGw2V3ZWQVcyYmo2LUhPQU85cS1hdUtKdWF5dUF6SXZ0MDBHcGhSUEFHaFZIRmZDbl81a0hfVkx5X2hROC13Z2x3UDl0Ykk?oc=5",
-      "date": "2026-11-15"
-    },
-    {
       "title": "Minnesota DFL leaders push to pass Equal Rights Amendment this legislative session",
       "source": "CBS News",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcDN3V3FHczRCaW11X1l1R25QNVhBLTl2S0dxTFJnWnBwNC1wallfZS1zNHVza0pCaENibGxqZE80alF3NHJJU1V0dVpyX2Y3QVFHZWlmV0xlTVNEV281Y0dnRXd5VlQ5MUJQbkQ1dmxnUHJjbjNQWEV1QXVxdjhUb2h3?oc=5",
@@ -98,12 +92,6 @@
       "source": "Mankato Free Press",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTWJEWFNMTWJCeC1MTEw1bnJvR3l1T19EZzVrM0V6ZlJRS2tJcGN0em91X1QxMDFfQjNYZVp3YUNLZ01ZVzVmUERnVGU2cmppbW9xWnk3V1NFVmIzbGZPY0ZLNmVlNjJVNXNzZWpfUDh3N05DdlBLSkpCTGdSMlFfZTZmaWczdmN1NlloakpCS1Z2aTR4WjBZNzZhbThWUzhwSlo0OTZWa2w0emF6dWFOWWM4enhNMVJqOTZRT1lpUlJNUGdualVkMmFaRE82bTZrckY4end3WDM1aGUtWng0bm53cw?oc=5",
       "date": "2026-11-09"
-    },
-    {
-      "title": "Petition seeks to start design contest for Minnesota’s ‘I voted’ stickers",
-      "source": "MPR News",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMGZtQVZKV1Y5d0tSWXB2UVp1c0JOZ1VuNklhV0tIZlJCaEdLOXJwMzdjdHdCeERheDBwWHM1WWROOENPaldhZ3F5ZTc1YW9jRU5ScXFzZHhXa3R5T21xTEQxbTJjZnI2NFRsaTBWVGtzZjhNdHlPSVgxaWp1WUZPV3M2ekZLX0JxOWFQNlBzUHlWalhGOTF6TnlwVmlpdw?oc=5",
-      "date": "2026-11-06"
     },
     {
       "title": "Legislative caucuses elect new leaders, discuss election results ahead of new legislative session",
@@ -172,6 +160,12 @@
       "date": "2026-10-10"
     },
     {
+      "title": "Minnesota House sits at 67-66 as both parties fight for Capitol control",
+      "source": "CBS News",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ2xhZG5BZ1ZydGJkcmttUEtta2l1TU55UjJXTllfMUhzT1Z6OEdOM0p5aXEtUWZQWFJFejZ4dW83a2RtXzVGVjl5UFFTSjYxZVV6QjVUQ2RCRy10bWRIblI4c0hCS29KUHE2aWZ1Ym50d3d2SHJaYXFFRV8tS0JmTHgyVHJxNFNBdXFHaE92bnVhc2ZoR3lXcjRyWnhkX2dFLW0wNkpzMXNQa3Y1SEJrdg?oc=5",
+      "date": "2026-10-09"
+    },
+    {
       "title": "All 201 Minnesota legislative seats are on November’s ballot. These are the most competitive",
       "source": "MPR News",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRkVGa3JrYUJkRmEwVTNQbENLQ1cwcG1aVktOOWUtWVItdnUyX2c2bDYxQnY4NkRrS3ZLNlFheHl4YjZZY09ra0VKa3pkeXNBSk5GV3RWUGJEV2F6bjJSb0JDaE90MVhxYUR2RlI2MWplb29aOXNWT2swQXUzSEl0b1N3Y2FLb1Qyaks1UDBQYnd2LWJoV1hjczVVNjByaVlnTGRoeXpB?oc=5",
@@ -182,6 +176,12 @@
       "source": "Minnesota Senate DFL",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeDVkdXY3RkFhYU9FVDBSOWMyUjd0OUx6WmxpbUtkMEM0S3hTb05tdGNEbkY5X19JV2JFZFhiSDhqZEI4WkxKY0M2ak9QbDAxT3RPUlB3SVB6T0ttX3N4QkpyLVNqZU82YWZoZUxMY0FEMHgwZnpGazk4dlNWb3NpMV81QUtYNDY4b3ZNa2FVV19Ea2V6Y25Dbm1acUtZYVhP?oc=5",
       "date": "2026-09-28"
+    },
+    {
+      "title": "Senator Liz Boldon, Minnesota Families Call for Enforcement of State Laws Regarding Coverage of Home Care Nursing",
+      "source": "Minnesota Senate DFL",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZ0Q1ZXFFeEMzMnJMMFhNMldmT2tpQXIyaEFfeTc4eVJnNzVnaG9Nb2lPZEJTXzJFa1o4azB5czhCT1V6eElYc3lIaW01cG90SFQxWC1NY1hKY2V0aFFvc1M2bDhBY0hGdlBnQlpGb0UzYTdVRG4ySmYwMGVYc3J3eHhTblZqSS03aGlxeDc4Nk1QeER1YUR5cHBBajJVc1VoRTh5WFZFNjB5UVhISy1fcVB6TkNkYzlrd3hWWEpZMWkwcEJOaWRXM1dhWmphOWs?oc=5",
+      "date": "2026-09-14"
     }
   ]
 }
