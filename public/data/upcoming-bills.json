@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T12:36:16.500Z",
+  "generated": "2026-12-13T07:06:25.249Z",
   "source": "Google News RSS — Minnesota Legislature queries (trusted MN sources only)",
   "note": "A legislative news bulletin, limited to Minnesota government/official sources and established Minnesota news organizations. Every item links to the original publisher; the app aggregates headlines, it does not author or fabricate bill content. For authoritative bill status and upcoming votes, use the official trackers linked in the app.",
   "items": [
@@ -32,6 +32,12 @@
       "source": "Senate Committee On Agriculture, Nutrition & Forestry (.gov)",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNcFpUY0xFOUUxNExkRXZMeW54S2NnaVZGaElxZ0pzZFJYSEs0ZVo0ZndVSmVIM010aUpVN2dwMnpvRzFKUlk3LXVPa3BpSkl4anlibGlBb1VGZHAyTGl2NXhVM2hWbzJFS29iSUVCWW5CeDdZNEFnUHNLSnUxRFBVWFBUNHBxaVpJRUlzOUtDSU9xMERGMjlOLVdYenctb3drcXVGQWpiRUUtQVllWEp0cHBkQnp5OXlRaWloQVlSU2ZHeWtfdmNMQ0x1NWQ4cllWX1BGWkZVZW5PdnBEOHllUnFQNTJtaVU?oc=5",
       "date": "2026-12-07"
+    },
+    {
+      "title": "Session Daily Home",
+      "source": "MN House of Representatives (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5EeE1FQlRTSWUyaWdaWU5YbDBiblBVTHNpcVEzMzMybUVOazNIN08yYkNhSTl0dHFwY1Nmdm96aVFZcDRfZ0xRMnVEV3c0ZWM?oc=5",
+      "date": "2026-12-03"
     },
     {
       "title": "Brighter Minnesota budget forecast projects $5.7B surplus for DFL-controlled government",
@@ -92,6 +98,12 @@
       "source": "Mankato Free Press",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTWJEWFNMTWJCeC1MTEw1bnJvR3l1T19EZzVrM0V6ZlJRS2tJcGN0em91X1QxMDFfQjNYZVp3YUNLZ01ZVzVmUERnVGU2cmppbW9xWnk3V1NFVmIzbGZPY0ZLNmVlNjJVNXNzZWpfUDh3N05DdlBLSkpCTGdSMlFfZTZmaWczdmN1NlloakpCS1Z2aTR4WjBZNzZhbThWUzhwSlo0OTZWa2w0emF6dWFOWWM4enhNMVJqOTZRT1lpUlJNUGdualVkMmFaRE82bTZrckY4end3WDM1aGUtWng0bm53cw?oc=5",
       "date": "2026-11-09"
+    },
+    {
+      "title": "Petition seeks to start design contest for Minnesota’s ‘I voted’ stickers",
+      "source": "MPR News",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMGZtQVZKV1Y5d0tSWXB2UVp1c0JOZ1VuNklhV0tIZlJCaEdLOXJwMzdjdHdCeERheDBwWHM1WWROOENPaldhZ3F5ZTc1YW9jRU5ScXFzZHhXa3R5T21xTEQxbTJjZnI2NFRsaTBWVGtzZjhNdHlPSVgxaWp1WUZPV3M2ekZLX0JxOWFQNlBzUHlWalhGOTF6TnlwVmlpdw?oc=5",
+      "date": "2026-11-06"
     },
     {
       "title": "Legislative caucuses elect new leaders, discuss election results ahead of new legislative session",
@@ -166,22 +178,10 @@
       "date": "2026-10-09"
     },
     {
-      "title": "All 201 Minnesota legislative seats are on November’s ballot. These are the most competitive",
-      "source": "MPR News",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRkVGa3JrYUJkRmEwVTNQbENLQ1cwcG1aVktOOWUtWVItdnUyX2c2bDYxQnY4NkRrS3ZLNlFheHl4YjZZY09ra0VKa3pkeXNBSk5GV3RWUGJEV2F6bjJSb0JDaE90MVhxYUR2RlI2MWplb29aOXNWT2swQXUzSEl0b1N3Y2FLb1Qyaks1UDBQYnd2LWJoV1hjczVVNjByaVlnTGRoeXpB?oc=5",
-      "date": "2026-09-29"
-    },
-    {
       "title": "Legislators Reflect on Data Center Listening Session with Rochester Residents",
       "source": "Minnesota Senate DFL",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeDVkdXY3RkFhYU9FVDBSOWMyUjd0OUx6WmxpbUtkMEM0S3hTb05tdGNEbkY5X19JV2JFZFhiSDhqZEI4WkxKY0M2ak9QbDAxT3RPUlB3SVB6T0ttX3N4QkpyLVNqZU82YWZoZUxMY0FEMHgwZnpGazk4dlNWb3NpMV81QUtYNDY4b3ZNa2FVV19Ea2V6Y25Dbm1acUtZYVhP?oc=5",
       "date": "2026-09-28"
-    },
-    {
-      "title": "Senator Liz Boldon, Minnesota Families Call for Enforcement of State Laws Regarding Coverage of Home Care Nursing",
-      "source": "Minnesota Senate DFL",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZ0Q1ZXFFeEMzMnJMMFhNMldmT2tpQXIyaEFfeTc4eVJnNzVnaG9Nb2lPZEJTXzJFa1o4azB5czhCT1V6eElYc3lIaW01cG90SFQxWC1NY1hKY2V0aFFvc1M2bDhBY0hGdlBnQlpGb0UzYTdVRG4ySmYwMGVYc3J3eHhTblZqSS03aGlxeDc4Nk1QeER1YUR5cHBBajJVc1VoRTh5WFZFNjB5UVhISy1fcVB6TkNkYzlrd3hWWEpZMWkwcEJOaWRXM1dhWmphOWs?oc=5",
-      "date": "2026-09-14"
     }
   ]
 }
