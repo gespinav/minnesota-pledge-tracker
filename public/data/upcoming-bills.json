@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T02:43:24.846Z",
+  "generated": "2026-12-14T23:38:25.714Z",
   "source": "Google News RSS — Minnesota Legislature queries (trusted MN sources only)",
   "note": "A legislative news bulletin, limited to Minnesota government/official sources and established Minnesota news organizations. Every item links to the original publisher; the app aggregates headlines, it does not author or fabricate bill content. For authoritative bill status and upcoming votes, use the official trackers linked in the app.",
   "items": [
@@ -22,21 +22,9 @@
       "date": "2026-12-09"
     },
     {
-      "title": "Klobuchar says goodbye to the U.S. Senate as she prepares for governor’s office",
-      "source": "Minnesota Reformer",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOX2hSbjhhVTFuMEhrZFhYMGtSclZNS2tqbUhndmI4ZEF2NWNGQzdoV2RFY194bDBnZXZ0VXZoRW0taG5ROWphWEkzeWNkY3pHalpmMFZicWQ5MXNiS2FTNEIzSlJBQTF2QWZmY2tLQU94VURndl9VcElOQjdUVnBFVERPYzZiUXh4NVNDR0NvTXRWWUVUUEVYOXVFWFpQVHBnSHg2Z3hOck9uN3d1ZmVfWnJkOTlkamxxdmlB?oc=5",
-      "date": "2026-12-08"
-    },
-    {
       "title": "New federal law overhauls project permitting: What does it mean for the region and Minnesota?",
       "source": "MPR News",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQjQ2cklidWNmMk1taEg1V3ltSy0xbGN1TS1DMkxsZjRsM3dkVkQxeWZIeFNvOG5kY3I4Y1VTZVNIYVZPZU90NThqek1DUWQ5QVB4Ynp6dTZydWpXd2JZOHFFYTFKS05oblNkV29pNkdVTWJlMmFFNzRuTUlqcWkwWUdYWTNtdVpCamRvbk95bGV0VWl3aWRoYlV0c3dTNy1DMU9VREdRVUVuMDE0RDRJRFA5ZndfZFJEQTF5NEY2cnBub0Zsdjh5cVEwMUY?oc=5",
-      "date": "2026-12-07"
-    },
-    {
-      "title": "Senate and House Ag Committee Leaders Release Negotiated Farm Bill, Call on Congress to Act",
-      "source": "Senate Committee On Agriculture, Nutrition & Forestry (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNcFpUY0xFOUUxNExkRXZMeW54S2NnaVZGaElxZ0pzZFJYSEs0ZVo0ZndVSmVIM010aUpVN2dwMnpvRzFKUlk3LXVPa3BpSkl4anlibGlBb1VGZHAyTGl2NXhVM2hWbzJFS29iSUVCWW5CeDdZNEFnUHNLSnUxRFBVWFBUNHBxaVpJRUlzOUtDSU9xMERGMjlOLVdYenctb3drcXVGQWpiRUUtQVllWEp0cHBkQnp5OXlRaWloQVlSU2ZHeWtfdmNMQ0x1NWQ4cllWX1BGWkZVZW5PdnBEOHllUnFQNTJtaVU?oc=5",
       "date": "2026-12-07"
     },
     {
@@ -44,6 +32,12 @@
       "source": "MPR News",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOODREVjlBbmthSEJIZXcycmhQYkhLZGNDdjJacGRRZU81ZmFjdHJFU1JBN1ZkNlhTZk5mWGhzcFdXX3NERkVoSGVhSXJoMElmeVRjR0xSQTdTTVVWY241S3U1TFFfVGxub1RVRkVhVlo1VkJSb2I4bXZQZ2NwVnl0OWFLbk5yNUJQd29NcWRPcW1tMDRWZTM2RWtPMFpkcGVxUFNnVmZWTVNuRjFYclFXbGt0UmdmUGhhQlRjSmFVaThKNDh6RGhNS21zWkg?oc=5",
       "date": "2026-12-03"
+    },
+    {
+      "title": "Minnesota Senators Klobuchar, Smith divided on infrastructure and energy permitting bill",
+      "source": "Pioneer Press",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSmZlNGZ1QlZYUVlkclloS0ZSS09YbTB3MTZaQ01OZE54ZVZJY1g2amFUaUkxeEFDNWYzTWZpR0JoZVBPcDVQVjlZVVRHSzBTdkRJUGV0V2hIMkg5V2FTTW9QaWE4NVlyc2lEQWlzdm8zTEdISjRYcktJaGNnVjhaNldLVkZRdmNEOHVtNlctdVBfbzdmRzNZWFA3WmhSLVpMMUdLTjBla3BaZC16X24zTU1VYmU2N0NJX09CZWRSQ0ZNd25Z?oc=5",
+      "date": "2026-11-22"
     },
     {
       "title": "U.S. Senate passes controversial permitting bill that could impact Boundary Waters",
@@ -100,6 +94,12 @@
       "date": "2026-11-09"
     },
     {
+      "title": "House Republicans choose Niska to lead caucus as minority leader",
+      "source": "MN House of Representatives (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5KT0g0RFc3WmxucTVqZnFVSlAycThqV05sMnZMNXF1WHhreXJ0ZDBnZDB6ZzU1MU5Talo5eHdpbllVLUxLaUhCcEVORWhmdllpZ2t0MEhhSWVaak1Kd2c?oc=5",
+      "date": "2026-11-06"
+    },
+    {
       "title": "Legislative caucuses elect new leaders, discuss election results ahead of new legislative session",
       "source": "KTTC | Rochester, MN",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQS21kQ0ltT1dSVmRtbXpnb2YxNTN0bW9fYmZGbzRib185SFpxN0dqQU1rNE1HWkZETjZmOTN1eW1YTXp0T3NKNlRpZWcyNHRUSHFlUzBWMVVSTlFHVVJySjRFdXMyQWpOcG9PTThHc2JDaURxQW9nZzl1VWo3Ti1Lb3lOVEUxZ1dZTVo0cW5TVDcwQ2FHdWVKWHB3WVJYWFdvV21MbXdickY4ZGhpYXpROUxxNEFHaC1BU3A4aFhPOURUMVJD0gHYAUFVX3lxTE5oZ0Nqcy01NlJmT21pT3FzVlZ2MVNpTzBFamJtV3REejc5aHFDRFhwdVdGeHl0cWhBdGdKeTlSTy1zSTRNV05TeGNoZl9Fc2Via25ZVnhqallVZC1ySHVzeDZyLUk4dzlWUDdnSEtrQ3VYLUxhRjZhVks5ZW11Vlo3MTN6MUhSS0hDRmJOU0FTS2tPb2FsdDFuLVFpd2lmNmYxQmZOMENlUldzZ2pzZERVNHJfM1ZWZUhUUmcycVJCNG9QRkhLbkVIS0hJQzYwOEE1OGlVTFY4UA?oc=5",
@@ -124,15 +124,15 @@
       "date": "2026-11-04"
     },
     {
-      "title": "Minnesota Democrats secure majorities in state House and Senate",
-      "source": "Minnesota Reformer",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOE9yNmR5b1ZZRUdpOVpGc21zVXE3YzVkVnFBYU1wLUpjZEZHbE9WSXVOR1ptRjU2N1RPZjkwOC1yQ3RIMEpIN2R4NjdkMzJSemxEWjdIc3VOX19mN000VUhtWGd3TTlLajVwYjljWUFDVXlVVlZRaEI2OWVBUUVWSURIVDJsTVN6MENTQV9TUFJsUjVxNjlEZFphMlJmN2ZIWjFvSWNIMVg?oc=5",
-      "date": "2026-11-04"
-    },
-    {
       "title": "Minnesota DFL House leader says affordability will be top priority as party takes control",
       "source": "MPR News",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQS2gxYmdlcndDckF3NERueFJUTmZqU0J3bmFKWGFSZnJPRUQ2Q2NtSzV5dk1Ld1RsY2ZFcWlqNE0tS1JwSzRIQ0szUGlBMXY0M3N2REswX1R2eGFIdTRXbVhsOFA5d1NEdXFHMDVUSkc0a0JQNVBfMXZBcUR4RTZSbHdvUHhmbDh3dnBHbnZUX1pnUEdkOFJaM01fZWZ1UG1mTlpvMzNDTlM2MmxzZ0R2eFlJb1BOWldiN0pjeW8zU3hObWNjcFNVaFU0WjM?oc=5",
+      "date": "2026-11-04"
+    },
+    {
+      "title": "Minnesota Democrats secure majorities in state House and Senate",
+      "source": "Minnesota Reformer",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOE9yNmR5b1ZZRUdpOVpGc21zVXE3YzVkVnFBYU1wLUpjZEZHbE9WSXVOR1ptRjU2N1RPZjkwOC1yQ3RIMEpIN2R4NjdkMzJSemxEWjdIc3VOX19mN000VUhtWGd3TTlLajVwYjljWUFDVXlVVlZRaEI2OWVBUUVWSURIVDJsTVN6MENTQV9TUFJsUjVxNjlEZFphMlJmN2ZIWjFvSWNIMVg?oc=5",
       "date": "2026-11-04"
     },
     {
@@ -172,16 +172,16 @@
       "date": "2026-10-09"
     },
     {
+      "title": "How Lisa Demuth ‘floated to the top’ to lead Minnesota Republicans",
+      "source": "MinnPost",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaFZSM0RCcktJRGo5YjFSMEFKaGlRdFNudGdKNTRZMDdQc3hVVi1IOG8tMDNMNnZqYnpsN0Zyd0l0SXBMZTJOMFlTWWk0Tk5hR1FKckd4REpPbm9HWTZNWFZWeWE0SmJsUl9qRzJvTzJ1V0N5RFpiNEhoNTA4UDgwQjlTTWIyLV9TUmRvQU9ybXk2YTZteUFtWndWdml3dTE3M3lsb3pRRHdJUmVf?oc=5",
+      "date": "2026-10-02"
+    },
+    {
       "title": "All 201 Minnesota legislative seats are on November’s ballot. These are the most competitive",
       "source": "MPR News",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRkVGa3JrYUJkRmEwVTNQbENLQ1cwcG1aVktOOWUtWVItdnUyX2c2bDYxQnY4NkRrS3ZLNlFheHl4YjZZY09ra0VKa3pkeXNBSk5GV3RWUGJEV2F6bjJSb0JDaE90MVhxYUR2RlI2MWplb29aOXNWT2swQXUzSEl0b1N3Y2FLb1Qyaks1UDBQYnd2LWJoV1hjczVVNjByaVlnTGRoeXpB?oc=5",
       "date": "2026-09-29"
-    },
-    {
-      "title": "Legislators Reflect on Data Center Listening Session with Rochester Residents",
-      "source": "Minnesota Senate DFL",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeDVkdXY3RkFhYU9FVDBSOWMyUjd0OUx6WmxpbUtkMEM0S3hTb05tdGNEbkY5X19JV2JFZFhiSDhqZEI4WkxKY0M2ak9QbDAxT3RPUlB3SVB6T0ttX3N4QkpyLVNqZU82YWZoZUxMY0FEMHgwZnpGazk4dlNWb3NpMV81QUtYNDY4b3ZNa2FVV19Ea2V6Y25Dbm1acUtZYVhP?oc=5",
-      "date": "2026-09-28"
     }
   ]
 }
