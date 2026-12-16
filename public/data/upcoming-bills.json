@@ -1,8 +1,14 @@
 {
-  "generated": "2026-12-16T08:11:18.398Z",
+  "generated": "2026-12-16T20:27:58.850Z",
   "source": "Google News RSS — Minnesota Legislature queries (trusted MN sources only)",
   "note": "A legislative news bulletin, limited to Minnesota government/official sources and established Minnesota news organizations. Every item links to the original publisher; the app aggregates headlines, it does not author or fabricate bill content. For authoritative bill status and upcoming votes, use the official trackers linked in the app.",
   "items": [
+    {
+      "title": "Lawmakers announce 2027 session deadlines, legislative breaks",
+      "source": "MN House of Representatives (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5sYzdkcDVZSW9lclFlXzFWejBKZjB2UFJwb3V1ZDR1cG1YUk8xdWhPb3VzSGY0U2pKVTZYQVdMblhiV0xkSHc5dFNqeXZITmRZMGZXQ0lSNWw4SUk2dWc?oc=5",
+      "date": "2026-12-16"
+    },
     {
       "title": "House leadership sets 2027–2028 committee schedule, rosters",
       "source": "MN House of Representatives (.gov)",
@@ -40,12 +46,6 @@
       "date": "2026-12-03"
     },
     {
-      "title": "Tribal nations in Minnesota object to permitting reform bill headed to Trump’s desk",
-      "source": "MPR News",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYTRMU0lZblB1ZHhXYzU2c3ZUdEZjQ203OC1VWjdhUThkRG5iM3haTUV4ZTFNYWdGdWctQ29OVTRpbDNEZXlWWVc5YVMxVEhfQ2VUckFYbnlPRXIzYzRVdmdSemJZM1JJSmZZRUJJTGt3OVdsQzRPa3NndmRWZ28wcGtCeDhsblVDd2xfanBqTjRRUno1TDhIeE4za2RBY0hET2U5VmVqRHFZdUtFZ3c0?oc=5",
-      "date": "2026-12-02"
-    },
-    {
       "title": "U.S. Senate passes controversial permitting bill that could impact Boundary Waters",
       "source": "Sahan Journal",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUjAwWEQ2cGNPakNmaXN3Y1Q4RXpYSktRQlhyVnpORVp5QnU2M0h6azhXNk5UMFJCa0hza09xTndxdDdWNmtaT3VkNVcycjJoVng5djQwUWtGRjdIV2pDUU5yd0Z2TGpkY1lGNVg1YV9qQ2RaVnIxdmVlSy1nZjhMODA3YXQyZE1oV3lHdG1EWWxRR1p3ZzF1aW1wLTZYN1JBQXZ6Ulk4YVp6WWlWeHZXRVd3?oc=5",
@@ -68,6 +68,12 @@
       "source": "Minnesota Senate DFL",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVUdPYldfLVN3aEhsZmVLWGdaZHI0aHZFc3MxMzJDOHh1T0R1b2JBdzdXc1h5aVQyWkZyUURNWnhKSTdZQXZlSkp0d0JTSGdrT0c4b05SMnpiSmRiMWFwYVkwcVRmVFNaODVuTm9mR2xvZWd2R2VEWlFkd2FyYmRMdjRUeEZhVmZyd09SZTdMUGVaaUUtaUJv?oc=5",
       "date": "2026-11-18"
+    },
+    {
+      "title": "Incoming Minnesota House Speaker Zack Stephenson vows to revive semi-automatic assault weapons ban",
+      "source": "CBS News",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLU1jWEYwdF9pOFYzRkMtSnZ1eElHMk9YUmdnZTBEZWczTmtGVFBROVN3WHJiUkFtQkhQcmtQZ2JOUHhCYkNGeEc5MHZYTEZaeG0xS2haTzB5aWJZR29FSjNTNUx1VjVLQnRqVEZEeUJjeV81ZUJ3cms4clpUU3c1elpHVFpUQVZ5a1BzNkZ0bkN3a3VYY1kzd2N6ZWFfY2M?oc=5",
+      "date": "2026-11-16"
     },
     {
       "title": "Minnesota DFL leaders push to pass Equal Rights Amendment this legislative session",
@@ -136,9 +142,21 @@
       "date": "2026-11-04"
     },
     {
+      "title": "Democrats flip at least 8 seats in MN House, gain control of state legislature",
+      "source": "kare11.com",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMDFhUkRvUHFXMWRmZF9XQ0RHYlBnYW5HbGJsVzR2MGc0S3RtQW1MTkx1b2IyWHhuc2dVZkhRLWpFRDR2WXI3UTdJbGxhNXNKUU51N0RzaXRrNWdjQVowS1hTQk5ad2ZwT1g2MHdOcGx6NXFGWHhfdVUyWXV3eUxxNVI1a000Tzd4dE00bTVsTWd4YnA0bi1rNlZVaUk2OUZpazZXYi1lVWZIY050ZFd0eGJMR1pfenkxcVItQ0VBeHBGanNOb0RhbmhvbFA?oc=5",
+      "date": "2026-11-04"
+    },
+    {
       "title": "Minnesota Democrats secure majorities in state House and Senate",
       "source": "Minnesota Reformer",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOE9yNmR5b1ZZRUdpOVpGc21zVXE3YzVkVnFBYU1wLUpjZEZHbE9WSXVOR1ptRjU2N1RPZjkwOC1yQ3RIMEpIN2R4NjdkMzJSemxEWjdIc3VOX19mN000VUhtWGd3TTlLajVwYjljWUFDVXlVVlZRaEI2OWVBUUVWSURIVDJsTVN6MENTQV9TUFJsUjVxNjlEZFphMlJmN2ZIWjFvSWNIMVg?oc=5",
+      "date": "2026-11-04"
+    },
+    {
+      "title": "Minnesota DFL House leader says affordability will be top priority as party takes control",
+      "source": "MPR News",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQS2gxYmdlcndDckF3NERueFJUTmZqU0J3bmFKWGFSZnJPRUQ2Q2NtSzV5dk1Ld1RsY2ZFcWlqNE0tS1JwSzRIQ0szUGlBMXY0M3N2REswX1R2eGFIdTRXbVhsOFA5d1NEdXFHMDVUSkc0a0JQNVBfMXZBcUR4RTZSbHdvUHhmbDh3dnBHbnZUX1pnUEdkOFJaM01fZWZ1UG1mTlpvMzNDTlM2MmxzZ0R2eFlJb1BOWldiN0pjeW8zU3hObWNjcFNVaFU0WjM?oc=5",
       "date": "2026-11-04"
     },
     {
@@ -164,24 +182,6 @@
       "source": "Star Tribune",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQnFJSWxneU1tc0VpeXBGTW41LWJkcTIxWUtfX3lPWWdKM3NRVkQ3OGpMVDJRREhsem1LU2N2bmdYLWZOU05nQk9SYjIzaW9ia2hKYVJKMEdudTFxcXk4T18tYUF6UkZCaVgya2ppYW1RZVhLeloxUmg5emtUT2pIQW9GYXdqLXluM3N1LXphRjMtQUFPQzVOVS1pbmJVR3BuOVNaS3Y5OVZ2el9uMXBfQmhZNmEtb282ZWZIMXB5SQ?oc=5",
       "date": "2026-10-10"
-    },
-    {
-      "title": "Minnesota House sits at 67-66 as both parties fight for Capitol control",
-      "source": "CBS News",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ2xhZG5BZ1ZydGJkcmttUEtta2l1TU55UjJXTllfMUhzT1Z6OEdOM0p5aXEtUWZQWFJFejZ4dW83a2RtXzVGVjl5UFFTSjYxZVV6QjVUQ2RCRy10bWRIblI4c0hCS29KUHE2aWZ1Ym50d3d2SHJaYXFFRV8tS0JmTHgyVHJxNFNBdXFHaE92bnVhc2ZoR3lXcjRyWnhkX2dFLW0wNkpzMXNQa3Y1SEJrdg?oc=5",
-      "date": "2026-10-09"
-    },
-    {
-      "title": "How Lisa Demuth ‘floated to the top’ to lead Minnesota Republicans",
-      "source": "MinnPost",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaFZSM0RCcktJRGo5YjFSMEFKaGlRdFNudGdKNTRZMDdQc3hVVi1IOG8tMDNMNnZqYnpsN0Zyd0l0SXBMZTJOMFlTWWk0Tk5hR1FKckd4REpPbm9HWTZNWFZWeWE0SmJsUl9qRzJvTzJ1V0N5RFpiNEhoNTA4UDgwQjlTTWIyLV9TUmRvQU9ybXk2YTZteUFtWndWdml3dTE3M3lsb3pRRHdJUmVf?oc=5",
-      "date": "2026-10-02"
-    },
-    {
-      "title": "Legislators Reflect on Data Center Listening Session with Rochester Residents",
-      "source": "Minnesota Senate DFL",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeDVkdXY3RkFhYU9FVDBSOWMyUjd0OUx6WmxpbUtkMEM0S3hTb05tdGNEbkY5X19JV2JFZFhiSDhqZEI4WkxKY0M2ak9QbDAxT3RPUlB3SVB6T0ttX3N4QkpyLVNqZU82YWZoZUxMY0FEMHgwZnpGazk4dlNWb3NpMV81QUtYNDY4b3ZNa2FVV19Ea2V6Y25Dbm1acUtZYVhP?oc=5",
-      "date": "2026-09-28"
     }
   ]
 }
