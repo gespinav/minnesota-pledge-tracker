@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T17:34:13.017Z",
+  "generated": "2026-12-17T21:33:19.166Z",
   "source": "Google News RSS — Minnesota Legislature queries (trusted MN sources only)",
   "note": "A legislative news bulletin, limited to Minnesota government/official sources and established Minnesota news organizations. Every item links to the original publisher; the app aggregates headlines, it does not author or fabricate bill content. For authoritative bill status and upcoming votes, use the official trackers linked in the app.",
   "items": [
@@ -16,6 +16,12 @@
       "date": "2026-12-16"
     },
     {
+      "title": "Minnesota’s U.S. House members split over college sports bill",
+      "source": "MinnPost",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOd0VrbDFfeFBnYTUyNnVUbVVsUF9PRkptOU14RnpxcExSYmJ5M0I5TEZZZGUtYmpNZnJCZFAyYk15Qkt2OXJvYlhrYTFGdVA4TGdUazhLT0xSTEZSblM4Z044TzNaTkJ3d0dFb081SnhpSFdZdVR3Y1lpSU9GUEhrSHJWSlFkZTlzeWpuY1FGdkJQME13aklTMVhxOXhoMnFBS2dF?oc=5",
+      "date": "2026-12-16"
+    },
+    {
       "title": "Lawmakers announce 2027 session deadlines, legislative breaks",
       "source": "MN House of Representatives (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5sYzdkcDVZSW9lclFlXzFWejBKZjB2UFJwb3V1ZDR1cG1YUk8xdWhPb3VzSGY0U2pKVTZYQVdMblhiV0xkSHc5dFNqeXZITmRZMGZXQ0lSNWw4SUk2dWc?oc=5",
@@ -23,7 +29,7 @@
     },
     {
       "title": "House leadership sets 2027–2028 committee schedule, rosters",
-      "source": "Minnesota House of Representatives (.gov)",
+      "source": "MN House of Representatives (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xZnhfcDI0aUhuMUNzSWs0Q3FwT1FjR2xoRWxyN0JTVmJ6ZXN2RkRfQ1pEQjhKQ3VRNFBibG5HNFhfdHQtWlpWOGU2VXJvV082ZTNnX2d4eGZnNHA0RGc?oc=5",
       "date": "2026-12-15"
     },
@@ -58,10 +64,10 @@
       "date": "2026-12-03"
     },
     {
-      "title": "Minnesota Senators Klobuchar, Smith divided on infrastructure and energy permitting bill",
-      "source": "Pioneer Press",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSmZlNGZ1QlZYUVlkclloS0ZSS09YbTB3MTZaQ01OZE54ZVZJY1g2amFUaUkxeEFDNWYzTWZpR0JoZVBPcDVQVjlZVVRHSzBTdkRJUGV0V2hIMkg5V2FTTW9QaWE4NVlyc2lEQWlzdm8zTEdISjRYcktJaGNnVjhaNldLVkZRdmNEOHVtNlctdVBfbzdmRzNZWFA3WmhSLVpMMUdLTjBla3BaZC16X24zTU1VYmU2N0NJX09CZWRSQ0ZNd25Z?oc=5",
-      "date": "2026-11-22"
+      "title": "Let’s finally get the inclusive ERA initiative on the ballot in Minnesota",
+      "source": "MinnPost",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQ3p5elpJOWM0MW1TNkZpY1diZnF1ZXdZd0JmN09xb0tQdHN5UlZLUFRMNUxJVVp0VWJwNzhDZG9QQy1oandPQm0tTnJSWjM3RHhKendNcHlNbnBLd3hUbi1Nd1lseXQ1U01yZ0JJVHBlMlNIcFN2X2ZoeFZEeEVOM1JkeGotaWhub2Y2N1hldFp3ZmNjV1RQVEFTRTZ1b3g5R1JBbDRvbHdNQ1U1aEZjVUE0V3RxeGdXQ0pGaGhkZ0c?oc=5",
+      "date": "2026-11-23"
     },
     {
       "title": "U.S. Senate passes controversial permitting bill that could impact Boundary Waters",
@@ -176,12 +182,6 @@
       "source": "CBS News",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSC0xVHdXZ2tadUdybTVBemQzMERQUEFZcVNRX0d0ak5pZUl3LVBybWVCYU5YaGZLLUZYdW40MVpZUGhMc3BuWWdDN1ViY0wyaVJvcjdQa01HUVdzMFMtRkdwc2ZQTE5GUVZkckFPdjRlVkl1NS1IVzhWeU1DVXl4OWFzdkpOeGtaWTIzeW9NODBZQjB2Tlkw?oc=5",
       "date": "2026-11-05"
-    },
-    {
-      "title": "Democrats take control of both chambers of the Minnesota Legislature",
-      "source": "CBS News",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTHhWVENUc3ZCNEdnalR3VEF4NkhBaE1fdVhndlFnYWwtZ3ZUVW92d09LdW5kVy04RjRlZTk3aU9jTm5LWmtJRG5hLWFsLVRsRWpOVW1FUG5ULVhKTXNxY3dpeDdONzg0ZWRrUTI3cXVIVEU5ejI1SFBlczVTMjdlNU5GaE0ya3NDbW9YT1JLU05DZ3ZTWFFNVDdfN3drZzlMOUVFNUY4WQ?oc=5",
-      "date": "2026-11-04"
     }
   ]
 }
