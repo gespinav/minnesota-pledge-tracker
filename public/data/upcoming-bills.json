@@ -1,8 +1,14 @@
 {
-  "generated": "2026-12-16T20:27:58.850Z",
+  "generated": "2026-12-17T03:38:41.896Z",
   "source": "Google News RSS — Minnesota Legislature queries (trusted MN sources only)",
   "note": "A legislative news bulletin, limited to Minnesota government/official sources and established Minnesota news organizations. Every item links to the original publisher; the app aggregates headlines, it does not author or fabricate bill content. For authoritative bill status and upcoming votes, use the official trackers linked in the app.",
   "items": [
+    {
+      "title": "Minnesota judge strikes down more of 2024 mega omnibus including paid leave amendments",
+      "source": "Minnesota Reformer",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRDhhZEpSdnBDMjZYWVExREdlRXdLdjhBNzlGbHB4TW5menpwM0lROU1FdTZ3d0UxeXFRSE9jVzNVZlZrelY4M3N1ZjYzcEc2aU8tMnpsRzIxT0MzMWY5Sm9TRDF3NDNfLUYwS2pod2pZT1NFODJiTkVxX3hVdXVKdHFkZW0zT3hBWUZIb19vVDhRcEhfWTBtUVRiV1gwVTlHblJKR1FoS1puNzIwVjdOZ29UTGwxdXNONGZNd0VSLXpiOC1yWGdn?oc=5",
+      "date": "2026-12-17"
+    },
     {
       "title": "Lawmakers announce 2027 session deadlines, legislative breaks",
       "source": "MN House of Representatives (.gov)",
@@ -46,6 +52,12 @@
       "date": "2026-12-03"
     },
     {
+      "title": "Tribal nations in Minnesota object to permitting reform bill headed to Trump’s desk",
+      "source": "MPR News",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYTRMU0lZblB1ZHhXYzU2c3ZUdEZjQ203OC1VWjdhUThkRG5iM3haTUV4ZTFNYWdGdWctQ29OVTRpbDNEZXlWWVc5YVMxVEhfQ2VUckFYbnlPRXIzYzRVdmdSemJZM1JJSmZZRUJJTGt3OVdsQzRPa3NndmRWZ28wcGtCeDhsblVDd2xfanBqTjRRUno1TDhIeE4za2RBY0hET2U5VmVqRHFZdUtFZ3c0?oc=5",
+      "date": "2026-12-02"
+    },
+    {
       "title": "U.S. Senate passes controversial permitting bill that could impact Boundary Waters",
       "source": "Sahan Journal",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUjAwWEQ2cGNPakNmaXN3Y1Q4RXpYSktRQlhyVnpORVp5QnU2M0h6azhXNk5UMFJCa0hza09xTndxdDdWNmtaT3VkNVcycjJoVng5djQwUWtGRjdIV2pDUU5yd0Z2TGpkY1lGNVg1YV9qQ2RaVnIxdmVlSy1nZjhMODA3YXQyZE1oV3lHdG1EWWxRR1p3ZzF1aW1wLTZYN1JBQXZ6Ulk4YVp6WWlWeHZXRVd3?oc=5",
@@ -79,6 +91,12 @@
       "title": "Minnesota DFL leaders push to pass Equal Rights Amendment this legislative session",
       "source": "CBS News",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcDN3V3FHczRCaW11X1l1R25QNVhBLTl2S0dxTFJnWnBwNC1wallfZS1zNHVza0pCaENibGxqZE80alF3NHJJU1V0dVpyX2Y3QVFHZWlmV0xlTVNEV281Y0dnRXd5VlQ5MUJQbkQ1dmxnUHJjbjNQWEV1QXVxdjhUb2h3?oc=5",
+      "date": "2026-11-12"
+    },
+    {
+      "title": "Advocates renew push for Minnesota Equal Rights Amendment",
+      "source": "Minnesota Reformer",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNGw1azZGd3dRaTh2V3Q1OHpiS1p6amZOSE5uRW9DckZkWWVFamQ3eTAzdlFCb3Jrd21qMFlOOXRvd0FBdDNKREY4QXFCUWlSaU5JQXh0cEMzbUpHZTdlSE1kajdSNndXM09uNWpLYkVfNHZ6RXVGT1pyVzVhV3d6YTkzYWkyLTk2Y3dxcDgzYktsUEhNUWFDMkwyYXlsa0Fi?oc=5",
       "date": "2026-11-12"
     },
     {
@@ -124,6 +142,12 @@
       "date": "2026-11-06"
     },
     {
+      "title": "Minnesota Legislature picks new DFL, GOP leaders after election",
+      "source": "Axios",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOamR4ZnpGZkE3VGdtNGFtb2tmQXdneWY2aTRPM255X1V4Z3RpbkZoWk5zYzBDWms4WFJKeDc0VUNLaHdBNWZ1c2pwanl1TjdkUExISW5uUTRGa1NGX0kxUEE5UXNRUFJXMWV5cHcwQXhGcW5tQ3RzSVNiSkhDeURJZGFQQTE4U19ldXZ0c0VLUXZMT0ZNbDdDNENFcElYa2VNWk1PUw?oc=5",
+      "date": "2026-11-06"
+    },
+    {
       "title": "Minnesota Democrats pledge to work on lowering healthcare costs next session",
       "source": "CBS News",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSC0xVHdXZ2tadUdybTVBemQzMERQUEFZcVNRX0d0ak5pZUl3LVBybWVCYU5YaGZLLUZYdW40MVpZUGhMc3BuWWdDN1ViY0wyaVJvcjdQa01HUVdzMFMtRkdwc2ZQTE5GUVZkckFPdjRlVkl1NS1IVzhWeU1DVXl4OWFzdkpOeGtaWTIzeW9NODBZQjB2Tlkw?oc=5",
@@ -137,7 +161,7 @@
     },
     {
       "title": "DFL regains control of Minnesota House - Session Daily",
-      "source": "MN House of Representatives (.gov)",
+      "source": "Minnesota House of Representatives (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9GbXBJYUlIdHgyQjNjMlJaRnBGLXd2a1BqRnNfcUdXcmNaUFR5ajN1N2xxWi13cmVodjNsOWUzOXdvLTJvZEdaVG9jNF9LeDNPU1AxbHNZeXRQa2JZQ0E?oc=5",
       "date": "2026-11-04"
     },
@@ -148,40 +172,16 @@
       "date": "2026-11-04"
     },
     {
-      "title": "Minnesota Democrats secure majorities in state House and Senate",
-      "source": "Minnesota Reformer",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOE9yNmR5b1ZZRUdpOVpGc21zVXE3YzVkVnFBYU1wLUpjZEZHbE9WSXVOR1ptRjU2N1RPZjkwOC1yQ3RIMEpIN2R4NjdkMzJSemxEWjdIc3VOX19mN000VUhtWGd3TTlLajVwYjljWUFDVXlVVlZRaEI2OWVBUUVWSURIVDJsTVN6MENTQV9TUFJsUjVxNjlEZFphMlJmN2ZIWjFvSWNIMVg?oc=5",
-      "date": "2026-11-04"
-    },
-    {
-      "title": "Minnesota DFL House leader says affordability will be top priority as party takes control",
-      "source": "MPR News",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQS2gxYmdlcndDckF3NERueFJUTmZqU0J3bmFKWGFSZnJPRUQ2Q2NtSzV5dk1Ld1RsY2ZFcWlqNE0tS1JwSzRIQ0szUGlBMXY0M3N2REswX1R2eGFIdTRXbVhsOFA5d1NEdXFHMDVUSkc0a0JQNVBfMXZBcUR4RTZSbHdvUHhmbDh3dnBHbnZUX1pnUEdkOFJaM01fZWZ1UG1mTlpvMzNDTlM2MmxzZ0R2eFlJb1BOWldiN0pjeW8zU3hObWNjcFNVaFU0WjM?oc=5",
-      "date": "2026-11-04"
-    },
-    {
       "title": "Party like it’s 2023: Just a few years after the ‘trifecta,’ the DFL retakes the Legislature",
       "source": "MinnPost",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeFhWcmloY19vQTBlM2FmNlBYZVNYLXpHXzdKZVVnckZJNXo2aTRSdDJTSkl4NWhUZGs2Wk1fVlpCVG9xanZ1SHZhQ3ZOWmFHSFJXcG5yckJhdlJoRl9ZVlJHQ3lEX3RXallOU2ZZYW95NEVCamU4bm9MQWhMWlEtdUkwS01zdzBnaXZlMmpSMDhNV3dWWVo0MFJhX2NIX2VPZVdnMEtpTG9BNmNEODZoSmpieE9NMVA3S2VOV0pRUkhPVjJldHV5Y3pNY1pDNUJBZDhtOWpDTQ?oc=5",
       "date": "2026-11-04"
     },
     {
-      "title": "Group challenges 1,400-page Minnesota law passed in 2024 over constitutionality",
-      "source": "KTTC | Rochester, MN",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSTk0aEpKOU81UElGNXlhV2tjMWFSNmg2YVhLZXMwUGEycHAwcEhSdW42eGdUNTB6U3JKV3hyZzloVmFFdWdYd215cUhMcWpvTEZNM3djOE12d2o2S0lEOG9ja0JHWngxRFA2czFMQ2x2bGdma3g0NmEyZHd1bVBLSnRlQlBnNzgtaTlIQUNzOHhwbkIwS25IVHVSRk5IVkUyT0JyZXhTakdCcFVG0gHAAUFVX3lxTE9IRDVESTJ4eE5iUXhBcmc1N210anFTc1Via1I5cGh1Ml9PVEF0dktiVko1YVY5cW5CUlZKel9yMVVEdnMzTW5Da3E0eHpFRW9aNGp6U2RVNHg2Z1VTLUlsbDVybmRiUDgzXzlQTmxFR3UtOXdkemtkMWxsWGN3RW5MVV84Q1k0T1FDcUFlZlZLWjcyOUxUWWdWX2M0NFhRUzZhclV4Tm1neDgxeVNCRGl5OHBRUkt4aENoSU85UHhRUw?oc=5",
-      "date": "2026-10-19"
-    },
-    {
-      "title": "Conservative legal organization sues – again — over constitutionality of DFL’s 2024 omnibus",
+      "title": "Minnesota Democrats secure majorities in state House and Senate",
       "source": "Minnesota Reformer",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWFJnM2xaZUx3WkZJRE5UeDBEd2RpTjVPdUpVU3BGZ0RlT3h5OU5JUjFnZVBzdHczanBySHZsdjFQRVZ3TmZ3UlVZUlFtb0ZEdVlkaVVsZW1zOEdJMjFaYnNQNnFHeFcyeXlETjAzU09ILWNWZHVCcS1RN2FaTWp1c0pWOENJcEt3ZnZCOW1Rc2RDVU5Lc1dNTXZydWI?oc=5",
-      "date": "2026-10-19"
-    },
-    {
-      "title": "Opinion | We’re pediatricians, and we hope you’ll vote for a safer Minnesota for children",
-      "source": "Star Tribune",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQnFJSWxneU1tc0VpeXBGTW41LWJkcTIxWUtfX3lPWWdKM3NRVkQ3OGpMVDJRREhsem1LU2N2bmdYLWZOU05nQk9SYjIzaW9ia2hKYVJKMEdudTFxcXk4T18tYUF6UkZCaVgya2ppYW1RZVhLeloxUmg5emtUT2pIQW9GYXdqLXluM3N1LXphRjMtQUFPQzVOVS1pbmJVR3BuOVNaS3Y5OVZ2el9uMXBfQmhZNmEtb282ZWZIMXB5SQ?oc=5",
-      "date": "2026-10-10"
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOE9yNmR5b1ZZRUdpOVpGc21zVXE3YzVkVnFBYU1wLUpjZEZHbE9WSXVOR1ptRjU2N1RPZjkwOC1yQ3RIMEpIN2R4NjdkMzJSemxEWjdIc3VOX19mN000VUhtWGd3TTlLajVwYjljWUFDVXlVVlZRaEI2OWVBUUVWSURIVDJsTVN6MENTQV9TUFJsUjVxNjlEZFphMlJmN2ZIWjFvSWNIMVg?oc=5",
+      "date": "2026-11-04"
     }
   ]
 }
