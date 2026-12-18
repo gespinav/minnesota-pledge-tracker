@@ -1,8 +1,14 @@
 {
-  "generated": "2026-12-18T11:40:28.848Z",
+  "generated": "2026-12-18T16:58:26.492Z",
   "source": "Google News RSS — Minnesota Legislature queries (trusted MN sources only)",
   "note": "A legislative news bulletin, limited to Minnesota government/official sources and established Minnesota news organizations. Every item links to the original publisher; the app aggregates headlines, it does not author or fabricate bill content. For authoritative bill status and upcoming votes, use the official trackers linked in the app.",
   "items": [
+    {
+      "title": "Farm bill vote in US Senate covers SNAP, beef imports",
+      "source": "FOX 9 Minneapolis-St. Paul",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzV2NweGg0b25aQUJhVVNnZ2VRVHQxQmNobTduT1ZIV0dxcVdmZWpBNWtrdi1rYTVMYWdGREI5ZTVnZC1Dc1dKYTJrM3hrZmR6MGFzYU1DbW1Rd1nSAWBBVV95cUxOb0ozSEtMVVllYUEwckI3UzlYNWRuSjZ5V1IwVjNGRHpVeFdhWkxQaUE2WW1tSmpLbUVOWFNyLVJjR09pd21hQjNsSWpvLVNxaGRqTU5VS0tQU2cyaTdFdVQ?oc=5",
+      "date": "2026-12-18"
+    },
     {
       "title": "DFL leader says legislature will act quick to maintain Family and Medical Leave, other laws, found to be unconstitutional",
       "source": "kare11.com",
@@ -23,13 +29,13 @@
     },
     {
       "title": "Lawmakers announce 2027 session deadlines, legislative breaks",
-      "source": "Minnesota House of Representatives (.gov)",
+      "source": "MN House of Representatives (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5sYzdkcDVZSW9lclFlXzFWejBKZjB2UFJwb3V1ZDR1cG1YUk8xdWhPb3VzSGY0U2pKVTZYQVdMblhiV0xkSHc5dFNqeXZITmRZMGZXQ0lSNWw4SUk2dWc?oc=5",
       "date": "2026-12-16"
     },
     {
       "title": "House leadership sets 2027–2028 committee schedule, rosters",
-      "source": "Minnesota House of Representatives (.gov)",
+      "source": "MN House of Representatives (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xZnhfcDI0aUhuMUNzSWs0Q3FwT1FjR2xoRWxyN0JTVmJ6ZXN2RkRfQ1pEQjhKQ3VRNFBibG5HNFhfdHQtWlpWOGU2VXJvV082ZTNnX2d4eGZnNHA0RGc?oc=5",
       "date": "2026-12-15"
     },
@@ -62,6 +68,12 @@
       "source": "MPR News",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOODREVjlBbmthSEJIZXcycmhQYkhLZGNDdjJacGRRZU81ZmFjdHJFU1JBN1ZkNlhTZk5mWGhzcFdXX3NERkVoSGVhSXJoMElmeVRjR0xSQTdTTVVWY241S3U1TFFfVGxub1RVRkVhVlo1VkJSb2I4bXZQZ2NwVnl0OWFLbk5yNUJQd29NcWRPcW1tMDRWZTM2RWtPMFpkcGVxUFNnVmZWTVNuRjFYclFXbGt0UmdmUGhhQlRjSmFVaThKNDh6RGhNS21zWkg?oc=5",
       "date": "2026-12-03"
+    },
+    {
+      "title": "Let’s finally get the inclusive ERA initiative on the ballot in Minnesota",
+      "source": "MinnPost",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQ3p5elpJOWM0MW1TNkZpY1diZnF1ZXdZd0JmN09xb0tQdHN5UlZLUFRMNUxJVVp0VWJwNzhDZG9QQy1oandPQm0tTnJSWjM3RHhKendNcHlNbnBLd3hUbi1Nd1lseXQ1U01yZ0JJVHBlMlNIcFN2X2ZoeFZEeEVOM1JkeGotaWhub2Y2N1hldFp3ZmNjV1RQVEFTRTZ1b3g5R1JBbDRvbHdNQ1U1aEZjVUE0V3RxeGdXQ0pGaGhkZ0c?oc=5",
+      "date": "2026-11-23"
     },
     {
       "title": "Minnesota Senators Klobuchar, Smith divided on infrastructure and energy permitting bill",
@@ -169,18 +181,6 @@
       "title": "Legislative caucuses elect new leaders, discuss election results ahead of new legislative session",
       "source": "KTTC | Rochester, MN",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQS21kQ0ltT1dSVmRtbXpnb2YxNTN0bW9fYmZGbzRib185SFpxN0dqQU1rNE1HWkZETjZmOTN1eW1YTXp0T3NKNlRpZWcyNHRUSHFlUzBWMVVSTlFHVVJySjRFdXMyQWpOcG9PTThHc2JDaURxQW9nZzl1VWo3Ti1Lb3lOVEUxZ1dZTVo0cW5TVDcwQ2FHdWVKWHB3WVJYWFdvV21MbXdickY4ZGhpYXpROUxxNEFHaC1BU3A4aFhPOURUMVJD0gHYAUFVX3lxTE5oZ0Nqcy01NlJmT21pT3FzVlZ2MVNpTzBFamJtV3REejc5aHFDRFhwdVdGeHl0cWhBdGdKeTlSTy1zSTRNV05TeGNoZl9Fc2Via25ZVnhqallVZC1ySHVzeDZyLUk4dzlWUDdnSEtrQ3VYLUxhRjZhVks5ZW11Vlo3MTN6MUhSS0hDRmJOU0FTS2tPb2FsdDFuLVFpd2lmNmYxQmZOMENlUldzZ2pzZERVNHJfM1ZWZUhUUmcycVJCNG9QRkhLbkVIS0hJQzYwOEE1OGlVTFY4UA?oc=5",
-      "date": "2026-11-06"
-    },
-    {
-      "title": "Minnesota Capitol: What could get in the way of the DFL agenda",
-      "source": "FOX 9 Minneapolis-St. Paul",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5MNTVPRG5PU0VYV0JQb1NFdHhzVk1FckVQNnNpM09xOVRTLXRob0tSbWZjSE9ETmhmRHVDVHk2bFh6TWNjYXFBUFVFRl9UYkowd0FwZ2lXQzB6UkRGNnE3bUFaTjBySkZzMFQ0UG5rRVd5S0thRUU5NFRIa3RlQQ?oc=5",
-      "date": "2026-11-06"
-    },
-    {
-      "title": "New Minnesota DFL majority elects Zack Stephenson as next Speaker of the House",
-      "source": "kare11.com",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPUUlCWTdWWUJuN3BzVEIyRjZwS2VaX2NNakJReXM2VEtCYXpMRm5CS05iakJsTlNLNzRCR2RVYkpGV2liTVo2UWZQLXNsWFMyQjkxVGk3N0pQSG94bEZFWURVdkQtMWE4eV9vZldDelB0eTFTMUZLVU1adFR1bWduOGFDMHdSZzROdVFRMFQxRTdCa2RuLXZmaEk0dkpjRER4UU1wNW9ZTHhGWm1PWlZPVGU3b3htRW5LU3RQbUZ1c3Atd2tXWEVJSHJFbkZjLVJWR2JEckhMQm5YZDBNcFBGR0k0VHdaT1RwQXY0ZFlIRG13V1YwekE?oc=5",
       "date": "2026-11-06"
     }
   ]
