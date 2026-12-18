@@ -1,8 +1,14 @@
 {
-  "generated": "2026-12-17T21:33:19.166Z",
+  "generated": "2026-12-18T02:52:26.025Z",
   "source": "Google News RSS — Minnesota Legislature queries (trusted MN sources only)",
   "note": "A legislative news bulletin, limited to Minnesota government/official sources and established Minnesota news organizations. Every item links to the original publisher; the app aggregates headlines, it does not author or fabricate bill content. For authoritative bill status and upcoming votes, use the official trackers linked in the app.",
   "items": [
+    {
+      "title": "DFL leader says legislature will act quick to maintain Family and Medical Leave, other laws, found to be unconstitutional",
+      "source": "kare11.com",
+      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOYjlILTU5STNvaDhRTzNoSjhUY2c4aVk0aXRELVl3bTJrd3NUUFhQM3E4VjBFZjVvdnFmVXM5a2tmR1NXbWdybnVZN3ZGcXJRbS1YRWJtcGlHcndxQ1J2VWdBZFJjbEpGcnRDSFJ3WGpyOW81WDY2aDAzdl92UlhyZUxWY0hEb25ndFdrVklIUDk2YkFQZzl4UHRhYU1YY3RSNW13Z1JkU09kSmhyTnFmeFFHYnRaZGJnTU15c0dvTkZHNnBHQWlyVE9HUmd5X2VSRlNFSkZ3T2hRT3JJUF8wMEJNYzNfYzBscmNfUFA0VTNha1ZkUVNia1pLNjJSdUhZamdLNlF1YUh5OUY4cnlQR3RlX0xIbl9iMWhISDlKUzVUamNDa0hPZElOaVI?oc=5",
+      "date": "2026-12-18"
+    },
     {
       "title": "Minnesota judge strikes down more of 2024 mega omnibus including paid leave amendments",
       "source": "Minnesota Reformer",
@@ -13,12 +19,6 @@
       "title": "Judge strikes down some provisions in 2024 legislative budget bill",
       "source": "5 EYEWITNESS NEWS",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcEtma2J2TkFaOFdHRzY3d05EOXA4THpIOWdLNGJHdWxJNjhSUGw0VTNaY1BvbDdYVW4yallmejVLbmdJNmlscFh5aU5ZUkE1b1ZacmtfbDhUTV9hNjZTVVFuWm5NdFdldmdPemItaWVNYUttT1BMMm1zb25NRGlsUS05WEN4Yk1oRnpPaDloVlJ3OTVBdUM1SVVWZm9lMEV1VnZfRDBn?oc=5",
-      "date": "2026-12-16"
-    },
-    {
-      "title": "Minnesota’s U.S. House members split over college sports bill",
-      "source": "MinnPost",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOd0VrbDFfeFBnYTUyNnVUbVVsUF9PRkptOU14RnpxcExSYmJ5M0I5TEZZZGUtYmpNZnJCZFAyYk15Qkt2OXJvYlhrYTFGdVA4TGdUazhLT0xSTEZSblM4Z044TzNaTkJ3d0dFb081SnhpSFdZdVR3Y1lpSU9GUEhrSHJWSlFkZTlzeWpuY1FGdkJQME13aklTMVhxOXhoMnFBS2dF?oc=5",
       "date": "2026-12-16"
     },
     {
@@ -68,6 +68,12 @@
       "source": "MinnPost",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQ3p5elpJOWM0MW1TNkZpY1diZnF1ZXdZd0JmN09xb0tQdHN5UlZLUFRMNUxJVVp0VWJwNzhDZG9QQy1oandPQm0tTnJSWjM3RHhKendNcHlNbnBLd3hUbi1Nd1lseXQ1U01yZ0JJVHBlMlNIcFN2X2ZoeFZEeEVOM1JkeGotaWhub2Y2N1hldFp3ZmNjV1RQVEFTRTZ1b3g5R1JBbDRvbHdNQ1U1aEZjVUE0V3RxeGdXQ0pGaGhkZ0c?oc=5",
       "date": "2026-11-23"
+    },
+    {
+      "title": "Minnesota Senators Klobuchar, Smith divided on infrastructure and energy permitting bill",
+      "source": "Pioneer Press",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSmZlNGZ1QlZYUVlkclloS0ZSS09YbTB3MTZaQ01OZE54ZVZJY1g2amFUaUkxeEFDNWYzTWZpR0JoZVBPcDVQVjlZVVRHSzBTdkRJUGV0V2hIMkg5V2FTTW9QaWE4NVlyc2lEQWlzdm8zTEdISjRYcktJaGNnVjhaNldLVkZRdmNEOHVtNlctdVBfbzdmRzNZWFA3WmhSLVpMMUdLTjBla3BaZC16X24zTU1VYmU2N0NJX09CZWRSQ0ZNd25Z?oc=5",
+      "date": "2026-11-22"
     },
     {
       "title": "U.S. Senate passes controversial permitting bill that could impact Boundary Waters",
@@ -176,12 +182,6 @@
       "source": "Axios",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOamR4ZnpGZkE3VGdtNGFtb2tmQXdneWY2aTRPM255X1V4Z3RpbkZoWk5zYzBDWms4WFJKeDc0VUNLaHdBNWZ1c2pwanl1TjdkUExISW5uUTRGa1NGX0kxUEE5UXNRUFJXMWV5cHcwQXhGcW5tQ3RzSVNiSkhDeURJZGFQQTE4U19ldXZ0c0VLUXZMT0ZNbDdDNENFcElYa2VNWk1PUw?oc=5",
       "date": "2026-11-06"
-    },
-    {
-      "title": "Minnesota Democrats pledge to work on lowering healthcare costs next session",
-      "source": "CBS News",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSC0xVHdXZ2tadUdybTVBemQzMERQUEFZcVNRX0d0ak5pZUl3LVBybWVCYU5YaGZLLUZYdW40MVpZUGhMc3BuWWdDN1ViY0wyaVJvcjdQa01HUVdzMFMtRkdwc2ZQTE5GUVZkckFPdjRlVkl1NS1IVzhWeU1DVXl4OWFzdkpOeGtaWTIzeW9NODBZQjB2Tlkw?oc=5",
-      "date": "2026-11-05"
     }
   ]
 }
