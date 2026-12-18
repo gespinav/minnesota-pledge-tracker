@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T02:52:26.025Z",
+  "generated": "2026-12-18T11:40:28.848Z",
   "source": "Google News RSS — Minnesota Legislature queries (trusted MN sources only)",
   "note": "A legislative news bulletin, limited to Minnesota government/official sources and established Minnesota news organizations. Every item links to the original publisher; the app aggregates headlines, it does not author or fabricate bill content. For authoritative bill status and upcoming votes, use the official trackers linked in the app.",
   "items": [
@@ -23,13 +23,13 @@
     },
     {
       "title": "Lawmakers announce 2027 session deadlines, legislative breaks",
-      "source": "MN House of Representatives (.gov)",
+      "source": "Minnesota House of Representatives (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5sYzdkcDVZSW9lclFlXzFWejBKZjB2UFJwb3V1ZDR1cG1YUk8xdWhPb3VzSGY0U2pKVTZYQVdMblhiV0xkSHc5dFNqeXZITmRZMGZXQ0lSNWw4SUk2dWc?oc=5",
       "date": "2026-12-16"
     },
     {
       "title": "House leadership sets 2027–2028 committee schedule, rosters",
-      "source": "MN House of Representatives (.gov)",
+      "source": "Minnesota House of Representatives (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xZnhfcDI0aUhuMUNzSWs0Q3FwT1FjR2xoRWxyN0JTVmJ6ZXN2RkRfQ1pEQjhKQ3VRNFBibG5HNFhfdHQtWlpWOGU2VXJvV082ZTNnX2d4eGZnNHA0RGc?oc=5",
       "date": "2026-12-15"
     },
@@ -62,12 +62,6 @@
       "source": "MPR News",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOODREVjlBbmthSEJIZXcycmhQYkhLZGNDdjJacGRRZU81ZmFjdHJFU1JBN1ZkNlhTZk5mWGhzcFdXX3NERkVoSGVhSXJoMElmeVRjR0xSQTdTTVVWY241S3U1TFFfVGxub1RVRkVhVlo1VkJSb2I4bXZQZ2NwVnl0OWFLbk5yNUJQd29NcWRPcW1tMDRWZTM2RWtPMFpkcGVxUFNnVmZWTVNuRjFYclFXbGt0UmdmUGhhQlRjSmFVaThKNDh6RGhNS21zWkg?oc=5",
       "date": "2026-12-03"
-    },
-    {
-      "title": "Let’s finally get the inclusive ERA initiative on the ballot in Minnesota",
-      "source": "MinnPost",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQ3p5elpJOWM0MW1TNkZpY1diZnF1ZXdZd0JmN09xb0tQdHN5UlZLUFRMNUxJVVp0VWJwNzhDZG9QQy1oandPQm0tTnJSWjM3RHhKendNcHlNbnBLd3hUbi1Nd1lseXQ1U01yZ0JJVHBlMlNIcFN2X2ZoeFZEeEVOM1JkeGotaWhub2Y2N1hldFp3ZmNjV1RQVEFTRTZ1b3g5R1JBbDRvbHdNQ1U1aEZjVUE0V3RxeGdXQ0pGaGhkZ0c?oc=5",
-      "date": "2026-11-23"
     },
     {
       "title": "Minnesota Senators Klobuchar, Smith divided on infrastructure and energy permitting bill",
@@ -110,6 +104,12 @@
       "source": "CBS News",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLU1jWEYwdF9pOFYzRkMtSnZ1eElHMk9YUmdnZTBEZWczTmtGVFBROVN3WHJiUkFtQkhQcmtQZ2JOUHhCYkNGeEc5MHZYTEZaeG0xS2haTzB5aWJZR29FSjNTNUx1VjVLQnRqVEZEeUJjeV81ZUJ3cms4clpUU3c1elpHVFpUQVZ5a1BzNkZ0bkN3a3VYY1kzd2N6ZWFfY2M?oc=5",
       "date": "2026-11-16"
+    },
+    {
+      "title": "Zack Stephenson shares goals heading into next legislative session with DFL trifecta",
+      "source": "CBS News",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZmNFUlZSU0xaeFB6dGlfcVRDX2xQYkJZTEVvSnR4QU1fdi1wN1BVdndIbTZFMThOa3VXY21ROU5zSFhLSndoSkx2WVdwZElCcGNYQnZEMHpJdjZ2a0l5VE84RlFPMjRUcDFBQXhnZ1FfV24xc3M2YjFPQzNLTGw2V3ZWQVcyYmo2LUhPQU85cS1hdUtKdWF5dUF6SXZ0MDBHcGhSUEFHaFZIRmZDbl81a0hfVkx5X2hROC13Z2x3UDl0Ykk?oc=5",
+      "date": "2026-11-15"
     },
     {
       "title": "Minnesota DFL leaders push to pass Equal Rights Amendment this legislative session",
@@ -178,9 +178,9 @@
       "date": "2026-11-06"
     },
     {
-      "title": "Minnesota Legislature picks new DFL, GOP leaders after election",
-      "source": "Axios",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOamR4ZnpGZkE3VGdtNGFtb2tmQXdneWY2aTRPM255X1V4Z3RpbkZoWk5zYzBDWms4WFJKeDc0VUNLaHdBNWZ1c2pwanl1TjdkUExISW5uUTRGa1NGX0kxUEE5UXNRUFJXMWV5cHcwQXhGcW5tQ3RzSVNiSkhDeURJZGFQQTE4U19ldXZ0c0VLUXZMT0ZNbDdDNENFcElYa2VNWk1PUw?oc=5",
+      "title": "New Minnesota DFL majority elects Zack Stephenson as next Speaker of the House",
+      "source": "kare11.com",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPUUlCWTdWWUJuN3BzVEIyRjZwS2VaX2NNakJReXM2VEtCYXpMRm5CS05iakJsTlNLNzRCR2RVYkpGV2liTVo2UWZQLXNsWFMyQjkxVGk3N0pQSG94bEZFWURVdkQtMWE4eV9vZldDelB0eTFTMUZLVU1adFR1bWduOGFDMHdSZzROdVFRMFQxRTdCa2RuLXZmaEk0dkpjRER4UU1wNW9ZTHhGWm1PWlZPVGU3b3htRW5LU3RQbUZ1c3Atd2tXWEVJSHJFbkZjLVJWR2JEckhMQm5YZDBNcFBGR0k0VHdaT1RwQXY0ZFlIRG13V1YwekE?oc=5",
       "date": "2026-11-06"
     }
   ]
