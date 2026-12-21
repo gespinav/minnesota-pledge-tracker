@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T13:38:32.621Z",
+  "generated": "2026-12-21T23:51:33.562Z",
   "source": "Google News RSS — Minnesota Legislature queries (trusted MN sources only)",
   "note": "A legislative news bulletin, limited to Minnesota government/official sources and established Minnesota news organizations. Every item links to the original publisher; the app aggregates headlines, it does not author or fabricate bill content. For authoritative bill status and upcoming votes, use the official trackers linked in the app.",
   "items": [
@@ -34,18 +34,6 @@
       "date": "2026-12-20"
     },
     {
-      "title": "A Republican survival guide to the Minnesota legislative session",
-      "source": "MinnPost",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbGpyaEl3aE9sdXQwRWtzRC1zREllTlhiZ2hKQ2JDN3VBcU5mWC1SalY4MnZHME5lS1VVZlBRZ3R1X2JBd05COWRPbTZ0N0tEVldBM2doLWZ5Tmh2bmJ6Zk8zRmRtclZmQVJ0NWxHRUdILVNLSmc0SXMwWFVldmw2UmYxQmxpX3ZwOGVpZUVxVVhLTXc2S0xzLUNpUWc1cmJDYjhsVnd0bEpGbVRLRW5kYndTLWVQUQ?oc=5",
-      "date": "2026-12-18"
-    },
-    {
-      "title": "The farm bill, with wins for Minnesota, heads to President Trump's desk",
-      "source": "Star Tribune",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeU5MX0lOdHVadTZ2VzhrVDBlaHRZR2xkdlFsNWNZejQ5Q2wwYkhTcXRJclNSNktCWnRqc1RCOFotNVczN3BmelhESFdwQVJNWHBOR0RSbEtjT1FxaG5oWHRmOUtZTnNQVVp0RG5meXBEY1dhTUR4Y2dRSHZ4REFrWHU5U190QjZXTFVpUUc4akxmU0NFTXBXOGFEM0RMcWxmQVc2ZmQ0cw?oc=5",
-      "date": "2026-12-18"
-    },
-    {
       "title": "DFL leader says legislature will act quick to maintain Family and Medical Leave, other laws, found to be unconstitutional",
       "source": "kare11.com",
       "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOYjlILTU5STNvaDhRTzNoSjhUY2c4aVk0aXRELVl3bTJrd3NUUFhQM3E4VjBFZjVvdnFmVXM5a2tmR1NXbWdybnVZN3ZGcXJRbS1YRWJtcGlHcndxQ1J2VWdBZFJjbEpGcnRDSFJ3WGpyOW81WDY2aDAzdl92UlhyZUxWY0hEb25ndFdrVklIUDk2YkFQZzl4UHRhYU1YY3RSNW13Z1JkU09kSmhyTnFmeFFHYnRaZGJnTU15c0dvTkZHNnBHQWlyVE9HUmd5X2VSRlNFSkZ3T2hRT3JJUF8wMEJNYzNfYzBscmNfUFA0VTNha1ZkUVNia1pLNjJSdUhZamdLNlF1YUh5OUY4cnlQR3RlX0xIbl9iMWhISDlKUzVUamNDa0hPZElOaVI?oc=5",
@@ -59,13 +47,13 @@
     },
     {
       "title": "Lawmakers announce 2027 session deadlines, legislative breaks",
-      "source": "MN House of Representatives (.gov)",
+      "source": "Minnesota House of Representatives (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5sYzdkcDVZSW9lclFlXzFWejBKZjB2UFJwb3V1ZDR1cG1YUk8xdWhPb3VzSGY0U2pKVTZYQVdMblhiV0xkSHc5dFNqeXZITmRZMGZXQ0lSNWw4SUk2dWc?oc=5",
       "date": "2026-12-16"
     },
     {
       "title": "House leadership sets 2027–2028 committee schedule, rosters",
-      "source": "MN House of Representatives (.gov)",
+      "source": "Minnesota House of Representatives (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xZnhfcDI0aUhuMUNzSWs0Q3FwT1FjR2xoRWxyN0JTVmJ6ZXN2RkRfQ1pEQjhKQ3VRNFBibG5HNFhfdHQtWlpWOGU2VXJvV082ZTNnX2d4eGZnNHA0RGc?oc=5",
       "date": "2026-12-15"
     },
@@ -73,6 +61,12 @@
       "title": "DFL Sen.-elect Kristy Janigo says the Legislature’s failure to pass one bill pushed her to run",
       "source": "Minnesota Reformer",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeUpLSXFlYjV4aTF6MjBWWXRKRDFQeWtGX2tBdjFjTXNYcEhvVDBwWjhiOWdzdG1hdExEUjg0NkVTNjhLLTlyY0Joa1VMTmVUd2xMNW85X3g0VDg1UTNDUVFicTY3X2syQzF1N2Q4UTRIYVNZeFhSTnBNX1NYbzZfNXJsMHNzV3VNcmszaDJvMDRnSzJTeG9GWWFUYnBsN0RYbjlTTjB2YXRVdG5NYlBMYW9XLTNRakRtUUhsRXVESncxRWJHeG43Z2NLNTB1Ym8?oc=5",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Sen. Amy Klobuchar applauds farm bill passing US House",
+      "source": "MPR News",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdkhrZXlwMlBFS2NJNVNxZkVsazNTY0V2bGxVZjhfQ09Nb3lyU0NEb2FpX1BRMVdLX0Y2blRJSENwekthRGlHTzJPZUg3c0lCQzFoMVEyWVRZODVidi1EMzI4ZEc3MkFsZ0MyUjNfY0hmVUd3WC1xaXNNRHEya1ItZGpzYklOUkNQV2FlXzlSaE5WVkZaQ2JVcFZB?oc=5",
       "date": "2026-12-11"
     },
     {
@@ -166,15 +160,15 @@
       "date": "2026-11-12"
     },
     {
-      "title": "Advocates renew push for Minnesota Equal Rights Amendment",
-      "source": "Minnesota Reformer",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNGw1azZGd3dRaTh2V3Q1OHpiS1p6amZOSE5uRW9DckZkWWVFamQ3eTAzdlFCb3Jrd21qMFlOOXRvd0FBdDNKREY4QXFCUWlSaU5JQXh0cEMzbUpHZTdlSE1kajdSNndXM09uNWpLYkVfNHZ6RXVGT1pyVzVhV3d6YTkzYWkyLTk2Y3dxcDgzYktsUEhNUWFDMkwyYXlsa0Fi?oc=5",
-      "date": "2026-11-12"
-    },
-    {
       "title": "DFL lawmakers renew call to prioritize Equal Rights Amendment in upcoming legislative session",
       "source": "KTTC | Rochester, MN",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZXhiSVAwaDhBZkRLeDVydW5CRm96eUFNdU1NbWpSSWNoOW52eEFEby1pQnVaY21LdXJnbkx1UW1DVThpa0JhUjd5aFpRNndnLTYzUW9CY2NWTWFUbGUtc0JTd3pzZEZoZmhNc2VuX0tXYTVRUVJtS3VMOF9fZkJaSlA5Y2FsYXUzSVhXal9WRThKbmQ1aDFETnVXcG1oeUlJQWtKem9Ec1V4UFlQUG8zSFVYYktkb0hEODFIUNIB0AFBVV95cUxPZ2NjdTVGaDdaR0tUNFRvbnlwR3NiclNGdEhWRjBkMEVsb0w0cWRvVGFTMjZsMVdLdW5seFIycDdGTXBpNzNFSFRWazhmLWZwZFhwMUhpVWlxNTFpb2hLdlJrNTFGZy1XaG1sZURONnZwelNublo0UmFtZHJ1NUFQTHpsMjN2RjFqOUdYNTVMMmdKSEU4NHBWYmVPRVZFOWVSamM3UlZnTFZSUUNydzhZcE5rVmhFR3pkenQtd0hnOVhPN3lCQVFiOVNPNExHem40?oc=5",
+      "date": "2026-11-12"
+    },
+    {
+      "title": "Advocates renew push for Minnesota Equal Rights Amendment",
+      "source": "Minnesota Reformer",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNGw1azZGd3dRaTh2V3Q1OHpiS1p6amZOSE5uRW9DckZkWWVFamQ3eTAzdlFCb3Jrd21qMFlOOXRvd0FBdDNKREY4QXFCUWlSaU5JQXh0cEMzbUpHZTdlSE1kajdSNndXM09uNWpLYkVfNHZ6RXVGT1pyVzVhV3d6YTkzYWkyLTk2Y3dxcDgzYktsUEhNUWFDMkwyYXlsa0Fi?oc=5",
       "date": "2026-11-12"
     },
     {
@@ -182,6 +176,12 @@
       "source": "KTTC | Rochester, MN",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORFVFMmhKWkNpVlhuem9aUzhvUGY3OFJEWUI0bm5WY3pxSGM2ZENRYXBySlljWjFJVnBwTzhVMENiMlRTdmFuem93b1FnX3duZkFILVYzdG53UVA0cEN6QUhKc0VIX1VXUTJYZVpyOUs4LW5tX3RjVFVkUjhLWkF0amxNVmJaYTdoYlFJcjdLZ0MtNlM5eExMNFQ2eWpCR3J6WU82YXpDMFbSAbwBQVVfeXFMUHBEUTdTUHEybmdUNlVRaThPSkJveFo1MjNrXzAyNmotaFEzV21VRHBqVkhuUENZSVkwbEREY3p1Wi0ybUhGRjFzLVhncWp1c3ljREdYbnFvNm9NVVhCVjBtOTE5YzJ4NGxSNFBzeUlMWng3VFdTTHZMYlNuN0JkdEl5NVFZcUFKcldXNXotM3loMW5KVHQ4T1lzYlNpclBEVzAwUGQwbDZJU1o1UHU2MnU3SFlQb2dtYmxRbjA?oc=5",
       "date": "2026-11-11"
+    },
+    {
+      "title": "DFL trifecta returns to Minnesota Capitol for 94th Legislature",
+      "source": "KTTC | Rochester, MN",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYnpCWTFTRTFfczgyX000cndsSXFnenV4dzhnczNpc0d6NEI4aGpHSlotTjdRNXE2d2tLbVhMSmJ4SWJTREFYYjlJR0xkZzloVXdrUVZ6VFdWSUxqSkl5MXFoWTl4bVJOTk95Tm4zYmFPLVlPOXRscm9kT3pYbW94SWQwc3FRWDZmMXNzaWZMUC1wd9IBpgFBVV95cUxQb0NycHo2SGRxUEdGX2pLcmFFS0R4LTRPT1ZCbkQxTjBxWHNBTzBPMUt2WmxBdGdaUlF2TC1yNWQyTWoyTGNmeUI4YWNvX3J6TTNsdURpaTN1dDFCYnVhcExuNUhPa05Yd0o2VHlTaDdTRFltZF9JS01ZSEJjUThaa0NmTThXN2dxRlNaemRub2RJNl84dVczSmM2dnFWSUlKOVFlOGVn?oc=5",
+      "date": "2026-11-09"
     }
   ]
 }
