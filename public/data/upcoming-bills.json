@@ -1,14 +1,8 @@
 {
-  "generated": "2026-12-22T04:30:50.622Z",
+  "generated": "2026-12-22T13:01:30.212Z",
   "source": "Google News RSS — Minnesota Legislature queries (trusted MN sources only)",
   "note": "A legislative news bulletin, limited to Minnesota government/official sources and established Minnesota news organizations. Every item links to the original publisher; the app aggregates headlines, it does not author or fabricate bill content. For authoritative bill status and upcoming votes, use the official trackers linked in the app.",
   "items": [
-    {
-      "title": "Klobuchar picks US Rep. Kelly Morrison to replace her in Senate",
-      "source": "Minnesota Reformer",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOV3ZGejN5Qjl4YU53Y09SWlZtWE1FVXZ3Z1djQmVoRDlLVU03Rng2b0tfSXFObXFvX2JDMFBWd2YwQXlZa1llTWkzLUZjU003SEpDTWVXR04td2VLNy1aNmxuck5jdEJ6QVpQYUdVY000STN4eU9QX3ZxallaWW5yQi03MVZzc1p1eU9FbGhsemtseFNySEs3S3JDU25ORzRidks3VE03dw?oc=5",
-      "date": "2026-12-21"
-    },
     {
       "title": "At Issue: Dec. 20 — Gov. Walz’s farewell, Minnesota legislative priorities and farm bill",
       "source": "5 EYEWITNESS NEWS",
@@ -136,12 +130,6 @@
       "date": "2026-11-19"
     },
     {
-      "title": "Affordability, utility profits and data centers on energy agenda for 2027 Minnesota Legislature",
-      "source": "MinnPost",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZGwtV3hQM3Z0RGpMNjd3Rl9wLVBwYmhLendGTEd0YjJGSnUyMFVvLV9xZVQ5ek5jUUR5SXpuZmdVbUhWNTVhcmtETE5lZUR6eTBtbTZTWXdiRldpZU9wRHQyQThfZ2tuMWxWZXhwU3F3SUxRVGhnTENZQ1lTYmRCczVCYlJTa1lMYU5xYWZGVFVHc2YwTlotOGdKMGlXNHdqa3NoMXdldzRfMlBlZWw2QVltMlZfMmJabnI1MGp6eThfbUJ0amU2VTBQX3E2WVg2M1lSa2NPMUg?oc=5",
-      "date": "2026-11-18"
-    },
-    {
       "title": "Senate DFL Caucus Elects Additional Leaders, Names New Committee Chairs",
       "source": "Minnesota Senate DFL",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVUdPYldfLVN3aEhsZmVLWGdaZHI0aHZFc3MxMzJDOHh1T0R1b2JBdzdXc1h5aVQyWkZyUURNWnhKSTdZQXZlSkp0d0JTSGdrT0c4b05SMnpiSmRiMWFwYVkwcVRmVFNaODVuTm9mR2xvZWd2R2VEWlFkd2FyYmRMdjRUeEZhVmZyd09SZTdMUGVaaUUtaUJv?oc=5",
@@ -182,6 +170,18 @@
       "source": "KTTC | Rochester, MN",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORFVFMmhKWkNpVlhuem9aUzhvUGY3OFJEWUI0bm5WY3pxSGM2ZENRYXBySlljWjFJVnBwTzhVMENiMlRTdmFuem93b1FnX3duZkFILVYzdG53UVA0cEN6QUhKc0VIX1VXUTJYZVpyOUs4LW5tX3RjVFVkUjhLWkF0amxNVmJaYTdoYlFJcjdLZ0MtNlM5eExMNFQ2eWpCR3J6WU82YXpDMFbSAbwBQVVfeXFMUHBEUTdTUHEybmdUNlVRaThPSkJveFo1MjNrXzAyNmotaFEzV21VRHBqVkhuUENZSVkwbEREY3p1Wi0ybUhGRjFzLVhncWp1c3ljREdYbnFvNm9NVVhCVjBtOTE5YzJ4NGxSNFBzeUlMWng3VFdTTHZMYlNuN0JkdEl5NVFZcUFKcldXNXotM3loMW5KVHQ4T1lzYlNpclBEVzAwUGQwbDZJU1o1UHU2MnU3SFlQb2dtYmxRbjA?oc=5",
       "date": "2026-11-11"
+    },
+    {
+      "title": "DFL trifecta returns to Minnesota Capitol for 94th Legislature",
+      "source": "KTTC | Rochester, MN",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYnpCWTFTRTFfczgyX000cndsSXFnenV4dzhnczNpc0d6NEI4aGpHSlotTjdRNXE2d2tLbVhMSmJ4SWJTREFYYjlJR0xkZzloVXdrUVZ6VFdWSUxqSkl5MXFoWTl4bVJOTk95Tm4zYmFPLVlPOXRscm9kT3pYbW94SWQwc3FRWDZmMXNzaWZMUC1wd9IBpgFBVV95cUxQb0NycHo2SGRxUEdGX2pLcmFFS0R4LTRPT1ZCbkQxTjBxWHNBTzBPMUt2WmxBdGdaUlF2TC1yNWQyTWoyTGNmeUI4YWNvX3J6TTNsdURpaTN1dDFCYnVhcExuNUhPa05Yd0o2VHlTaDdTRFltZF9JS01ZSEJjUThaa0NmTThXN2dxRlNaemRub2RJNl84dVczSmM2dnFWSUlKOVFlOGVn?oc=5",
+      "date": "2026-11-09"
+    },
+    {
+      "title": "Frentz chosen for Minnesota Senate leadership role",
+      "source": "Mankato Free Press",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTWJEWFNMTWJCeC1MTEw1bnJvR3l1T19EZzVrM0V6ZlJRS2tJcGN0em91X1QxMDFfQjNYZVp3YUNLZ01ZVzVmUERnVGU2cmppbW9xWnk3V1NFVmIzbGZPY0ZLNmVlNjJVNXNzZWpfUDh3N05DdlBLSkpCTGdSMlFfZTZmaWczdmN1NlloakpCS1Z2aTR4WjBZNzZhbThWUzhwSlo0OTZWa2w0emF6dWFOWWM4enhNMVJqOTZRT1lpUlJNUGdualVkMmFaRE82bTZrckY4end3WDM1aGUtWng0bm53cw?oc=5",
+      "date": "2026-11-09"
     }
   ]
 }
