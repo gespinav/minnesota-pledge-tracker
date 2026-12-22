@@ -1,8 +1,26 @@
 {
-  "generated": "2026-12-22T13:01:30.212Z",
+  "generated": "2026-12-22T22:33:00.883Z",
   "source": "Google News RSS — Minnesota Legislature queries (trusted MN sources only)",
   "note": "A legislative news bulletin, limited to Minnesota government/official sources and established Minnesota news organizations. Every item links to the original publisher; the app aggregates headlines, it does not author or fabricate bill content. For authoritative bill status and upcoming votes, use the official trackers linked in the app.",
   "items": [
+    {
+      "title": "Senator-elect Braxton Seifert receives committee assignments ahead of 2027 legislative session",
+      "source": "Minnesota Senate Republicans",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTFg5V0N5ci1NSDlXZUZIb1JTMUxKVS1lWEJtcFE5ZWNBM1ZBVmhRcGVnWVFTVERLZ0lVSkstWmZjdEFVQlVZeEV6cVhqYVJlQXR3ZFVJRkw5SjhSV2g1Z1pLT1pCZVlFRnhzMGNPcFMxeUQ3ZkptTV92aURBdEdsVlFTY0dqLUJwdDBVR3E1b2RPa0l1dU8zY0k5dGk4d216SjJtTjBWWmNDV2J2d2Zzb0haUHc5QVc0Q05oZWNCOE55bWFxT1I3STM4dw?oc=5",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Klobuchar picks US Rep. Kelly Morrison to replace her in Senate",
+      "source": "Minnesota Reformer",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOV3ZGejN5Qjl4YU53Y09SWlZtWE1FVXZ3Z1djQmVoRDlLVU03Rng2b0tfSXFObXFvX2JDMFBWd2YwQXlZa1llTWkzLUZjU003SEpDTWVXR04td2VLNy1aNmxuck5jdEJ6QVpQYUdVY000STN4eU9QX3ZxallaWW5yQi03MVZzc1p1eU9FbGhsemtseFNySEs3S3JDU25ORzRidks3VE03dw?oc=5",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "Who is Kelly Morrison? Klobuchar names her Senate replacement",
+      "source": "kare11.com",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRG9IOXg5NXA5ZDBGeVo5Y1pMMk9Pd2FsMk9uUnUzbUloNG9oVkQ0SEFNc3c0Nk1FZGptOXhzS2laYVhfYUFCLUpvU09HLS1pdHdpR21tUkY3dmtUcW5GSG5yRWdJM3hYUXRBS3pKLUlMbmlXUFYyNzJSR3hHMXVjcC1XNUYzeDJyQ3p3NjRkaGZrYVhMdmVhelhzR3BINF9IR3pKQkVlTlE5VzBwdkdxc3c0Y051ZDlTV29RMkxDd2cyZENlUmt0U3hna2RwamxzRUhjT2xUOUk1XzVSdkE?oc=5",
+      "date": "2026-12-21"
+    },
     {
       "title": "At Issue: Dec. 20 — Gov. Walz’s farewell, Minnesota legislative priorities and farm bill",
       "source": "5 EYEWITNESS NEWS",
@@ -34,10 +52,34 @@
       "date": "2026-12-20"
     },
     {
+      "title": "Legislative Update from Rep. Katie Jones",
+      "source": "Minnesota House of Representatives (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFByUlFzNmJVcXN4aGVDaFMtWldCUjZhWTQ2UV9mUlI1MDlPR18td1MzSzlzZmJHODFkejRTWkUwbm1tSmZOS21QWVR5VnlCNi1BMVUtVGF4cU0ycVdMYTNmRm5CUkNHeThK?oc=5",
+      "date": "2026-12-18"
+    },
+    {
       "title": "DFL leader says legislature will act quick to maintain Family and Medical Leave, other laws, found to be unconstitutional",
       "source": "kare11.com",
       "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOYjlILTU5STNvaDhRTzNoSjhUY2c4aVk0aXRELVl3bTJrd3NUUFhQM3E4VjBFZjVvdnFmVXM5a2tmR1NXbWdybnVZN3ZGcXJRbS1YRWJtcGlHcndxQ1J2VWdBZFJjbEpGcnRDSFJ3WGpyOW81WDY2aDAzdl92UlhyZUxWY0hEb25ndFdrVklIUDk2YkFQZzl4UHRhYU1YY3RSNW13Z1JkU09kSmhyTnFmeFFHYnRaZGJnTU15c0dvTkZHNnBHQWlyVE9HUmd5X2VSRlNFSkZ3T2hRT3JJUF8wMEJNYzNfYzBscmNfUFA0VTNha1ZkUVNia1pLNjJSdUhZamdLNlF1YUh5OUY4cnlQR3RlX0xIbl9iMWhISDlKUzVUamNDa0hPZElOaVI?oc=5",
       "date": "2026-12-18"
+    },
+    {
+      "title": "Minnesota’s U.S. House members split over college sports bill",
+      "source": "MinnPost",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOd0VrbDFfeFBnYTUyNnVUbVVsUF9PRkptOU14RnpxcExSYmJ5M0I5TEZZZGUtYmpNZnJCZFAyYk15Qkt2OXJvYlhrYTFGdVA4TGdUazhLT0xSTEZSblM4Z044TzNaTkJ3d0dFb081SnhpSFdZdVR3Y1lpSU9GUEhrSHJWSlFkZTlzeWpuY1FGdkJQME13aklTMVhxOXhoMnFBS2dF?oc=5",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "Executive order renames State Office Building to honor late Speaker Emerita Melissa Hortman",
+      "source": "MN House of Representatives (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RQ3F2YWxMaUxqY1ZFQk5tODJhX3RLVExQZzIzYVk2bGl5U0xQM3NESU1oWDB4akh6dHVxdTFMNzJYVTJQa3h1QkQzSXJsS2FCVG5ZRy1nRWpwcjBubkE?oc=5",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "Session Daily Home",
+      "source": "Minnesota House of Representatives (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5EeE1FQlRTSWUyaWdaWU5YbDBiblBVTHNpcVEzMzMybUVOazNIN08yYkNhSTl0dHFwY1Nmdm96aVFZcDRfZ0xRMnVEV3c0ZWM?oc=5",
+      "date": "2026-12-17"
     },
     {
       "title": "Minnesota judge strikes down more of 2024 mega omnibus including paid leave amendments",
@@ -70,6 +112,12 @@
       "date": "2026-12-11"
     },
     {
+      "title": "Minnesota counties rejoice at possible delay to SNAP cuts",
+      "source": "MPR News",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbzBxSWU1bnIzX0RIQWlMaXRfZHNia2JxWmxnX3pEQlV4SlFJWkVQUVl1WXQzc2xpaEVmZzBGN2dYUDIzaFFLaF9SMXotRVZ5VkdMak5MVXU3aHprUkNybVhob3Z2LWJpNGt2bW9TTmR0R3pPbEpsRjNYU21SLTh6SXRnUmp2ZWNFZGRjdlVVMHJYNXYxYUJmbE9sR2VXRGFJalE?oc=5",
+      "date": "2026-12-09"
+    },
+    {
       "title": "New federal law overhauls project permitting: What does it mean for the region and Minnesota?",
       "source": "MPR News",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQjQ2cklidWNmMk1taEg1V3ltSy0xbGN1TS1DMkxsZjRsM3dkVkQxeWZIeFNvOG5kY3I4Y1VTZVNIYVZPZU90NThqek1DUWQ5QVB4Ynp6dTZydWpXd2JZOHFFYTFKS05oblNkV29pNkdVTWJlMmFFNzRuTUlqcWkwWUdYWTNtdVpCamRvbk95bGV0VWl3aWRoYlV0c3dTNy1DMU9VREdRVUVuMDE0RDRJRFA5ZndfZFJEQTF5NEY2cnBub0Zsdjh5cVEwMUY?oc=5",
@@ -88,22 +136,16 @@
       "date": "2026-12-06"
     },
     {
-      "title": "Brighter Minnesota budget forecast projects $5.7B surplus for DFL-controlled government",
+      "title": "Minnesota's environmental advocates split over permitting overhaul heading to Trump’s desk",
       "source": "MPR News",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOODREVjlBbmthSEJIZXcycmhQYkhLZGNDdjJacGRRZU81ZmFjdHJFU1JBN1ZkNlhTZk5mWGhzcFdXX3NERkVoSGVhSXJoMElmeVRjR0xSQTdTTVVWY241S3U1TFFfVGxub1RVRkVhVlo1VkJSb2I4bXZQZ2NwVnl0OWFLbk5yNUJQd29NcWRPcW1tMDRWZTM2RWtPMFpkcGVxUFNnVmZWTVNuRjFYclFXbGt0UmdmUGhhQlRjSmFVaThKNDh6RGhNS21zWkg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYUpyRkd0ZmUydlRJME96cHZlUWx3YVpjdlVxSXdFMU1VeWJoWDQ1bnU5eUpOQjVIVnNLdnlJQWdteHM3aWhlLVJpTGt6UHllRHVoVWxRQXR2Y2wwVmdoR0RmZ3lXcktPZTBEcFVZbTAwa0ZjRnVhLXBFZ2FJcXZyS25PUmxVeTY2Si1RVlFoTnJ6TFBBQ1Q4eTBTMWt6VTREajAzSXlzVmFwNmFKME5PUjR3?oc=5",
       "date": "2026-12-03"
     },
     {
-      "title": "DFLers ran on healthcare affordability. Can they make it happen?",
-      "source": "MinnPost",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcTB2aXpwOVhIWmpMS0hhcnJtclV0cDhEeWd4M0Y5cG1mTXJmeGd2Z3RQMXB6S3U2TGp2dHE1VnlpbTlwNzR4R2paNWhUUjJkVk0yOXpNYmlKYzZIQzFaeVBySnVpanNUU1RxUmlMbmlTRF9YMnNuRVktVVNUYk96ZG05R0toWW9KZmlyM2VnbnNmNmZHVmhzVHFVSktHbWtueVB4aEhiQ2w2VXFKbFVkd2JQMA?oc=5",
-      "date": "2026-11-24"
-    },
-    {
-      "title": "Let’s finally get the inclusive ERA initiative on the ballot in Minnesota",
-      "source": "MinnPost",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQ3p5elpJOWM0MW1TNkZpY1diZnF1ZXdZd0JmN09xb0tQdHN5UlZLUFRMNUxJVVp0VWJwNzhDZG9QQy1oandPQm0tTnJSWjM3RHhKendNcHlNbnBLd3hUbi1Nd1lseXQ1U01yZ0JJVHBlMlNIcFN2X2ZoeFZEeEVOM1JkeGotaWhub2Y2N1hldFp3ZmNjV1RQVEFTRTZ1b3g5R1JBbDRvbHdNQ1U1aEZjVUE0V3RxeGdXQ0pGaGhkZ0c?oc=5",
-      "date": "2026-11-23"
+      "title": "Minnesota Senators Klobuchar, Smith divided on infrastructure and energy permitting bill",
+      "source": "Pioneer Press",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSmZlNGZ1QlZYUVlkclloS0ZSS09YbTB3MTZaQ01OZE54ZVZJY1g2amFUaUkxeEFDNWYzTWZpR0JoZVBPcDVQVjlZVVRHSzBTdkRJUGV0V2hIMkg5V2FTTW9QaWE4NVlyc2lEQWlzdm8zTEdISjRYcktJaGNnVjhaNldLVkZRdmNEOHVtNlctdVBfbzdmRzNZWFA3WmhSLVpMMUdLTjBla3BaZC16X24zTU1VYmU2N0NJX09CZWRSQ0ZNd25Z?oc=5",
+      "date": "2026-11-22"
     },
     {
       "title": "U.S. Senate passes controversial permitting bill that could impact Boundary Waters",
@@ -119,14 +161,8 @@
     },
     {
       "title": "House committee, division chairs named for 2027-28 biennium",
-      "source": "MN House of Representatives (.gov)",
+      "source": "Minnesota House of Representatives (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rLVViOHc5OW5DZkIxWm9PRzEwQnpFemlOcVo1R0RXazBIMFJmSGUyT2dEQThicnJtck5udUUzdHBKYVFNemdMdGRiV1VjTHdkcG85TmFRb3ZpdlpIZkE?oc=5",
-      "date": "2026-11-19"
-    },
-    {
-      "title": "State Canvassing Board certifies election results; one House recount coming - Session Daily",
-      "source": "MN House of Representatives (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxQWM2N0JHRTYtWEQ3amRyVGFVSC03a0lOclBwbFNQUjlQZHh5Y0l6VHBuYXRWWTBfV2lWSHdpbng4Yk1WS0V3NGVnVUNrVGxaQVd4T2lKYmMydXBlYkE?oc=5",
       "date": "2026-11-19"
     },
     {
@@ -142,46 +178,10 @@
       "date": "2026-11-16"
     },
     {
-      "title": "Zack Stephenson shares goals heading into next legislative session with DFL trifecta",
-      "source": "CBS News",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZmNFUlZSU0xaeFB6dGlfcVRDX2xQYkJZTEVvSnR4QU1fdi1wN1BVdndIbTZFMThOa3VXY21ROU5zSFhLSndoSkx2WVdwZElCcGNYQnZEMHpJdjZ2a0l5VE84RlFPMjRUcDFBQXhnZ1FfV24xc3M2YjFPQzNLTGw2V3ZWQVcyYmo2LUhPQU85cS1hdUtKdWF5dUF6SXZ0MDBHcGhSUEFHaFZIRmZDbl81a0hfVkx5X2hROC13Z2x3UDl0Ykk?oc=5",
-      "date": "2026-11-15"
-    },
-    {
       "title": "Minnesota DFL leaders push to pass Equal Rights Amendment this legislative session",
       "source": "CBS News",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcDN3V3FHczRCaW11X1l1R25QNVhBLTl2S0dxTFJnWnBwNC1wallfZS1zNHVza0pCaENibGxqZE80alF3NHJJU1V0dVpyX2Y3QVFHZWlmV0xlTVNEV281Y0dnRXd5VlQ5MUJQbkQ1dmxnUHJjbjNQWEV1QXVxdjhUb2h3?oc=5",
       "date": "2026-11-12"
-    },
-    {
-      "title": "DFL lawmakers renew call to prioritize Equal Rights Amendment in upcoming legislative session",
-      "source": "KTTC | Rochester, MN",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZXhiSVAwaDhBZkRLeDVydW5CRm96eUFNdU1NbWpSSWNoOW52eEFEby1pQnVaY21LdXJnbkx1UW1DVThpa0JhUjd5aFpRNndnLTYzUW9CY2NWTWFUbGUtc0JTd3pzZEZoZmhNc2VuX0tXYTVRUVJtS3VMOF9fZkJaSlA5Y2FsYXUzSVhXal9WRThKbmQ1aDFETnVXcG1oeUlJQWtKem9Ec1V4UFlQUG8zSFVYYktkb0hEODFIUNIB0AFBVV95cUxPZ2NjdTVGaDdaR0tUNFRvbnlwR3NiclNGdEhWRjBkMEVsb0w0cWRvVGFTMjZsMVdLdW5seFIycDdGTXBpNzNFSFRWazhmLWZwZFhwMUhpVWlxNTFpb2hLdlJrNTFGZy1XaG1sZURONnZwelNublo0UmFtZHJ1NUFQTHpsMjN2RjFqOUdYNTVMMmdKSEU4NHBWYmVPRVZFOWVSamM3UlZnTFZSUUNydzhZcE5rVmhFR3pkenQtd0hnOVhPN3lCQVFiOVNPNExHem40?oc=5",
-      "date": "2026-11-12"
-    },
-    {
-      "title": "Advocates renew push for Minnesota Equal Rights Amendment",
-      "source": "Minnesota Reformer",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNGw1azZGd3dRaTh2V3Q1OHpiS1p6amZOSE5uRW9DckZkWWVFamQ3eTAzdlFCb3Jrd21qMFlOOXRvd0FBdDNKREY4QXFCUWlSaU5JQXh0cEMzbUpHZTdlSE1kajdSNndXM09uNWpLYkVfNHZ6RXVGT1pyVzVhV3d6YTkzYWkyLTk2Y3dxcDgzYktsUEhNUWFDMkwyYXlsa0Fi?oc=5",
-      "date": "2026-11-12"
-    },
-    {
-      "title": "Upcoming budget forecast will dictate direction of 2027 legislative session",
-      "source": "KTTC | Rochester, MN",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORFVFMmhKWkNpVlhuem9aUzhvUGY3OFJEWUI0bm5WY3pxSGM2ZENRYXBySlljWjFJVnBwTzhVMENiMlRTdmFuem93b1FnX3duZkFILVYzdG53UVA0cEN6QUhKc0VIX1VXUTJYZVpyOUs4LW5tX3RjVFVkUjhLWkF0amxNVmJaYTdoYlFJcjdLZ0MtNlM5eExMNFQ2eWpCR3J6WU82YXpDMFbSAbwBQVVfeXFMUHBEUTdTUHEybmdUNlVRaThPSkJveFo1MjNrXzAyNmotaFEzV21VRHBqVkhuUENZSVkwbEREY3p1Wi0ybUhGRjFzLVhncWp1c3ljREdYbnFvNm9NVVhCVjBtOTE5YzJ4NGxSNFBzeUlMWng3VFdTTHZMYlNuN0JkdEl5NVFZcUFKcldXNXotM3loMW5KVHQ4T1lzYlNpclBEVzAwUGQwbDZJU1o1UHU2MnU3SFlQb2dtYmxRbjA?oc=5",
-      "date": "2026-11-11"
-    },
-    {
-      "title": "DFL trifecta returns to Minnesota Capitol for 94th Legislature",
-      "source": "KTTC | Rochester, MN",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYnpCWTFTRTFfczgyX000cndsSXFnenV4dzhnczNpc0d6NEI4aGpHSlotTjdRNXE2d2tLbVhMSmJ4SWJTREFYYjlJR0xkZzloVXdrUVZ6VFdWSUxqSkl5MXFoWTl4bVJOTk95Tm4zYmFPLVlPOXRscm9kT3pYbW94SWQwc3FRWDZmMXNzaWZMUC1wd9IBpgFBVV95cUxQb0NycHo2SGRxUEdGX2pLcmFFS0R4LTRPT1ZCbkQxTjBxWHNBTzBPMUt2WmxBdGdaUlF2TC1yNWQyTWoyTGNmeUI4YWNvX3J6TTNsdURpaTN1dDFCYnVhcExuNUhPa05Yd0o2VHlTaDdTRFltZF9JS01ZSEJjUThaa0NmTThXN2dxRlNaemRub2RJNl84dVczSmM2dnFWSUlKOVFlOGVn?oc=5",
-      "date": "2026-11-09"
-    },
-    {
-      "title": "Frentz chosen for Minnesota Senate leadership role",
-      "source": "Mankato Free Press",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTWJEWFNMTWJCeC1MTEw1bnJvR3l1T19EZzVrM0V6ZlJRS2tJcGN0em91X1QxMDFfQjNYZVp3YUNLZ01ZVzVmUERnVGU2cmppbW9xWnk3V1NFVmIzbGZPY0ZLNmVlNjJVNXNzZWpfUDh3N05DdlBLSkpCTGdSMlFfZTZmaWczdmN1NlloakpCS1Z2aTR4WjBZNzZhbThWUzhwSlo0OTZWa2w0emF6dWFOWWM4enhNMVJqOTZRT1lpUlJNUGdualVkMmFaRE82bTZrckY4end3WDM1aGUtWng0bm53cw?oc=5",
-      "date": "2026-11-09"
     }
   ]
 }
