@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T12:46:06.201Z",
+  "generated": "2026-12-23T22:20:03.532Z",
   "source": "Google News RSS — Minnesota Legislature queries (trusted MN sources only)",
   "note": "A legislative news bulletin, limited to Minnesota government/official sources and established Minnesota news organizations. Every item links to the original publisher; the app aggregates headlines, it does not author or fabricate bill content. For authoritative bill status and upcoming votes, use the official trackers linked in the app.",
   "items": [
@@ -22,21 +22,15 @@
       "date": "2026-12-22"
     },
     {
-      "title": "Field Notes: Why Minnesota pheasant hunters are cheering the farm bill",
+      "title": "How the Protect College Sports Act could reshape Gophers athletics",
       "source": "Star Tribune",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSVNpYm1aVXpQYlR6NXlDN0dSem5abUtCVE5GclQyS3E2ZTZ3NllROU8xcWRxamRCQVRscHQ2VVBtZl93Nktnc3p3TmtDeEdqVTcwWEduMmo4bi1kWURKS2RZcS1yS0F0NnFrMDJHQ2h0NXk2eGg0NmVGVHZQQ0J5X196aVhIMFk?oc=5",
-      "date": "2026-12-22"
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTFozWjlqSnFPaHhjdmNRUl9FMjdDZ3FhaF9vUC1fSmJKSXlEaTVwRDdoaEp3a0ZMeHRJcFVkSDVMaV9uX2dmRWZYb0FBNFluQUhSejd1UER0RXR5UWo1RDBEOXlmWVdXRGhFeWt2MWtXcTl0Wl9Qb1VKWm5aQ0pWZGhhSHdxakt3aUNFREk5aUFYeU5xY3RuOUVzQmRYWjEwWmg4UHl2QzlUQ0lDSVFFMm04NjE2RGFFbHI1bFRUdEs1X25MSjhXc0Jmaks4Nmo0dDBF?oc=5",
+      "date": "2026-12-20"
     },
     {
       "title": "At Issue: Dec. 20 — Gov. Walz’s farewell, Minnesota legislative priorities and farm bill",
       "source": "5 EYEWITNESS NEWS",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcWtnM2Y4MktvSDZxZ2NHamZDVU5WZVpUTWNiU2c1ZEVjVzJXSm94cURsYWs0V2d1T1V0azFXYVFZdUVUWFlYMnRlVzZ6VzRnT1BVQmZOQ2hwalVyc2xuOHdudnRfQUNIcDdWQ0dVM3RCTC10VXdNY3pzdklOVzZhNTlOMl9vTDEzWXlsTjRtSVBYV3BGNHE5OEQwaGxDdFlLamRXRTFYYlRoR0JHdHhEUUFNUXNyZnls?oc=5",
-      "date": "2026-12-21"
-    },
-    {
-      "title": "How the Protect College Sports Act could reshape Gophers athletics",
-      "source": "Star Tribune",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTFozWjlqSnFPaHhjdmNRUl9FMjdDZ3FhaF9vUC1fSmJKSXlEaTVwRDdoaEp3a0ZMeHRJcFVkSDVMaV9uX2dmRWZYb0FBNFluQUhSejd1UER0RXR5UWo1RDBEOXlmWVdXRGhFeWt2MWtXcTl0Wl9Qb1VKWm5aQ0pWZGhhSHdxakt3aUNFREk5aUFYeU5xY3RuOUVzQmRYWjEwWmg4UHl2QzlUQ0lDSVFFMm04NjE2RGFFbHI1bFRUdEs1X25MSjhXc0Jmaks4Nmo0dDBF?oc=5",
       "date": "2026-12-20"
     },
     {
@@ -76,12 +70,6 @@
       "date": "2026-12-17"
     },
     {
-      "title": "Executive order renames State Office Building to honor late Speaker Emerita Melissa Hortman",
-      "source": "MN House of Representatives (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RQ3F2YWxMaUxqY1ZFQk5tODJhX3RLVExQZzIzYVk2bGl5U0xQM3NESU1oWDB4akh6dHVxdTFMNzJYVTJQa3h1QkQzSXJsS2FCVG5ZRy1nRWpwcjBubkE?oc=5",
-      "date": "2026-12-17"
-    },
-    {
       "title": "Session Daily Home",
       "source": "Minnesota House of Representatives (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5EeE1FQlRTSWUyaWdaWU5YbDBiblBVTHNpcVEzMzMybUVOazNIN08yYkNhSTl0dHFwY1Nmdm96aVFZcDRfZ0xRMnVEV3c0ZWM?oc=5",
@@ -92,6 +80,12 @@
       "source": "Minnesota Reformer",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRDhhZEpSdnBDMjZYWVExREdlRXdLdjhBNzlGbHB4TW5menpwM0lROU1FdTZ3d0UxeXFRSE9jVzNVZlZrelY4M3N1ZjYzcEc2aU8tMnpsRzIxT0MzMWY5Sm9TRDF3NDNfLUYwS2pod2pZT1NFODJiTkVxX3hVdXVKdHFkZW0zT3hBWUZIb19vVDhRcEhfWTBtUVRiV1gwVTlHblJKR1FoS1puNzIwVjdOZ29UTGwxdXNONGZNd0VSLXpiOC1yWGdn?oc=5",
       "date": "2026-12-17"
+    },
+    {
+      "title": "Judge strikes down some provisions in 2024 legislative budget bill",
+      "source": "5 EYEWITNESS NEWS",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcEtma2J2TkFaOFdHRzY3d05EOXA4THpIOWdLNGJHdWxJNjhSUGw0VTNaY1BvbDdYVW4yallmejVLbmdJNmlscFh5aU5ZUkE1b1ZacmtfbDhUTV9hNjZTVVFuWm5NdFdldmdPemItaWVNYUttT1BMMm1zb25NRGlsUS05WEN4Yk1oRnpPaDloVlJ3OTVBdUM1SVVWZm9lMEV1VnZfRDBn?oc=5",
+      "date": "2026-12-16"
     },
     {
       "title": "Lawmakers announce 2027 session deadlines, legislative breaks",
@@ -130,10 +124,10 @@
       "date": "2026-12-07"
     },
     {
-      "title": "Tribal nations in Minnesota object to permitting reform bill headed to Trump’s desk",
-      "source": "MPR News",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYTRMU0lZblB1ZHhXYzU2c3ZUdEZjQ203OC1VWjdhUThkRG5iM3haTUV4ZTFNYWdGdWctQ29OVTRpbDNEZXlWWVc5YVMxVEhfQ2VUckFYbnlPRXIzYzRVdmdSemJZM1JJSmZZRUJJTGt3OVdsQzRPa3NndmRWZ28wcGtCeDhsblVDd2xfanBqTjRRUno1TDhIeE4za2RBY0hET2U5VmVqRHFZdUtFZ3c0?oc=5",
-      "date": "2026-12-02"
+      "title": "Senate and House Ag Committee Leaders Release Negotiated Farm Bill, Call on Congress to Act",
+      "source": "Senate Committee On Agriculture, Nutrition & Forestry (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNcFpUY0xFOUUxNExkRXZMeW54S2NnaVZGaElxZ0pzZFJYSEs0ZVo0ZndVSmVIM010aUpVN2dwMnpvRzFKUlk3LXVPa3BpSkl4anlibGlBb1VGZHAyTGl2NXhVM2hWbzJFS29iSUVCWW5CeDdZNEFnUHNLSnUxRFBVWFBUNHBxaVpJRUlzOUtDSU9xMERGMjlOLVdYenctb3drcXVGQWpiRUUtQVllWEp0cHBkQnp5OXlRaWloQVlSU2ZHeWtfdmNMQ0x1NWQ4cllWX1BGWkZVZW5PdnBEOHllUnFQNTJtaVU?oc=5",
+      "date": "2026-12-06"
     },
     {
       "title": "U.S. Senate passes controversial permitting bill that could impact Boundary Waters",
@@ -142,10 +136,10 @@
       "date": "2026-11-20"
     },
     {
-      "title": "Minnesota House DFL sets 8 new committees and divisions in preparation for new legislative session",
-      "source": "KTTC | Rochester, MN",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWDFReWFwcm9iN0d2ajhVVVFpa3Z6N0VvbWp0bjhibWJVOEF1aHNITEdJNVQ4aTg1bHBHcHd3X2RMUU0zVVNuSjNCVkhVaXdkZTVxMUM1RE56aE92RDRQVnNwWVZ0RkdmenBoZTRjTzZLV3drMEFkbFRFR2xJSnM2aUZWX2dTR2NiMFUwem9VZ1hCVlVSbkxoRU5sMFBrYXlmS2ZlckYzRzhfMnJ4SHY2N2MzbTdxVk80LTh3edIB0AFBVV95cUxNVmpxV3hlNEZyN2hOd0tTeWdTVFBvdVAycjBhVTRZaFV4cnRKYjBkYjBWU0JrSDVWTDhybjZNcUpCSG1taklpVTYtc3NKS0Jwd0E3MXg2bTRlOG5fMFhfMm1yc0ZfYlJpMVZsZGFzblBFU0NacnFIN1I5b1VCRzV0eDN6b0dISlZFQVk2NkZzV0Exb2RkOTE2c3dkZEhZeWl3ZTlsZ1pwdk9rb09iYWVJbDR2TWpEVmN1d2w4MWJGelREaTRIVXpnM2JURWJxemIw?oc=5",
-      "date": "2026-11-20"
+      "title": "Affordability, utility profits and data centers on energy agenda for 2027 Minnesota Legislature",
+      "source": "MinnPost",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZGwtV3hQM3Z0RGpMNjd3Rl9wLVBwYmhLendGTEd0YjJGSnUyMFVvLV9xZVQ5ek5jUUR5SXpuZmdVbUhWNTVhcmtETE5lZUR6eTBtbTZTWXdiRldpZU9wRHQyQThfZ2tuMWxWZXhwU3F3SUxRVGhnTENZQ1lTYmRCczVCYlJTa1lMYU5xYWZGVFVHc2YwTlotOGdKMGlXNHdqa3NoMXdldzRfMlBlZWw2QVltMlZfMmJabnI1MGp6eThfbUJ0amU2VTBQX3E2WVg2M1lSa2NPMUg?oc=5",
+      "date": "2026-11-18"
     },
     {
       "title": "Senate DFL Caucus Elects Additional Leaders, Names New Committee Chairs",
@@ -182,6 +176,12 @@
       "source": "KTTC | Rochester, MN",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYnpCWTFTRTFfczgyX000cndsSXFnenV4dzhnczNpc0d6NEI4aGpHSlotTjdRNXE2d2tLbVhMSmJ4SWJTREFYYjlJR0xkZzloVXdrUVZ6VFdWSUxqSkl5MXFoWTl4bVJOTk95Tm4zYmFPLVlPOXRscm9kT3pYbW94SWQwc3FRWDZmMXNzaWZMUC1wd9IBpgFBVV95cUxQb0NycHo2SGRxUEdGX2pLcmFFS0R4LTRPT1ZCbkQxTjBxWHNBTzBPMUt2WmxBdGdaUlF2TC1yNWQyTWoyTGNmeUI4YWNvX3J6TTNsdURpaTN1dDFCYnVhcExuNUhPa05Yd0o2VHlTaDdTRFltZF9JS01ZSEJjUThaa0NmTThXN2dxRlNaemRub2RJNl84dVczSmM2dnFWSUlKOVFlOGVn?oc=5",
       "date": "2026-11-09"
+    },
+    {
+      "title": "Legislative caucuses elect new leaders, discuss election results ahead of new legislative session",
+      "source": "KTTC | Rochester, MN",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQS21kQ0ltT1dSVmRtbXpnb2YxNTN0bW9fYmZGbzRib185SFpxN0dqQU1rNE1HWkZETjZmOTN1eW1YTXp0T3NKNlRpZWcyNHRUSHFlUzBWMVVSTlFHVVJySjRFdXMyQWpOcG9PTThHc2JDaURxQW9nZzl1VWo3Ti1Lb3lOVEUxZ1dZTVo0cW5TVDcwQ2FHdWVKWHB3WVJYWFdvV21MbXdickY4ZGhpYXpROUxxNEFHaC1BU3A4aFhPOURUMVJD0gHYAUFVX3lxTE5oZ0Nqcy01NlJmT21pT3FzVlZ2MVNpTzBFamJtV3REejc5aHFDRFhwdVdGeHl0cWhBdGdKeTlSTy1zSTRNV05TeGNoZl9Fc2Via25ZVnhqallVZC1ySHVzeDZyLUk4dzlWUDdnSEtrQ3VYLUxhRjZhVks5ZW11Vlo3MTN6MUhSS0hDRmJOU0FTS2tPb2FsdDFuLVFpd2lmNmYxQmZOMENlUldzZ2pzZERVNHJfM1ZWZUhUUmcycVJCNG9QRkhLbkVIS0hJQzYwOEE1OGlVTFY4UA?oc=5",
+      "date": "2026-11-06"
     }
   ]
 }
