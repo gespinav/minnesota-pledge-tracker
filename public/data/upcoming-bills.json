@@ -1,8 +1,14 @@
 {
-  "generated": "2026-12-23T03:45:40.497Z",
+  "generated": "2026-12-23T12:46:06.201Z",
   "source": "Google News RSS — Minnesota Legislature queries (trusted MN sources only)",
   "note": "A legislative news bulletin, limited to Minnesota government/official sources and established Minnesota news organizations. Every item links to the original publisher; the app aggregates headlines, it does not author or fabricate bill content. For authoritative bill status and upcoming votes, use the official trackers linked in the app.",
   "items": [
+    {
+      "title": "Minnesota judge strikes down more of 2024 mega omnibus",
+      "source": "St. Cloud Times",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbWg2aFFTRDZ5RkhLOXFyZWYzcXZKdUNEbDliWHdfNVdNQnU2Rk03bmdnU0cxV1c2ZzFvUWJNNnV4eF8xNFBCZlIzNVBNVnFmMmdyaTFXakNpeDNyVm9WdUttYjlQckdTYzZPTkdBYWNBRTZBLUN5blFFLUlxeTVyMmczM0hsT0JHWXR0dG91eEJkd1MtZzVaOENETWZSWDhIcFU3UFBuNDh2amx4Sk1pdWQzRVh3aEpJbVktQW1mWWhZUWQ1?oc=5",
+      "date": "2026-12-23"
+    },
     {
       "title": "Two new chairs announced for committee, division for 2027-28",
       "source": "Minnesota House of Representatives (.gov)",
@@ -13,6 +19,12 @@
       "title": "Senator-elect Braxton Seifert receives committee assignments ahead of 2027 legislative session",
       "source": "Minnesota Senate Republicans",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTFg5V0N5ci1NSDlXZUZIb1JTMUxKVS1lWEJtcFE5ZWNBM1ZBVmhRcGVnWVFTVERLZ0lVSkstWmZjdEFVQlVZeEV6cVhqYVJlQXR3ZFVJRkw5SjhSV2g1Z1pLT1pCZVlFRnhzMGNPcFMxeUQ3ZkptTV92aURBdEdsVlFTY0dqLUJwdDBVR3E1b2RPa0l1dU8zY0k5dGk4d216SjJtTjBWWmNDV2J2d2Zzb0haUHc5QVc0Q05oZWNCOE55bWFxT1I3STM4dw?oc=5",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Field Notes: Why Minnesota pheasant hunters are cheering the farm bill",
+      "source": "Star Tribune",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSVNpYm1aVXpQYlR6NXlDN0dSem5abUtCVE5GclQyS3E2ZTZ3NllROU8xcWRxamRCQVRscHQ2VVBtZl93Nktnc3p3TmtDeEdqVTcwWEduMmo4bi1kWURKS2RZcS1yS0F0NnFrMDJHQ2h0NXk2eGg0NmVGVHZQQ0J5X196aVhIMFk?oc=5",
       "date": "2026-12-22"
     },
     {
@@ -118,10 +130,10 @@
       "date": "2026-12-07"
     },
     {
-      "title": "Senate and House Ag Committee Leaders Release Negotiated Farm Bill, Call on Congress to Act",
-      "source": "Senate Committee On Agriculture, Nutrition & Forestry (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNcFpUY0xFOUUxNExkRXZMeW54S2NnaVZGaElxZ0pzZFJYSEs0ZVo0ZndVSmVIM010aUpVN2dwMnpvRzFKUlk3LXVPa3BpSkl4anlibGlBb1VGZHAyTGl2NXhVM2hWbzJFS29iSUVCWW5CeDdZNEFnUHNLSnUxRFBVWFBUNHBxaVpJRUlzOUtDSU9xMERGMjlOLVdYenctb3drcXVGQWpiRUUtQVllWEp0cHBkQnp5OXlRaWloQVlSU2ZHeWtfdmNMQ0x1NWQ4cllWX1BGWkZVZW5PdnBEOHllUnFQNTJtaVU?oc=5",
-      "date": "2026-12-06"
+      "title": "Tribal nations in Minnesota object to permitting reform bill headed to Trump’s desk",
+      "source": "MPR News",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYTRMU0lZblB1ZHhXYzU2c3ZUdEZjQ203OC1VWjdhUThkRG5iM3haTUV4ZTFNYWdGdWctQ29OVTRpbDNEZXlWWVc5YVMxVEhfQ2VUckFYbnlPRXIzYzRVdmdSemJZM1JJSmZZRUJJTGt3OVdsQzRPa3NndmRWZ28wcGtCeDhsblVDd2xfanBqTjRRUno1TDhIeE4za2RBY0hET2U5VmVqRHFZdUtFZ3c0?oc=5",
+      "date": "2026-12-02"
     },
     {
       "title": "U.S. Senate passes controversial permitting bill that could impact Boundary Waters",
@@ -170,18 +182,6 @@
       "source": "KTTC | Rochester, MN",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYnpCWTFTRTFfczgyX000cndsSXFnenV4dzhnczNpc0d6NEI4aGpHSlotTjdRNXE2d2tLbVhMSmJ4SWJTREFYYjlJR0xkZzloVXdrUVZ6VFdWSUxqSkl5MXFoWTl4bVJOTk95Tm4zYmFPLVlPOXRscm9kT3pYbW94SWQwc3FRWDZmMXNzaWZMUC1wd9IBpgFBVV95cUxQb0NycHo2SGRxUEdGX2pLcmFFS0R4LTRPT1ZCbkQxTjBxWHNBTzBPMUt2WmxBdGdaUlF2TC1yNWQyTWoyTGNmeUI4YWNvX3J6TTNsdURpaTN1dDFCYnVhcExuNUhPa05Yd0o2VHlTaDdTRFltZF9JS01ZSEJjUThaa0NmTThXN2dxRlNaemRub2RJNl84dVczSmM2dnFWSUlKOVFlOGVn?oc=5",
       "date": "2026-11-09"
-    },
-    {
-      "title": "Petition seeks to start design contest for Minnesota’s ‘I voted’ stickers",
-      "source": "MPR News",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMGZtQVZKV1Y5d0tSWXB2UVp1c0JOZ1VuNklhV0tIZlJCaEdLOXJwMzdjdHdCeERheDBwWHM1WWROOENPaldhZ3F5ZTc1YW9jRU5ScXFzZHhXa3R5T21xTEQxbTJjZnI2NFRsaTBWVGtzZjhNdHlPSVgxaWp1WUZPV3M2ekZLX0JxOWFQNlBzUHlWalhGOTF6TnlwVmlpdw?oc=5",
-      "date": "2026-11-06"
-    },
-    {
-      "title": "Minnesota Legislature picks new DFL, GOP leaders after election",
-      "source": "Axios",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOamR4ZnpGZkE3VGdtNGFtb2tmQXdneWY2aTRPM255X1V4Z3RpbkZoWk5zYzBDWms4WFJKeDc0VUNLaHdBNWZ1c2pwanl1TjdkUExISW5uUTRGa1NGX0kxUEE5UXNRUFJXMWV5cHcwQXhGcW5tQ3RzSVNiSkhDeURJZGFQQTE4U19ldXZ0c0VLUXZMT0ZNbDdDNENFcElYa2VNWk1PUw?oc=5",
-      "date": "2026-11-06"
     }
   ]
 }
