@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T12:43:03.310Z",
+  "generated": "2026-12-25T22:14:12.145Z",
   "source": "Google News RSS — Minnesota Legislature queries (trusted MN sources only)",
   "note": "A legislative news bulletin, limited to Minnesota government/official sources and established Minnesota news organizations. Every item links to the original publisher; the app aggregates headlines, it does not author or fabricate bill content. For authoritative bill status and upcoming votes, use the official trackers linked in the app.",
   "items": [
@@ -64,16 +64,10 @@
       "date": "2026-12-20"
     },
     {
-      "title": "DFL leader says legislature will act quick to maintain Family and Medical Leave, other laws, found to be unconstitutional",
-      "source": "kare11.com",
-      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOYjlILTU5STNvaDhRTzNoSjhUY2c4aVk0aXRELVl3bTJrd3NUUFhQM3E4VjBFZjVvdnFmVXM5a2tmR1NXbWdybnVZN3ZGcXJRbS1YRWJtcGlHcndxQ1J2VWdBZFJjbEpGcnRDSFJ3WGpyOW81WDY2aDAzdl92UlhyZUxWY0hEb25ndFdrVklIUDk2YkFQZzl4UHRhYU1YY3RSNW13Z1JkU09kSmhyTnFmeFFHYnRaZGJnTU15c0dvTkZHNnBHQWlyVE9HUmd5X2VSRlNFSkZ3T2hRT3JJUF8wMEJNYzNfYzBscmNfUFA0VTNha1ZkUVNia1pLNjJSdUhZamdLNlF1YUh5OUY4cnlQR3RlX0xIbl9iMWhISDlKUzVUamNDa0hPZElOaVI?oc=5",
+      "title": "Legislative Update from Rep. Katie Jones",
+      "source": "MN House of Representatives (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFByUlFzNmJVcXN4aGVDaFMtWldCUjZhWTQ2UV9mUlI1MDlPR18td1MzSzlzZmJHODFkejRTWkUwbm1tSmZOS21QWVR5VnlCNi1BMVUtVGF4cU0ycVdMYTNmRm5CUkNHeThK?oc=5",
       "date": "2026-12-18"
-    },
-    {
-      "title": "Minnesota’s U.S. House members split over college sports bill",
-      "source": "MinnPost",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOd0VrbDFfeFBnYTUyNnVUbVVsUF9PRkptOU14RnpxcExSYmJ5M0I5TEZZZGUtYmpNZnJCZFAyYk15Qkt2OXJvYlhrYTFGdVA4TGdUazhLT0xSTEZSblM4Z044TzNaTkJ3d0dFb081SnhpSFdZdVR3Y1lpSU9GUEhrSHJWSlFkZTlzeWpuY1FGdkJQME13aklTMVhxOXhoMnFBS2dF?oc=5",
-      "date": "2026-12-17"
     },
     {
       "title": "Executive order renames State Office Building to honor late Speaker Emerita Melissa Hortman",
@@ -83,20 +77,20 @@
     },
     {
       "title": "Session Daily Home",
-      "source": "Minnesota House of Representatives (.gov)",
+      "source": "MN House of Representatives (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5EeE1FQlRTSWUyaWdaWU5YbDBiblBVTHNpcVEzMzMybUVOazNIN08yYkNhSTl0dHFwY1Nmdm96aVFZcDRfZ0xRMnVEV3c0ZWM?oc=5",
       "date": "2026-12-17"
+    },
+    {
+      "title": "Lawmakers announce 2027 session deadlines, legislative breaks",
+      "source": "MN House of Representatives (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5sYzdkcDVZSW9lclFlXzFWejBKZjB2UFJwb3V1ZDR1cG1YUk8xdWhPb3VzSGY0U2pKVTZYQVdMblhiV0xkSHc5dFNqeXZITmRZMGZXQ0lSNWw4SUk2dWc?oc=5",
+      "date": "2026-12-16"
     },
     {
       "title": "Minnesota judge strikes down more of 2024 mega omnibus including paid leave amendments",
       "source": "Minnesota Reformer",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRDhhZEpSdnBDMjZYWVExREdlRXdLdjhBNzlGbHB4TW5menpwM0lROU1FdTZ3d0UxeXFRSE9jVzNVZlZrelY4M3N1ZjYzcEc2aU8tMnpsRzIxT0MzMWY5Sm9TRDF3NDNfLUYwS2pod2pZT1NFODJiTkVxX3hVdXVKdHFkZW0zT3hBWUZIb19vVDhRcEhfWTBtUVRiV1gwVTlHblJKR1FoS1puNzIwVjdOZ29UTGwxdXNONGZNd0VSLXpiOC1yWGdn?oc=5",
-      "date": "2026-12-17"
-    },
-    {
-      "title": "Lawmakers announce 2027 session deadlines, legislative breaks",
-      "source": "Minnesota House of Representatives (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5sYzdkcDVZSW9lclFlXzFWejBKZjB2UFJwb3V1ZDR1cG1YUk8xdWhPb3VzSGY0U2pKVTZYQVdMblhiV0xkSHc5dFNqeXZITmRZMGZXQ0lSNWw4SUk2dWc?oc=5",
       "date": "2026-12-16"
     },
     {
@@ -148,6 +142,18 @@
       "date": "2026-11-20"
     },
     {
+      "title": "House committee, division chairs named for 2027-28 biennium",
+      "source": "Minnesota House of Representatives (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rLVViOHc5OW5DZkIxWm9PRzEwQnpFemlOcVo1R0RXazBIMFJmSGUyT2dEQThicnJtck5udUUzdHBKYVFNemdMdGRiV1VjTHdkcG85TmFRb3ZpdlpIZkE?oc=5",
+      "date": "2026-11-19"
+    },
+    {
+      "title": "State Canvassing Board certifies election results; one House recount coming - Session Daily",
+      "source": "Minnesota House of Representatives (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxQWM2N0JHRTYtWEQ3amRyVGFVSC03a0lOclBwbFNQUjlQZHh5Y0l6VHBuYXRWWTBfV2lWSHdpbng4Yk1WS0V3NGVnVUNrVGxaQVd4T2lKYmMydXBlYkE?oc=5",
+      "date": "2026-11-19"
+    },
+    {
       "title": "Affordability, utility profits and data centers on energy agenda for 2027 Minnesota Legislature",
       "source": "MinnPost",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZGwtV3hQM3Z0RGpMNjd3Rl9wLVBwYmhLendGTEd0YjJGSnUyMFVvLV9xZVQ5ek5jUUR5SXpuZmdVbUhWNTVhcmtETE5lZUR6eTBtbTZTWXdiRldpZU9wRHQyQThfZ2tuMWxWZXhwU3F3SUxRVGhnTENZQ1lTYmRCczVCYlJTa1lMYU5xYWZGVFVHc2YwTlotOGdKMGlXNHdqa3NoMXdldzRfMlBlZWw2QVltMlZfMmJabnI1MGp6eThfbUJ0amU2VTBQX3E2WVg2M1lSa2NPMUg?oc=5",
@@ -175,12 +181,6 @@
       "title": "Minnesota Democrats prepare to revive stalled gun safety bill",
       "source": "kaaltv.com",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdVdqT29DbHRRaHNYYmU5TjFLYjVHN2tOSi1GUGI2UWNrTWpoelo5YXd5YkhIYmFob3IwdXRDb1RZMlVKZ05YeTdySWJFWG1fZlZ3VWZUcmlENDZrWlNqUGlBTDhzQ3N1V3lheE80bkMwS0JiZkF0d2FWZG5Hc09OUzZoczVIaHJ1LVBfSXpDLXhKQWRH?oc=5",
-      "date": "2026-11-09"
-    },
-    {
-      "title": "DFL trifecta returns to Minnesota Capitol for 94th Legislature",
-      "source": "KTTC | Rochester, MN",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYnpCWTFTRTFfczgyX000cndsSXFnenV4dzhnczNpc0d6NEI4aGpHSlotTjdRNXE2d2tLbVhMSmJ4SWJTREFYYjlJR0xkZzloVXdrUVZ6VFdWSUxqSkl5MXFoWTl4bVJOTk95Tm4zYmFPLVlPOXRscm9kT3pYbW94SWQwc3FRWDZmMXNzaWZMUC1wd9IBpgFBVV95cUxQb0NycHo2SGRxUEdGX2pLcmFFS0R4LTRPT1ZCbkQxTjBxWHNBTzBPMUt2WmxBdGdaUlF2TC1yNWQyTWoyTGNmeUI4YWNvX3J6TTNsdURpaTN1dDFCYnVhcExuNUhPa05Yd0o2VHlTaDdTRFltZF9JS01ZSEJjUThaa0NmTThXN2dxRlNaemRub2RJNl84dVczSmM2dnFWSUlKOVFlOGVn?oc=5",
       "date": "2026-11-09"
     }
   ]
