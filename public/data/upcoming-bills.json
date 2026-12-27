@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T12:12:44.427Z",
+  "generated": "2026-12-27T21:37:17.808Z",
   "source": "Google News RSS — Minnesota Legislature queries (trusted MN sources only)",
   "note": "A legislative news bulletin, limited to Minnesota government/official sources and established Minnesota news organizations. Every item links to the original publisher; the app aggregates headlines, it does not author or fabricate bill content. For authoritative bill status and upcoming votes, use the official trackers linked in the app.",
   "items": [
@@ -7,12 +7,6 @@
       "title": "Rep. Jamie Long - Legislative Update – December 2026",
       "source": "Minnesota House of Representatives (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pTWx3bDFyS0Q3X19kcjJmVkkxQWlWTkotaFhLNU1BUWQtU3VGNlZsOTdOcEtTODNiMUZtVVpReUhya3ozb1NOdEtqaVlEQUo1eWRZVTkzLWM2Z3lvZnppdlNvT2lSMG5M?oc=5",
-      "date": "2026-12-23"
-    },
-    {
-      "title": "Minnesota judge strikes down more of 2024 mega omnibus",
-      "source": "St. Cloud Times",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbWg2aFFTRDZ5RkhLOXFyZWYzcXZKdUNEbDliWHdfNVdNQnU2Rk03bmdnU0cxV1c2ZzFvUWJNNnV4eF8xNFBCZlIzNVBNVnFmMmdyaTFXakNpeDNyVm9WdUttYjlQckdTYzZPTkdBYWNBRTZBLUN5blFFLUlxeTVyMmczM0hsT0JHWXR0dG91eEJkd1MtZzVaOENETWZSWDhIcFU3UFBuNDh2amx4Sk1pdWQzRVh3aEpJbVktQW1mWWhZUWQ1?oc=5",
       "date": "2026-12-23"
     },
     {
@@ -70,16 +64,22 @@
       "date": "2026-12-18"
     },
     {
+      "title": "Session Daily Home",
+      "source": "Minnesota House of Representatives (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5EeE1FQlRTSWUyaWdaWU5YbDBiblBVTHNpcVEzMzMybUVOazNIN08yYkNhSTl0dHFwY1Nmdm96aVFZcDRfZ0xRMnVEV3c0ZWM?oc=5",
+      "date": "2026-12-17"
+    },
+    {
       "title": "Lawmakers announce 2027 session deadlines, legislative breaks",
       "source": "Minnesota House of Representatives (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5sYzdkcDVZSW9lclFlXzFWejBKZjB2UFJwb3V1ZDR1cG1YUk8xdWhPb3VzSGY0U2pKVTZYQVdMblhiV0xkSHc5dFNqeXZITmRZMGZXQ0lSNWw4SUk2dWc?oc=5",
       "date": "2026-12-16"
     },
     {
-      "title": "House leadership sets 2027–2028 committee schedule, rosters",
-      "source": "Minnesota House of Representatives (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xZnhfcDI0aUhuMUNzSWs0Q3FwT1FjR2xoRWxyN0JTVmJ6ZXN2RkRfQ1pEQjhKQ3VRNFBibG5HNFhfdHQtWlpWOGU2VXJvV082ZTNnX2d4eGZnNHA0RGc?oc=5",
-      "date": "2026-12-15"
+      "title": "Minnesota judge strikes down more of 2024 mega omnibus including paid leave amendments",
+      "source": "Minnesota Reformer",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRDhhZEpSdnBDMjZYWVExREdlRXdLdjhBNzlGbHB4TW5menpwM0lROU1FdTZ3d0UxeXFRSE9jVzNVZlZrelY4M3N1ZjYzcEc2aU8tMnpsRzIxT0MzMWY5Sm9TRDF3NDNfLUYwS2pod2pZT1NFODJiTkVxX3hVdXVKdHFkZW0zT3hBWUZIb19vVDhRcEhfWTBtUVRiV1gwVTlHblJKR1FoS1puNzIwVjdOZ29UTGwxdXNONGZNd0VSLXpiOC1yWGdn?oc=5",
+      "date": "2026-12-16"
     },
     {
       "title": "Sen. Amy Klobuchar applauds farm bill passing US House",
@@ -142,12 +142,6 @@
       "date": "2026-11-18"
     },
     {
-      "title": "Incoming Minnesota House Speaker Zack Stephenson vows to revive semi-automatic assault weapons ban",
-      "source": "CBS News",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLU1jWEYwdF9pOFYzRkMtSnZ1eElHMk9YUmdnZTBEZWczTmtGVFBROVN3WHJiUkFtQkhQcmtQZ2JOUHhCYkNGeEc5MHZYTEZaeG0xS2haTzB5aWJZR29FSjNTNUx1VjVLQnRqVEZEeUJjeV81ZUJ3cms4clpUU3c1elpHVFpUQVZ5a1BzNkZ0bkN3a3VYY1kzd2N6ZWFfY2M?oc=5",
-      "date": "2026-11-16"
-    },
-    {
       "title": "Minnesota DFL leaders push to pass Equal Rights Amendment this legislative session",
       "source": "CBS News",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcDN3V3FHczRCaW11X1l1R25QNVhBLTl2S0dxTFJnWnBwNC1wallfZS1zNHVza0pCaENibGxqZE80alF3NHJJU1V0dVpyX2Y3QVFHZWlmV0xlTVNEV281Y0dnRXd5VlQ5MUJQbkQ1dmxnUHJjbjNQWEV1QXVxdjhUb2h3?oc=5",
@@ -181,6 +175,12 @@
       "title": "Legislative caucuses elect new leaders, discuss election results ahead of new legislative session",
       "source": "KTTC | Rochester, MN",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQS21kQ0ltT1dSVmRtbXpnb2YxNTN0bW9fYmZGbzRib185SFpxN0dqQU1rNE1HWkZETjZmOTN1eW1YTXp0T3NKNlRpZWcyNHRUSHFlUzBWMVVSTlFHVVJySjRFdXMyQWpOcG9PTThHc2JDaURxQW9nZzl1VWo3Ti1Lb3lOVEUxZ1dZTVo0cW5TVDcwQ2FHdWVKWHB3WVJYWFdvV21MbXdickY4ZGhpYXpROUxxNEFHaC1BU3A4aFhPOURUMVJD0gHYAUFVX3lxTE5oZ0Nqcy01NlJmT21pT3FzVlZ2MVNpTzBFamJtV3REejc5aHFDRFhwdVdGeHl0cWhBdGdKeTlSTy1zSTRNV05TeGNoZl9Fc2Via25ZVnhqallVZC1ySHVzeDZyLUk4dzlWUDdnSEtrQ3VYLUxhRjZhVks5ZW11Vlo3MTN6MUhSS0hDRmJOU0FTS2tPb2FsdDFuLVFpd2lmNmYxQmZOMENlUldzZ2pzZERVNHJfM1ZWZUhUUmcycVJCNG9QRkhLbkVIS0hJQzYwOEE1OGlVTFY4UA?oc=5",
+      "date": "2026-11-06"
+    },
+    {
+      "title": "Minnesota Legislature picks new DFL, GOP leaders after election",
+      "source": "Axios",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOamR4ZnpGZkE3VGdtNGFtb2tmQXdneWY2aTRPM255X1V4Z3RpbkZoWk5zYzBDWms4WFJKeDc0VUNLaHdBNWZ1c2pwanl1TjdkUExISW5uUTRGa1NGX0kxUEE5UXNRUFJXMWV5cHcwQXhGcW5tQ3RzSVNiSkhDeURJZGFQQTE4U19ldXZ0c0VLUXZMT0ZNbDdDNENFcElYa2VNWk1PUw?oc=5",
       "date": "2026-11-06"
     }
   ]
