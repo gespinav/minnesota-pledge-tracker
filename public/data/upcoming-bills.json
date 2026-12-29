@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T01:18:48.551Z",
+  "generated": "2026-12-29T14:03:19.875Z",
   "source": "Google News RSS — Minnesota Legislature queries (trusted MN sources only)",
   "note": "A legislative news bulletin, limited to Minnesota government/official sources and established Minnesota news organizations. Every item links to the original publisher; the app aggregates headlines, it does not author or fabricate bill content. For authoritative bill status and upcoming votes, use the official trackers linked in the app.",
   "items": [
@@ -7,12 +7,6 @@
       "title": "Sen.-elect Chris Knoll receives committee assignments ahead of 2027 legislative session",
       "source": "Minnesota Senate Republicans",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWkt6ZVFSd3NOWVBMUW5JNjJzVnpfSTk5SV94LXhtS1dKQ2RXdHVjQUhLVzU5Nmg3R2JKajFzNENNUmhURzE4dm9HSXN0OTFQc2ZxczEwZzVTQ21tTF9QZjZVT3hsbzhEaEhQVUJTWExmNDB6UzMyWmVOaG05VmpvSWFjdkN6QUJkMXRMMUVfd3pPQVdYR2R6ZS1LbGhZejVPTGNJZTNKTy1NVVhITEdFdGVHWlFZTUpqLWkzMmRLNHU?oc=5",
-      "date": "2026-12-28"
-    },
-    {
-      "title": "Rep. Heather Keeler - Legislative Update: Thank You",
-      "source": "MN House of Representatives (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5mT0xWRTA0cDJucGF1WERobTRyRjhXNFpXSlRCcG9VeVR0ZW8yZjdpTGQ5Q1B1TnlsYUs3b2E2Tl9hb1drTE5qVWlsOWg3S044SGtyNVgzVEphTEdrRkJibzhiYUZLbDBB?oc=5",
       "date": "2026-12-28"
     },
     {
@@ -26,12 +20,6 @@
       "source": "Pioneer Press",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQekJzTWQ0RVdlOVowVS1zZUV3M2lEcDNqaXZRR0lOUHhvVU5EaUdiSnpDSzdZazdzdUlQMkJrNmVuY2Q1bzJSWnphb3huMUxBTkxVUklxMUt1aVRWN2xIRlF6a0Y0X3E4MmtNZEkzVUFHS25OWlpOWnZxZkFFdlJ4UkV3?oc=5",
       "date": "2026-12-28"
-    },
-    {
-      "title": "Rep. Jamie Long - Legislative Update – December 2026",
-      "source": "Minnesota House of Representatives (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pTWx3bDFyS0Q3X19kcjJmVkkxQWlWTkotaFhLNU1BUWQtU3VGNlZsOTdOcEtTODNiMUZtVVpReUhya3ozb1NOdEtqaVlEQUo1eWRZVTkzLWM2Z3lvZnppdlNvT2lSMG5M?oc=5",
-      "date": "2026-12-23"
     },
     {
       "title": "Two new chairs announced for committee, division for 2027-28",
@@ -58,12 +46,6 @@
       "date": "2026-12-20"
     },
     {
-      "title": "Minnesota lawmakers settle dispute over naming religious holiday breaks",
-      "source": "Star Tribune",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOX3hGRG5FbmlDUUo3SGU1bm9yNjRNQk94YXdsZ3ZuY1k5bl9nNy1xYzZDeTFhSFZ1VzBGZ1g0ZlBkYnJYNThOcU80aWppVEtrV3ViM09FcmlTa0JweDNBTXZpa0ZPTlpVS2VLZnZUc08zV1F6a25jOVQ2WEhKTmEyaDlOTWdMM0tSZTJ0aWk0ZzFsdjZQQXVYVFBvdFhCaHJkdTJka2FZRVMtcmxqMHZQb1Y1WjVOSm0yWTM0?oc=5",
-      "date": "2026-12-20"
-    },
-    {
       "title": "Easter added by name to Minnesota Legislature’s 2027 calendar after backlash",
       "source": "KTTC | Rochester, MN",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaVlUbXoxYTFhZXB4d2NGQndsX1NOWVNabU5lNVRVNHNUY3BfMERhT091dkFBaXNYZlp1eDZuMzBrZVA2QU5xbEhoTnRHWHloeGVKUUtJajdWb0hYcGZfQkZ3SWY2YWtCUWpVSmE5eXVpV1N0c1ZlbHZ6NEpyNGNVSGpzZlV4blZFZm1OMEhnZnBiaWVUbGdOTzcxQXpUNXY5amZlQjRmZGQ?oc=5",
@@ -71,20 +53,20 @@
     },
     {
       "title": "Session Daily Home",
-      "source": "MN House of Representatives (.gov)",
+      "source": "Minnesota House of Representatives (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5EeE1FQlRTSWUyaWdaWU5YbDBiblBVTHNpcVEzMzMybUVOazNIN08yYkNhSTl0dHFwY1Nmdm96aVFZcDRfZ0xRMnVEV3c0ZWM?oc=5",
       "date": "2026-12-17"
-    },
-    {
-      "title": "Lawmakers announce 2027 session deadlines, legislative breaks",
-      "source": "Minnesota House of Representatives (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5sYzdkcDVZSW9lclFlXzFWejBKZjB2UFJwb3V1ZDR1cG1YUk8xdWhPb3VzSGY0U2pKVTZYQVdMblhiV0xkSHc5dFNqeXZITmRZMGZXQ0lSNWw4SUk2dWc?oc=5",
-      "date": "2026-12-16"
     },
     {
       "title": "Minnesota judge strikes down more of 2024 mega omnibus including paid leave amendments",
       "source": "Minnesota Reformer",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRDhhZEpSdnBDMjZYWVExREdlRXdLdjhBNzlGbHB4TW5menpwM0lROU1FdTZ3d0UxeXFRSE9jVzNVZlZrelY4M3N1ZjYzcEc2aU8tMnpsRzIxT0MzMWY5Sm9TRDF3NDNfLUYwS2pod2pZT1NFODJiTkVxX3hVdXVKdHFkZW0zT3hBWUZIb19vVDhRcEhfWTBtUVRiV1gwVTlHblJKR1FoS1puNzIwVjdOZ29UTGwxdXNONGZNd0VSLXpiOC1yWGdn?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Lawmakers announce 2027 session deadlines, legislative breaks",
+      "source": "Minnesota House of Representatives (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5sYzdkcDVZSW9lclFlXzFWejBKZjB2UFJwb3V1ZDR1cG1YUk8xdWhPb3VzSGY0U2pKVTZYQVdMblhiV0xkSHc5dFNqeXZITmRZMGZXQ0lSNWw4SUk2dWc?oc=5",
       "date": "2026-12-16"
     },
     {
@@ -137,13 +119,13 @@
     },
     {
       "title": "House committee, division chairs named for 2027-28 biennium",
-      "source": "Minnesota House of Representatives (.gov)",
+      "source": "MN House of Representatives (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rLVViOHc5OW5DZkIxWm9PRzEwQnpFemlOcVo1R0RXazBIMFJmSGUyT2dEQThicnJtck5udUUzdHBKYVFNemdMdGRiV1VjTHdkcG85TmFRb3ZpdlpIZkE?oc=5",
       "date": "2026-11-19"
     },
     {
       "title": "State Canvassing Board certifies election results; one House recount coming - Session Daily",
-      "source": "Minnesota House of Representatives (.gov)",
+      "source": "MN House of Representatives (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxQWM2N0JHRTYtWEQ3amRyVGFVSC03a0lOclBwbFNQUjlQZHh5Y0l6VHBuYXRWWTBfV2lWSHdpbng4Yk1WS0V3NGVnVUNrVGxaQVd4T2lKYmMydXBlYkE?oc=5",
       "date": "2026-11-19"
     },
@@ -158,6 +140,12 @@
       "source": "Minnesota Senate DFL",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVUdPYldfLVN3aEhsZmVLWGdaZHI0aHZFc3MxMzJDOHh1T0R1b2JBdzdXc1h5aVQyWkZyUURNWnhKSTdZQXZlSkp0d0JTSGdrT0c4b05SMnpiSmRiMWFwYVkwcVRmVFNaODVuTm9mR2xvZWd2R2VEWlFkd2FyYmRMdjRUeEZhVmZyd09SZTdMUGVaaUUtaUJv?oc=5",
       "date": "2026-11-18"
+    },
+    {
+      "title": "Incoming Minnesota House Speaker Zack Stephenson vows to revive semi-automatic assault weapons ban",
+      "source": "CBS News",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLU1jWEYwdF9pOFYzRkMtSnZ1eElHMk9YUmdnZTBEZWczTmtGVFBROVN3WHJiUkFtQkhQcmtQZ2JOUHhCYkNGeEc5MHZYTEZaeG0xS2haTzB5aWJZR29FSjNTNUx1VjVLQnRqVEZEeUJjeV81ZUJ3cms4clpUU3c1elpHVFpUQVZ5a1BzNkZ0bkN3a3VYY1kzd2N6ZWFfY2M?oc=5",
+      "date": "2026-11-16"
     },
     {
       "title": "Minnesota DFL leaders push to pass Equal Rights Amendment this legislative session",
@@ -178,10 +166,22 @@
       "date": "2026-11-11"
     },
     {
+      "title": "Minnesota Democrats prepare to revive stalled gun safety bill",
+      "source": "kaaltv.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdVdqT29DbHRRaHNYYmU5TjFLYjVHN2tOSi1GUGI2UWNrTWpoelo5YXd5YkhIYmFob3IwdXRDb1RZMlVKZ05YeTdySWJFWG1fZlZ3VWZUcmlENDZrWlNqUGlBTDhzQ3N1V3lheE80bkMwS0JiZkF0d2FWZG5Hc09OUzZoczVIaHJ1LVBfSXpDLXhKQWRH?oc=5",
+      "date": "2026-11-09"
+    },
+    {
       "title": "DFL trifecta returns to Minnesota Capitol for 94th Legislature",
       "source": "KTTC | Rochester, MN",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYnpCWTFTRTFfczgyX000cndsSXFnenV4dzhnczNpc0d6NEI4aGpHSlotTjdRNXE2d2tLbVhMSmJ4SWJTREFYYjlJR0xkZzloVXdrUVZ6VFdWSUxqSkl5MXFoWTl4bVJOTk95Tm4zYmFPLVlPOXRscm9kT3pYbW94SWQwc3FRWDZmMXNzaWZMUC1wd9IBpgFBVV95cUxQb0NycHo2SGRxUEdGX2pLcmFFS0R4LTRPT1ZCbkQxTjBxWHNBTzBPMUt2WmxBdGdaUlF2TC1yNWQyTWoyTGNmeUI4YWNvX3J6TTNsdURpaTN1dDFCYnVhcExuNUhPa05Yd0o2VHlTaDdTRFltZF9JS01ZSEJjUThaa0NmTThXN2dxRlNaemRub2RJNl84dVczSmM2dnFWSUlKOVFlOGVn?oc=5",
       "date": "2026-11-09"
+    },
+    {
+      "title": "House DFLers select Stephenson as speaker-designate for 2027-2028 biennium",
+      "source": "Minnesota House of Representatives (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1nVDd3enBYWVQ2NzV1ZmgzNU1kNXRPQ2M1bmNERk9oS1pDVDNuMDhFZUhRSFRDbzdHbmphY3BTTW4xV0FZTDBERU1YdFhjZnMwYTNteEpqOEtUcmw0ZGc?oc=5",
+      "date": "2026-11-06"
     }
   ]
 }
