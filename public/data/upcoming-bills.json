@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T13:15:25.316Z",
+  "generated": "2026-12-30T23:00:27.230Z",
   "source": "Google News RSS — Minnesota Legislature queries (trusted MN sources only)",
   "note": "A legislative news bulletin, limited to Minnesota government/official sources and established Minnesota news organizations. Every item links to the original publisher; the app aggregates headlines, it does not author or fabricate bill content. For authoritative bill status and upcoming votes, use the official trackers linked in the app.",
   "items": [
@@ -107,13 +107,13 @@
     },
     {
       "title": "House committee, division chairs named for 2027-28 biennium",
-      "source": "MN House of Representatives (.gov)",
+      "source": "Minnesota House of Representatives (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rLVViOHc5OW5DZkIxWm9PRzEwQnpFemlOcVo1R0RXazBIMFJmSGUyT2dEQThicnJtck5udUUzdHBKYVFNemdMdGRiV1VjTHdkcG85TmFRb3ZpdlpIZkE?oc=5",
       "date": "2026-11-19"
     },
     {
       "title": "State Canvassing Board certifies election results; one House recount coming - Session Daily",
-      "source": "MN House of Representatives (.gov)",
+      "source": "Minnesota House of Representatives (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxQWM2N0JHRTYtWEQ3amRyVGFVSC03a0lOclBwbFNQUjlQZHh5Y0l6VHBuYXRWWTBfV2lWSHdpbng4Yk1WS0V3NGVnVUNrVGxaQVd4T2lKYmMydXBlYkE?oc=5",
       "date": "2026-11-19"
     },
@@ -128,6 +128,12 @@
       "source": "Minnesota Senate DFL",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVUdPYldfLVN3aEhsZmVLWGdaZHI0aHZFc3MxMzJDOHh1T0R1b2JBdzdXc1h5aVQyWkZyUURNWnhKSTdZQXZlSkp0d0JTSGdrT0c4b05SMnpiSmRiMWFwYVkwcVRmVFNaODVuTm9mR2xvZWd2R2VEWlFkd2FyYmRMdjRUeEZhVmZyd09SZTdMUGVaaUUtaUJv?oc=5",
       "date": "2026-11-18"
+    },
+    {
+      "title": "Incoming Minnesota House Speaker Zack Stephenson vows to revive semi-automatic assault weapons ban",
+      "source": "CBS News",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLU1jWEYwdF9pOFYzRkMtSnZ1eElHMk9YUmdnZTBEZWczTmtGVFBROVN3WHJiUkFtQkhQcmtQZ2JOUHhCYkNGeEc5MHZYTEZaeG0xS2haTzB5aWJZR29FSjNTNUx1VjVLQnRqVEZEeUJjeV81ZUJ3cms4clpUU3c1elpHVFpUQVZ5a1BzNkZ0bkN3a3VYY1kzd2N6ZWFfY2M?oc=5",
+      "date": "2026-11-16"
     },
     {
       "title": "Minnesota DFL leaders push to pass Equal Rights Amendment this legislative session",
@@ -173,14 +179,8 @@
     },
     {
       "title": "House DFLers select Stephenson as speaker-designate for 2027-2028 biennium",
-      "source": "MN House of Representatives (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1nVDd3enBYWVQ2NzV1ZmgzNU1kNXRPQ2M1bmNERk9oS1pDVDNuMDhFZUhRSFRDbzdHbmphY3BTTW4xV0FZTDBERU1YdFhjZnMwYTNteEpqOEtUcmw0ZGc?oc=5",
-      "date": "2026-11-06"
-    },
-    {
-      "title": "House Republicans choose Niska to lead caucus as minority leader",
       "source": "Minnesota House of Representatives (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5KT0g0RFc3WmxucTVqZnFVSlAycThqV05sMnZMNXF1WHhreXJ0ZDBnZDB6ZzU1MU5Talo5eHdpbllVLUxLaUhCcEVORWhmdllpZ2t0MEhhSWVaak1Kd2c?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1nVDd3enBYWVQ2NzV1ZmgzNU1kNXRPQ2M1bmNERk9oS1pDVDNuMDhFZUhRSFRDbzdHbmphY3BTTW4xV0FZTDBERU1YdFhjZnMwYTNteEpqOEtUcmw0ZGc?oc=5",
       "date": "2026-11-06"
     }
   ]
