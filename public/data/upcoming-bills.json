@@ -1,14 +1,8 @@
 {
-  "generated": "2026-12-30T03:52:23.500Z",
+  "generated": "2026-12-30T13:15:25.316Z",
   "source": "Google News RSS — Minnesota Legislature queries (trusted MN sources only)",
   "note": "A legislative news bulletin, limited to Minnesota government/official sources and established Minnesota news organizations. Every item links to the original publisher; the app aggregates headlines, it does not author or fabricate bill content. For authoritative bill status and upcoming votes, use the official trackers linked in the app.",
   "items": [
-    {
-      "title": "Sen.-elect Chris Knoll receives committee assignments ahead of 2027 legislative session",
-      "source": "Minnesota Senate Republicans",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWkt6ZVFSd3NOWVBMUW5JNjJzVnpfSTk5SV94LXhtS1dKQ2RXdHVjQUhLVzU5Nmg3R2JKajFzNENNUmhURzE4dm9HSXN0OTFQc2ZxczEwZzVTQ21tTF9QZjZVT3hsbzhEaEhQVUJTWExmNDB6UzMyWmVOaG05VmpvSWFjdkN6QUJkMXRMMUVfd3pPQVdYR2R6ZS1LbGhZejVPTGNJZTNKTy1NVVhITEdFdGVHWlFZTUpqLWkzMmRLNHU?oc=5",
-      "date": "2026-12-28"
-    },
     {
       "title": "A legislative session and the governor’s race: 2026 year in review",
       "source": "Minnesota Reformer",
@@ -20,12 +14,6 @@
       "source": "Pioneer Press",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQekJzTWQ0RVdlOVowVS1zZUV3M2lEcDNqaXZRR0lOUHhvVU5EaUdiSnpDSzdZazdzdUlQMkJrNmVuY2Q1bzJSWnphb3huMUxBTkxVUklxMUt1aVRWN2xIRlF6a0Y0X3E4MmtNZEkzVUFHS25OWlpOWnZxZkFFdlJ4UkV3?oc=5",
       "date": "2026-12-28"
-    },
-    {
-      "title": "Rep. Jamie Long - Legislative Update – December 2026",
-      "source": "Minnesota House of Representatives (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pTWx3bDFyS0Q3X19kcjJmVkkxQWlWTkotaFhLNU1BUWQtU3VGNlZsOTdOcEtTODNiMUZtVVpReUhya3ozb1NOdEtqaVlEQUo1eWRZVTkzLWM2Z3lvZnppdlNvT2lSMG5M?oc=5",
-      "date": "2026-12-23"
     },
     {
       "title": "A Republican survival guide to the Minnesota legislative session",
@@ -40,22 +28,16 @@
       "date": "2026-12-20"
     },
     {
-      "title": "Minnesota lawmakers settle dispute over naming religious holiday breaks",
-      "source": "Star Tribune",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOX3hGRG5FbmlDUUo3SGU1bm9yNjRNQk94YXdsZ3ZuY1k5bl9nNy1xYzZDeTFhSFZ1VzBGZ1g0ZlBkYnJYNThOcU80aWppVEtrV3ViM09FcmlTa0JweDNBTXZpa0ZPTlpVS2VLZnZUc08zV1F6a25jOVQ2WEhKTmEyaDlOTWdMM0tSZTJ0aWk0ZzFsdjZQQXVYVFBvdFhCaHJkdTJka2FZRVMtcmxqMHZQb1Y1WjVOSm0yWTM0?oc=5",
-      "date": "2026-12-20"
-    },
-    {
       "title": "Easter added by name to Minnesota Legislature’s 2027 calendar after backlash",
       "source": "KTTC | Rochester, MN",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaVlUbXoxYTFhZXB4d2NGQndsX1NOWVNabU5lNVRVNHNUY3BfMERhT091dkFBaXNYZlp1eDZuMzBrZVA2QU5xbEhoTnRHWHloeGVKUUtJajdWb0hYcGZfQkZ3SWY2YWtCUWpVSmE5eXVpV1N0c1ZlbHZ6NEpyNGNVSGpzZlV4blZFZm1OMEhnZnBiaWVUbGdOTzcxQXpUNXY5amZlQjRmZGQ?oc=5",
       "date": "2026-12-19"
     },
     {
-      "title": "Session Daily Home",
-      "source": "Minnesota House of Representatives (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5EeE1FQlRTSWUyaWdaWU5YbDBiblBVTHNpcVEzMzMybUVOazNIN08yYkNhSTl0dHFwY1Nmdm96aVFZcDRfZ0xRMnVEV3c0ZWM?oc=5",
-      "date": "2026-12-17"
+      "title": "DFL leader says legislature will act quick to maintain Family and Medical Leave, other laws, found to be unconstitutional",
+      "source": "kare11.com",
+      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOYjlILTU5STNvaDhRTzNoSjhUY2c4aVk0aXRELVl3bTJrd3NUUFhQM3E4VjBFZjVvdnFmVXM5a2tmR1NXbWdybnVZN3ZGcXJRbS1YRWJtcGlHcndxQ1J2VWdBZFJjbEpGcnRDSFJ3WGpyOW81WDY2aDAzdl92UlhyZUxWY0hEb25ndFdrVklIUDk2YkFQZzl4UHRhYU1YY3RSNW13Z1JkU09kSmhyTnFmeFFHYnRaZGJnTU15c0dvTkZHNnBHQWlyVE9HUmd5X2VSRlNFSkZ3T2hRT3JJUF8wMEJNYzNfYzBscmNfUFA0VTNha1ZkUVNia1pLNjJSdUhZamdLNlF1YUh5OUY4cnlQR3RlX0xIbl9iMWhISDlKUzVUamNDa0hPZElOaVI?oc=5",
+      "date": "2026-12-18"
     },
     {
       "title": "Minnesota judge strikes down more of 2024 mega omnibus including paid leave amendments",
@@ -106,10 +88,16 @@
       "date": "2026-12-03"
     },
     {
-      "title": "Tribal nations in Minnesota object to permitting reform bill headed to Trump’s desk",
+      "title": "Brighter Minnesota budget forecast projects $5.7B surplus for DFL-controlled government",
       "source": "MPR News",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYTRMU0lZblB1ZHhXYzU2c3ZUdEZjQ203OC1VWjdhUThkRG5iM3haTUV4ZTFNYWdGdWctQ29OVTRpbDNEZXlWWVc5YVMxVEhfQ2VUckFYbnlPRXIzYzRVdmdSemJZM1JJSmZZRUJJTGt3OVdsQzRPa3NndmRWZ28wcGtCeDhsblVDd2xfanBqTjRRUno1TDhIeE4za2RBY0hET2U5VmVqRHFZdUtFZ3c0?oc=5",
-      "date": "2026-12-02"
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOODREVjlBbmthSEJIZXcycmhQYkhLZGNDdjJacGRRZU81ZmFjdHJFU1JBN1ZkNlhTZk5mWGhzcFdXX3NERkVoSGVhSXJoMElmeVRjR0xSQTdTTVVWY241S3U1TFFfVGxub1RVRkVhVlo1VkJSb2I4bXZQZ2NwVnl0OWFLbk5yNUJQd29NcWRPcW1tMDRWZTM2RWtPMFpkcGVxUFNnVmZWTVNuRjFYclFXbGt0UmdmUGhhQlRjSmFVaThKNDh6RGhNS21zWkg?oc=5",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Let’s finally get the inclusive ERA initiative on the ballot in Minnesota",
+      "source": "MinnPost",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQ3p5elpJOWM0MW1TNkZpY1diZnF1ZXdZd0JmN09xb0tQdHN5UlZLUFRMNUxJVVp0VWJwNzhDZG9QQy1oandPQm0tTnJSWjM3RHhKendNcHlNbnBLd3hUbi1Nd1lseXQ1U01yZ0JJVHBlMlNIcFN2X2ZoeFZEeEVOM1JkeGotaWhub2Y2N1hldFp3ZmNjV1RQVEFTRTZ1b3g5R1JBbDRvbHdNQ1U1aEZjVUE0V3RxeGdXQ0pGaGhkZ0c?oc=5",
+      "date": "2026-11-23"
     },
     {
       "title": "U.S. Senate passes controversial permitting bill that could impact Boundary Waters",
@@ -119,13 +107,13 @@
     },
     {
       "title": "House committee, division chairs named for 2027-28 biennium",
-      "source": "Minnesota House of Representatives (.gov)",
+      "source": "MN House of Representatives (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rLVViOHc5OW5DZkIxWm9PRzEwQnpFemlOcVo1R0RXazBIMFJmSGUyT2dEQThicnJtck5udUUzdHBKYVFNemdMdGRiV1VjTHdkcG85TmFRb3ZpdlpIZkE?oc=5",
       "date": "2026-11-19"
     },
     {
       "title": "State Canvassing Board certifies election results; one House recount coming - Session Daily",
-      "source": "Minnesota House of Representatives (.gov)",
+      "source": "MN House of Representatives (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxQWM2N0JHRTYtWEQ3amRyVGFVSC03a0lOclBwbFNQUjlQZHh5Y0l6VHBuYXRWWTBfV2lWSHdpbng4Yk1WS0V3NGVnVUNrVGxaQVd4T2lKYmMydXBlYkE?oc=5",
       "date": "2026-11-19"
     },
@@ -142,15 +130,15 @@
       "date": "2026-11-18"
     },
     {
-      "title": "Incoming Minnesota House Speaker Zack Stephenson vows to revive semi-automatic assault weapons ban",
-      "source": "CBS News",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLU1jWEYwdF9pOFYzRkMtSnZ1eElHMk9YUmdnZTBEZWczTmtGVFBROVN3WHJiUkFtQkhQcmtQZ2JOUHhCYkNGeEc5MHZYTEZaeG0xS2haTzB5aWJZR29FSjNTNUx1VjVLQnRqVEZEeUJjeV81ZUJ3cms4clpUU3c1elpHVFpUQVZ5a1BzNkZ0bkN3a3VYY1kzd2N6ZWFfY2M?oc=5",
-      "date": "2026-11-16"
-    },
-    {
       "title": "Minnesota DFL leaders push to pass Equal Rights Amendment this legislative session",
       "source": "CBS News",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcDN3V3FHczRCaW11X1l1R25QNVhBLTl2S0dxTFJnWnBwNC1wallfZS1zNHVza0pCaENibGxqZE80alF3NHJJU1V0dVpyX2Y3QVFHZWlmV0xlTVNEV281Y0dnRXd5VlQ5MUJQbkQ1dmxnUHJjbjNQWEV1QXVxdjhUb2h3?oc=5",
+      "date": "2026-11-12"
+    },
+    {
+      "title": "DFL lawmakers renew call to prioritize Equal Rights Amendment in upcoming legislative session",
+      "source": "KTTC | Rochester, MN",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZXhiSVAwaDhBZkRLeDVydW5CRm96eUFNdU1NbWpSSWNoOW52eEFEby1pQnVaY21LdXJnbkx1UW1DVThpa0JhUjd5aFpRNndnLTYzUW9CY2NWTWFUbGUtc0JTd3pzZEZoZmhNc2VuX0tXYTVRUVJtS3VMOF9fZkJaSlA5Y2FsYXUzSVhXal9WRThKbmQ1aDFETnVXcG1oeUlJQWtKem9Ec1V4UFlQUG8zSFVYYktkb0hEODFIUNIB0AFBVV95cUxPZ2NjdTVGaDdaR0tUNFRvbnlwR3NiclNGdEhWRjBkMEVsb0w0cWRvVGFTMjZsMVdLdW5seFIycDdGTXBpNzNFSFRWazhmLWZwZFhwMUhpVWlxNTFpb2hLdlJrNTFGZy1XaG1sZURONnZwelNublo0UmFtZHJ1NUFQTHpsMjN2RjFqOUdYNTVMMmdKSEU4NHBWYmVPRVZFOWVSamM3UlZnTFZSUUNydzhZcE5rVmhFR3pkenQtd0hnOVhPN3lCQVFiOVNPNExHem40?oc=5",
       "date": "2026-11-12"
     },
     {
@@ -178,9 +166,21 @@
       "date": "2026-11-09"
     },
     {
-      "title": "Legislative caucuses elect new leaders, discuss election results ahead of new legislative session",
-      "source": "KTTC | Rochester, MN",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQS21kQ0ltT1dSVmRtbXpnb2YxNTN0bW9fYmZGbzRib185SFpxN0dqQU1rNE1HWkZETjZmOTN1eW1YTXp0T3NKNlRpZWcyNHRUSHFlUzBWMVVSTlFHVVJySjRFdXMyQWpOcG9PTThHc2JDaURxQW9nZzl1VWo3Ti1Lb3lOVEUxZ1dZTVo0cW5TVDcwQ2FHdWVKWHB3WVJYWFdvV21MbXdickY4ZGhpYXpROUxxNEFHaC1BU3A4aFhPOURUMVJD0gHYAUFVX3lxTE5oZ0Nqcy01NlJmT21pT3FzVlZ2MVNpTzBFamJtV3REejc5aHFDRFhwdVdGeHl0cWhBdGdKeTlSTy1zSTRNV05TeGNoZl9Fc2Via25ZVnhqallVZC1ySHVzeDZyLUk4dzlWUDdnSEtrQ3VYLUxhRjZhVks5ZW11Vlo3MTN6MUhSS0hDRmJOU0FTS2tPb2FsdDFuLVFpd2lmNmYxQmZOMENlUldzZ2pzZERVNHJfM1ZWZUhUUmcycVJCNG9QRkhLbkVIS0hJQzYwOEE1OGlVTFY4UA?oc=5",
+      "title": "Frentz chosen for Minnesota Senate leadership role",
+      "source": "Mankato Free Press",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTWJEWFNMTWJCeC1MTEw1bnJvR3l1T19EZzVrM0V6ZlJRS2tJcGN0em91X1QxMDFfQjNYZVp3YUNLZ01ZVzVmUERnVGU2cmppbW9xWnk3V1NFVmIzbGZPY0ZLNmVlNjJVNXNzZWpfUDh3N05DdlBLSkpCTGdSMlFfZTZmaWczdmN1NlloakpCS1Z2aTR4WjBZNzZhbThWUzhwSlo0OTZWa2w0emF6dWFOWWM4enhNMVJqOTZRT1lpUlJNUGdualVkMmFaRE82bTZrckY4end3WDM1aGUtWng0bm53cw?oc=5",
+      "date": "2026-11-09"
+    },
+    {
+      "title": "House DFLers select Stephenson as speaker-designate for 2027-2028 biennium",
+      "source": "MN House of Representatives (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1nVDd3enBYWVQ2NzV1ZmgzNU1kNXRPQ2M1bmNERk9oS1pDVDNuMDhFZUhRSFRDbzdHbmphY3BTTW4xV0FZTDBERU1YdFhjZnMwYTNteEpqOEtUcmw0ZGc?oc=5",
+      "date": "2026-11-06"
+    },
+    {
+      "title": "House Republicans choose Niska to lead caucus as minority leader",
+      "source": "Minnesota House of Representatives (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5KT0g0RFc3WmxucTVqZnFVSlAycThqV05sMnZMNXF1WHhreXJ0ZDBnZDB6ZzU1MU5Talo5eHdpbllVLUxLaUhCcEVORWhmdllpZ2t0MEhhSWVaak1Kd2c?oc=5",
       "date": "2026-11-06"
     }
   ]
