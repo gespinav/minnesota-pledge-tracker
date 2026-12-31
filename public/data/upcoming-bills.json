@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T13:33:07.687Z",
+  "generated": "2026-12-31T22:53:14.277Z",
   "source": "Google News RSS — Minnesota Legislature queries (trusted MN sources only)",
   "note": "A legislative news bulletin, limited to Minnesota government/official sources and established Minnesota news organizations. Every item links to the original publisher; the app aggregates headlines, it does not author or fabricate bill content. For authoritative bill status and upcoming votes, use the official trackers linked in the app.",
   "items": [
@@ -28,15 +28,21 @@
       "date": "2026-12-20"
     },
     {
-      "title": "DFL leader says legislature will act quick to maintain Family and Medical Leave, other laws, found to be unconstitutional",
-      "source": "kare11.com",
-      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOYjlILTU5STNvaDhRTzNoSjhUY2c4aVk0aXRELVl3bTJrd3NUUFhQM3E4VjBFZjVvdnFmVXM5a2tmR1NXbWdybnVZN3ZGcXJRbS1YRWJtcGlHcndxQ1J2VWdBZFJjbEpGcnRDSFJ3WGpyOW81WDY2aDAzdl92UlhyZUxWY0hEb25ndFdrVklIUDk2YkFQZzl4UHRhYU1YY3RSNW13Z1JkU09kSmhyTnFmeFFHYnRaZGJnTU15c0dvTkZHNnBHQWlyVE9HUmd5X2VSRlNFSkZ3T2hRT3JJUF8wMEJNYzNfYzBscmNfUFA0VTNha1ZkUVNia1pLNjJSdUhZamdLNlF1YUh5OUY4cnlQR3RlX0xIbl9iMWhISDlKUzVUamNDa0hPZElOaVI?oc=5",
-      "date": "2026-12-18"
+      "title": "Minnesota lawmakers settle dispute over naming religious holiday breaks",
+      "source": "Star Tribune",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOX3hGRG5FbmlDUUo3SGU1bm9yNjRNQk94YXdsZ3ZuY1k5bl9nNy1xYzZDeTFhSFZ1VzBGZ1g0ZlBkYnJYNThOcU80aWppVEtrV3ViM09FcmlTa0JweDNBTXZpa0ZPTlpVS2VLZnZUc08zV1F6a25jOVQ2WEhKTmEyaDlOTWdMM0tSZTJ0aWk0ZzFsdjZQQXVYVFBvdFhCaHJkdTJka2FZRVMtcmxqMHZQb1Y1WjVOSm0yWTM0?oc=5",
+      "date": "2026-12-20"
     },
     {
       "title": "Minnesota’s U.S. House members split over college sports bill",
       "source": "MinnPost",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOd0VrbDFfeFBnYTUyNnVUbVVsUF9PRkptOU14RnpxcExSYmJ5M0I5TEZZZGUtYmpNZnJCZFAyYk15Qkt2OXJvYlhrYTFGdVA4TGdUazhLT0xSTEZSblM4Z044TzNaTkJ3d0dFb081SnhpSFdZdVR3Y1lpSU9GUEhrSHJWSlFkZTlzeWpuY1FGdkJQME13aklTMVhxOXhoMnFBS2dF?oc=5",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "DFL leader says legislature will act quick to maintain Family and Medical Leave, other laws, found to be unconstitutional",
+      "source": "kare11.com",
+      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOYjlILTU5STNvaDhRTzNoSjhUY2c4aVk0aXRELVl3bTJrd3NUUFhQM3E4VjBFZjVvdnFmVXM5a2tmR1NXbWdybnVZN3ZGcXJRbS1YRWJtcGlHcndxQ1J2VWdBZFJjbEpGcnRDSFJ3WGpyOW81WDY2aDAzdl92UlhyZUxWY0hEb25ndFdrVklIUDk2YkFQZzl4UHRhYU1YY3RSNW13Z1JkU09kSmhyTnFmeFFHYnRaZGJnTU15c0dvTkZHNnBHQWlyVE9HUmd5X2VSRlNFSkZ3T2hRT3JJUF8wMEJNYzNfYzBscmNfUFA0VTNha1ZkUVNia1pLNjJSdUhZamdLNlF1YUh5OUY4cnlQR3RlX0xIbl9iMWhISDlKUzVUamNDa0hPZElOaVI?oc=5",
       "date": "2026-12-17"
     },
     {
@@ -113,7 +119,7 @@
     },
     {
       "title": "State Canvassing Board certifies election results; one House recount coming - Session Daily",
-      "source": "Minnesota House of Representatives (.gov)",
+      "source": "MN House of Representatives (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxQWM2N0JHRTYtWEQ3amRyVGFVSC03a0lOclBwbFNQUjlQZHh5Y0l6VHBuYXRWWTBfV2lWSHdpbng4Yk1WS0V3NGVnVUNrVGxaQVd4T2lKYmMydXBlYkE?oc=5",
       "date": "2026-11-19"
     },
@@ -176,12 +182,6 @@
       "source": "Mankato Free Press",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTWJEWFNMTWJCeC1MTEw1bnJvR3l1T19EZzVrM0V6ZlJRS2tJcGN0em91X1QxMDFfQjNYZVp3YUNLZ01ZVzVmUERnVGU2cmppbW9xWnk3V1NFVmIzbGZPY0ZLNmVlNjJVNXNzZWpfUDh3N05DdlBLSkpCTGdSMlFfZTZmaWczdmN1NlloakpCS1Z2aTR4WjBZNzZhbThWUzhwSlo0OTZWa2w0emF6dWFOWWM4enhNMVJqOTZRT1lpUlJNUGdualVkMmFaRE82bTZrckY4end3WDM1aGUtWng0bm53cw?oc=5",
       "date": "2026-11-09"
-    },
-    {
-      "title": "House DFLers select Stephenson as speaker-designate for 2027-2028 biennium",
-      "source": "Minnesota House of Representatives (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1nVDd3enBYWVQ2NzV1ZmgzNU1kNXRPQ2M1bmNERk9oS1pDVDNuMDhFZUhRSFRDbzdHbmphY3BTTW4xV0FZTDBERU1YdFhjZnMwYTNteEpqOEtUcmw0ZGc?oc=5",
-      "date": "2026-11-06"
     }
   ]
 }
