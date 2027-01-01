@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T04:13:54.390Z",
+  "generated": "2027-01-01T14:00:23.446Z",
   "source": "Google News RSS — Minnesota Legislature queries (trusted MN sources only)",
   "note": "A legislative news bulletin, limited to Minnesota government/official sources and established Minnesota news organizations. Every item links to the original publisher; the app aggregates headlines, it does not author or fabricate bill content. For authoritative bill status and upcoming votes, use the official trackers linked in the app.",
   "items": [
@@ -7,12 +7,6 @@
       "title": "A legislative session and the governor’s race: 2026 year in review",
       "source": "Minnesota Reformer",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOckhITDkyUDVCWTRtclQ5TmpxVDFnUy0tOU9CdmxfcGNaU3YzblBkMEp5VjJiZElXQ2JXUXhCU3VLT0JTeFNVWUc1MENxZEpIM254WllyNXVJMFdhdC1Wb3d2NklGNjFRV3ItRDJURUpGS3FlemUySkhYUXAyc0haRENfTmo1d2psdnFxb1lmYlliQkh5cmw2ZDBsbzIwcFZ0Y2tJNHN2Y2QzQQ?oc=5",
-      "date": "2026-12-28"
-    },
-    {
-      "title": "2027 MN Legislature: What healthcare measures are lawmakers considering?",
-      "source": "Pioneer Press",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQekJzTWQ0RVdlOVowVS1zZUV3M2lEcDNqaXZRR0lOUHhvVU5EaUdiSnpDSzdZazdzdUlQMkJrNmVuY2Q1bzJSWnphb3huMUxBTkxVUklxMUt1aVRWN2xIRlF6a0Y0X3E4MmtNZEkzVUFHS25OWlpOWnZxZkFFdlJ4UkV3?oc=5",
       "date": "2026-12-28"
     },
     {
@@ -52,14 +46,20 @@
       "date": "2026-12-16"
     },
     {
+      "title": "Judge strikes down some provisions in 2024 legislative budget bill",
+      "source": "5 EYEWITNESS NEWS",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcEtma2J2TkFaOFdHRzY3d05EOXA4THpIOWdLNGJHdWxJNjhSUGw0VTNaY1BvbDdYVW4yallmejVLbmdJNmlscFh5aU5ZUkE1b1ZacmtfbDhUTV9hNjZTVVFuWm5NdFdldmdPemItaWVNYUttT1BMMm1zb25NRGlsUS05WEN4Yk1oRnpPaDloVlJ3OTVBdUM1SVVWZm9lMEV1VnZfRDBn?oc=5",
+      "date": "2026-12-16"
+    },
+    {
       "title": "Lawmakers announce 2027 session deadlines, legislative breaks",
-      "source": "Minnesota House of Representatives (.gov)",
+      "source": "MN House of Representatives (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5sYzdkcDVZSW9lclFlXzFWejBKZjB2UFJwb3V1ZDR1cG1YUk8xdWhPb3VzSGY0U2pKVTZYQVdMblhiV0xkSHc5dFNqeXZITmRZMGZXQ0lSNWw4SUk2dWc?oc=5",
       "date": "2026-12-16"
     },
     {
       "title": "House leadership sets 2027–2028 committee schedule, rosters",
-      "source": "Minnesota House of Representatives (.gov)",
+      "source": "MN House of Representatives (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xZnhfcDI0aUhuMUNzSWs0Q3FwT1FjR2xoRWxyN0JTVmJ6ZXN2RkRfQ1pEQjhKQ3VRNFBibG5HNFhfdHQtWlpWOGU2VXJvV082ZTNnX2d4eGZnNHA0RGc?oc=5",
       "date": "2026-12-15"
     },
